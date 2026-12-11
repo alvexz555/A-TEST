@@ -89,6 +89,20 @@
     <textarea id="player-action" placeholder="Registre uma ação ou pensamento de Ino..."></textarea>
     <div class="composer-bottom"><span class="free-note">A ação fica registrada, mas não altera os eventos canônicos.</span><button class="send-btn" id="send-action">REGISTRAR AÇÃO ↗</button></div>
   </section>
+  <section class="panel powers-card" id="powers-card">
+    <button class="powers-toggle" id="powers-toggle" type="button" aria-expanded="false" aria-controls="powers-content">
+      <span class="powers-symbol">✧</span>
+      <span class="powers-heading"><strong>USAR PODERES</strong><small>Habilidades especiais de Ino</small></span>
+      <span class="powers-chevron" aria-hidden="true">⌄</span>
+    </button>
+    <div class="powers-content" id="powers-content" hidden>
+      <p class="powers-intro">Ino ainda não descobriu seus poderes. Novas habilidades poderão desbloquear ações especiais de ataque ou defesa.</p>
+      <div class="power-unknown-list">
+        <div class="power-unknown"><span class="power-lock">?</span><span><strong>Poder não descoberto</strong><small>Categoria: ataque · Bloqueado</small></span><span class="power-status">???</span></div>
+        <div class="power-unknown"><span class="power-lock">?</span><span><strong>Poder não descoberto</strong><small>Categoria: defesa · Bloqueado</small></span><span class="power-status">???</span></div>
+      </div>
+    </div>
+  </section>
 </section>
 <aside class="rightbar">
   <section class="panel right-card"><div class="section-head"><h3>SITUAÇÃO ATUAL</h3><span class="tiny">CENA</span></div><div class="objective"><div class="objective-icon">⌖</div><div><strong id="objective-title">A ponte está em perigo</strong><small id="objective-copy">A discussão entre os irmãos ameaça o único abrigo de Ino.</small></div></div><div class="objective-progress"><div class="bar"><span id="chapter-progress" style="width:20%"></span></div><small id="progress-label">CAPÍTULO EM ANDAMENTO</small></div></section>
