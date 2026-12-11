@@ -66,14 +66,16 @@ function choose(i,button){
  showFeedback('✓ ESCOLHA CERTA · '+c[0]+'\n'+ 'A história continua...',true);
  clearTimeout(feedbackTimer);
  feedbackTimer=setTimeout(()=>{
-  entry('NARRAÇÃO','',[c[2]]);
   index++;
   if(index<chapters.length){
+   // A nova cena substitui o registro anterior: não carregar a consequência da cena 1 para a cena 2.
+   log.innerHTML='';
    render();
-   entry('NARRAÇÃO','CENA '+(index+1)+' · INO, 14 ANOS',chapters[index].text);
+   entry('NARRAÇÃO · MYTHIRION RISE','CENA '+(index+1)+' · INO, 14 ANOS',chapters[index].text);
    const next=log.querySelector('.narrative-entry:last-child');
    if(next)next.scrollIntoView({behavior:'smooth',block:'center'});
   }else{
+   entry('NARRAÇÃO · MYTHIRION RISE','DESFECHO', [c[2]]);
    finish();
    const end=choices.querySelector('.chapter-end');
    if(end)end.scrollIntoView({behavior:'smooth',block:'center'});
