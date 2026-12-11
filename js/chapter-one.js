@@ -32,9 +32,9 @@ function entry(title,sub,paras,kind='M'){
 }
 function showFeedback(message,correct=false){
  let box=$('#choice-feedback');
- if(!box){box=document.createElement('div');box.id='choice-feedback';box.setAttribute('role','status');box.style.cssText='margin:12px 0;padding:14px 16px;border:1px solid #8d3434;background:#241316;color:#ffd9d9;border-radius:8px;font-weight:700;';choices.parentNode.insertBefore(box,choices);}
- box.textContent=message;box.style.borderColor=correct?'#477d5c':'#8d3434';box.style.background=correct?'#10251a':'#241316';box.style.color=correct?'#d7ffe2':'#ffd9d9';box.hidden=false;
- clearTimeout(feedbackTimer);if(correct)feedbackTimer=setTimeout(()=>{box.hidden=true;},1800);
+ if(!box){box=document.createElement('div');box.id='choice-feedback';box.className='choice-feedback';box.setAttribute('role','status');choices.parentNode.insertBefore(box,choices);}
+ box.className='choice-feedback'+(correct?' success':'');box.textContent=message;box.hidden=false;
+ clearTimeout(feedbackTimer);
 }
 function render(){
  const s=chapters[index];
@@ -55,20 +55,30 @@ function render(){
  s.choices.forEach((c,i)=>{
   const b=document.createElement('button');b.className='choice-button';b.type='button';
   b.innerHTML='<span class="choice-number">0'+(i+1)+'</span><span class="choice-copy"><strong></strong><small></small></span><span class="choice-arrow">↗</span>';
-  b.querySelector('strong').textContent=c[0];b.querySelector('small').textContent=c[1];b.addEventListener('click',()=>choose(i));choices.append(b);
+  b.querySelector('strong').textContent=c[0];b.querySelector('small').textContent=c[1];b.addEventListener('click',e=>choose(i,e.currentTarget));choices.append(b);
  });
 }
-function choose(i){
+function choose(i,button){
  const s=chapters[index],c=s.choices[i];
  if(i!==s.correct){showFeedback('OPÇÃO ERRADA · '+c[2],false);return;}
- const feedback=$('#choice-feedback');if(feedback)feedback.hidden=true;
- entry('NARRAÇÃO','',[c[2]]);
- index++;
- if(index<chapters.length){
-  render();
-  entry('NARRAÇÃO','',chapters[index].text);
-  window.scrollTo({top:0,behavior:'smooth'});
- }else finish();
+ [...choices.querySelectorAll('button')].forEach(b=>b.disabled=true);
+ button.classList.add('is-correct');
+ showFeedback('✓ ESCOLHA CERTA · '+c[0]+'\n'+ 'A história continua...',true);
+ clearTimeout(feedbackTimer);
+ feedbackTimer=setTimeout(()=>{
+  entry('NARRAÇÃO','',[c[2]]);
+  index++;
+  if(index<chapters.length){
+   render();
+   entry('NARRAÇÃO','CENA '+(index+1)+' · INO, 14 ANOS',chapters[index].text);
+   const next=log.querySelector('.narrative-entry:last-child');
+   if(next)next.scrollIntoView({behavior:'smooth',block:'center'});
+  }else{
+   finish();
+   const end=choices.querySelector('.chapter-end');
+   if(end)end.scrollIntoView({behavior:'smooth',block:'center'});
+  }
+ },850);
 }
 function finish(){
  choices.innerHTML='<div class="chapter-end"><span class="end-mark">✦</span><h3>Capítulo I concluído</h3><p>O peso da diferença...<br><br>Por enquanto, a jornada de Ino termina aqui. Novos capítulos serão adicionados futuramente.</p></div>';
