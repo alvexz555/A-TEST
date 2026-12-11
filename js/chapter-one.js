@@ -6,18 +6,18 @@ const chapters=[
   'Luzes verdes e azuis rasgaram a noite. Explosões ecoaram entre prédios, e a natureza se despedaçou. Toxinas se espalharam, espécies se transformaram em aberrantes híbridos, e alimentos pulsavam como se tivessem veias.',
   'Folhas se moviam sozinhas, e criaturas surgiam das sombras dos becos esquecidos. O mundo conhecido deixava de existir diante de seus olhos.'
  ],choices:[
-  ['Acompanhar as luzes no céu','Parar para observar o que está acontecendo acima da cidade.','AÇÃO INCORRETA: Ino perde tempo exposto em meio às explosões. A destruição continua se espalhando.'],
-  ['Investigar as criaturas nos becos','Aproximar-se das criaturas para entender o que está acontecendo.','AÇÃO INCORRETA: Ino se aproxima de uma área perigosa sem saber o que há nela. Precisa recuar.'],
-  ['Procurar abrigo e uma rota de fuga','Sair da área aberta e buscar proteção entre as estruturas da cidade.','AÇÃO CORRETA: Ino evita permanecer exposto e consegue atravessar o primeiro momento de caos. Os acontecimentos descritos no livro continuam preservados.']
+  ['Acompanhar as luzes no céu','Parar para observar o que está acontecendo acima da cidade.','Ino hesita por um instante. As explosões se aproximam e ele precisa abandonar aquela área às pressas.'],
+  ['Investigar as criaturas nos becos','Aproximar-se das criaturas para entender o que está acontecendo.','O beco está tomado por criaturas desconhecidas. Ino recua antes que elas percebam sua presença.'],
+  ['Procurar abrigo e uma rota de fuga','Sair da área aberta e buscar proteção entre as estruturas da cidade.','Ino corre até encontrar abrigo entre as estruturas da cidade. As explosões continuam ao longe. Quando tenta recuperar o fôlego, percebe uma sensação estranha: como se algo, muito acima dele, estivesse observando.']
  ]},
  {tag:'RIWONDA · SOB O CÉU',kicker:'OS OLHOS DO CÉU',heading:'Algo observa',objective:'Reagir à presença',objectiveCopy:'Uma presença invisível parece observar Ino. Ela não se revela nem intervém.',home:'Ruas de Riwonda',group:'Sozinho',trakam:'Não encontrado',sairon:'Não encontrado',art:'scene-smoke',prompt:'Como Ino deve reagir à sensação de estar sendo observado?',correct:1,text:[
   'Em meio ao caos, Ino sentiu algo impossível de ignorar, como se o próprio céu estivesse observando. Um peso silencioso, uma presença invisível que gravou em sua mente a certeza de que nada naquele mundo seria igual outra vez.',
   'Mesmo em meio à destruição, Ino soube que não pertencia a lugar algum: nem aos humanos, nem aos porkidios, nem sequer ao mundo que queimava ao seu redor.',
   'A sensação permaneceu gravada em sua mente, como se os olhos do céu tivessem marcado cada pensamento, prontos para voltar a observá-lo anos depois.'
  ],choices:[
-  ['Tentar localizar e confrontar a presença','Ino procura uma forma de alcançar aquilo que parece observá-lo.','AÇÃO INCORRETA: a presença não tem forma visível nem responde. Ino se expõe sem obter respostas.'],
-  ['Manter-se alerta e continuar','Ino reconhece o perigo, mas não tenta enfrentar algo que não compreende.','AÇÃO CORRETA: a presença não se revela nem intervém. A sensação fica gravada na memória de Ino, como no relato original.'],
-  ['Ignorar completamente a sensação','Ino decide agir como se nada estivesse acontecendo.','AÇÃO INCORRETA: Ino tenta afastar a sensação e perde a atenção ao ambiente perigoso. A presença continua ali.']
+  ['Tentar localizar e confrontar a presença','Ino procura uma forma de alcançar aquilo que parece observá-lo.','Ino procura entre os destroços, mas não encontra nada. A sensação permanece, sem revelar de onde vem.'],
+  ['Manter-se alerta e continuar','Ino reconhece o perigo, mas não tenta enfrentar algo que não compreende.','Ino decide não enfrentar aquilo que não consegue compreender. Mantém-se alerta e segue em frente. A presença não se revela, mas aquela sensação fica gravada em sua memória. Anos depois, os olhos do céu voltariam.'],
+  ['Ignorar completamente a sensação','Ino decide agir como se nada estivesse acontecendo.','Ino tenta ignorar a sensação, mas o desconforto não desaparece. Por um instante, perde a atenção ao que acontece ao redor.']
  ]}
 ];
 let index=0,feedbackTimer;
@@ -61,12 +61,14 @@ function render(){
 function choose(i){
  const s=chapters[index],c=s.choices[i];
  if(i!==s.correct){showFeedback('OPÇÃO ERRADA · '+c[2],false);return;}
- showFeedback('OPÇÃO CORRETA · Ino conseguiu agir da maneira adequada.',true);
- entry('ESCOLHA DE INO','AÇÃO CORRETA',[c[0]+'. '+c[1]],'I');
- entry('NARRAÇÃO · MYTHIRION RISE','CONSEQUÊNCIA',[c[2]]);
+ const feedback=$('#choice-feedback');if(feedback)feedback.hidden=true;
+ entry('NARRAÇÃO','',[c[2]]);
  index++;
- if(index<chapters.length){render();entry('NARRAÇÃO · MYTHIRION RISE','CENA '+(index+1)+' · INO, 14 ANOS',chapters[index].text);window.scrollTo({top:0,behavior:'smooth'});}
- else finish();
+ if(index<chapters.length){
+  render();
+  entry('NARRAÇÃO','',chapters[index].text);
+  window.scrollTo({top:0,behavior:'smooth'});
+ }else finish();
 }
 function finish(){
  choices.innerHTML='<div class="chapter-end"><span class="end-mark">✦</span><h3>Capítulo I concluído</h3><p>O peso da diferença...<br><br>Por enquanto, a jornada de Ino termina aqui. Novos capítulos serão adicionados futuramente.</p></div>';
