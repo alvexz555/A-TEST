@@ -2,25 +2,26 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#07090c">
-<meta name="description" content="Mythirion Rise: RPG narrativo no universo de Escudo Quebrado.">
-<title>Mythirion Rise | RPG Narrativo</title><link rel="stylesheet" href="css/rpg.css">
+<meta name="description" content="RPG narrativo no universo Mythirion Rise, baseado no livro Escudo Quebrado. Viva a jornada de Ino.">
+<title>Mythirion Rise | A jornada de Ino</title><link rel="stylesheet" href="css/rpg.css">
 </head>
 <body>
 <div class="app-shell">
 <header class="topbar">
-  <div class="brand"><div class="brand-mark"><span>MR</span></div><div><div class="brand-name">MYTHIRION RISE</div><div class="brand-sub">UNIVERSO DE ESCUDO QUEBRADO · A.RISE</div></div></div>
+  <div class="brand"><div class="brand-mark"><span>MR</span></div><div><div class="brand-name">MYTHIRION RISE</div><div class="brand-sub">UNIVERSO DE ESCUDO QUEBRADO</div></div></div>
   <div class="top-center">CRÔNICAS DE UM MUNDO PARTIDO</div>
-  <div class="top-actions"><button class="ghost-btn" id="new-session">＋ NOVA JORNADA</button><button class="icon-btn" id="sheet-open" aria-label="Abrir ficha do personagem">FICHA</button><div class="avatar">MR</div></div>
+  <div class="top-actions"><button class="ghost-btn" id="new-session">↺ RECOMEÇAR CENA</button><button class="icon-btn" id="sheet-open" aria-label="Abrir ficha de Ino">FICHA DE INO</button><div class="avatar">INO</div></div>
 </header>
 <main class="workspace">
 <aside class="sidebar">
   <section class="panel profile-card">
-    <div class="profile-art" aria-hidden="true"></div><h2 class="profile-name">Aventureiro</h2><div class="profile-class">VIAJANTE · NÍVEL 04</div>
-    <div class="level-row"><span>Experiência</span><span>680 / 1.000 XP</span></div><div class="bar"><span></span></div>
-    <div class="stat-grid"><div class="stat"><strong>72</strong><small>VIDA</small></div><div class="stat"><strong>38</strong><small>FOCO</small></div><div class="stat"><strong>54</strong><small>VIGOR</small></div></div>
+    <div class="profile-art" aria-hidden="true"></div><h2 class="profile-name">Ino</h2><div class="profile-class">HÍBRIDO HUMANO-PORKIDIO</div>
+    <div class="level-row"><span>Idade</span><span>16 anos · R2000</span></div>
+    <div class="ino-facts"><div><span>Origem</span><strong>Riwonda</strong></div><div><span>Condição</span><strong>Faminto · sem moradia</strong></div></div>
+    <div class="profile-note">Quase 17 anos. Um sobrevivente que nunca encontrou um lugar onde pudesse pertencer.</div>
   </section>
-  <nav class="panel nav-panel panel-pad" aria-label="Navegação da campanha">
-    <div class="section-head"><h3>JORNADA</h3><span class="tiny">01 / 04</span></div>
+  <nav class="panel nav-panel panel-pad" aria-label="Navegação da jornada">
+    <div class="section-head"><h3>JORNADA DE INO</h3><span class="tiny">R2000</span></div>
     <div class="nav-list">
       <button class="nav-item active" data-target="story"><span>⌂</span><span>História</span></button>
       <button class="nav-item" data-target="character"><span>♙</span><span>Personagem</span></button>
@@ -29,40 +30,47 @@
     </div>
   </nav>
   <section class="panel panel-pad session-panel">
-    <div class="section-head"><h3>SUAS CRÔNICAS</h3><span class="tiny">1 ATIVA</span></div>
-    <div class="session-list"><div class="session"><strong>As cinzas de Valedorn</strong><small>Última sessão · Agora</small></div></div>
+    <div class="section-head"><h3>CRÔNICA ATUAL</h3><span class="tiny">01</span></div>
+    <div class="session-list"><div class="session"><strong>O peso dos sonhos...</strong><small>Capítulo I · Riwonda</small></div></div>
   </section>
 </aside>
 <section class="center">
-  <div class="story-head"><div><h1 class="story-title">As cinzas de Valedorn</h1><div class="story-meta">CAPÍTULO I <span style="color:#705a43">/</span> O CAMINHO PARTIDO · <span id="era-label">ERA ATUAL</span></div></div><span class="chapter-chip">CAMPANHA 001</span></div>
+  <div class="story-head"><div><h1 class="story-title">O peso dos sonhos...</h1><div class="story-meta">CAPÍTULO I <span style="color:#39d4dc">/</span> R2000 · RIWONDA · INO, 16 ANOS</div></div><span class="chapter-chip">LINHA ORIGINAL</span></div>
   <section class="panel scene-card">
-    <div class="scene-art" role="img" aria-label="Paisagem sombria de ruínas antigas sob uma lua pálida"><div class="moon"></div><div class="ruin one"></div><div class="ruin two"></div><div class="ruin three"></div><span class="scene-tag">ILUSTRAÇÃO DA CENA · DEMO</span><div class="scene-caption"><span>VALE DE VALedORN · FRONTEIRA NORTE</span><h2>Onde a estrada termina</h2></div></div>
+    <div class="scene-art bridge-scene" role="img" aria-label="Ponte antiga iluminada sobre um rio escuro em Riwonda, durante a noite"><div class="moon"></div><div class="bridge-rail"></div><div class="bridge-pillar"></div><span class="scene-tag">PONTE DAS LUZES · RiwONDA</span><div class="scene-caption"><span>O ÚNICO LUGAR QUE INO CHAMA DE LAR</span><h2>Quando o mundo o rejeita</h2></div></div>
   </section>
   <div id="action-log">
     <article class="panel narrative">
-      <div class="narrative-top"><div class="narrator-icon">M</div><div class="narrator-name">MESTRE DA CRÔNICA<small>NARRAÇÃO · CENA ATUAL</small></div></div>
-      <p>O vento atravessa as ruínas de Valedorn, carregando cinzas de um incêndio que ninguém parece disposto a explicar. À sua frente, a estrada desaparece sob pedras antigas. Ao longe, uma torre permanece de pé, embora seu topo esteja partido.</p>
-      <p>Você sente o peso do escudo preso às costas. O metal está frio. Há marcas em sua superfície que não estavam ali quando a jornada começou.</p>
-      <p class="quote">“Algumas histórias começam quando tudo já foi perdido.”</p>
-      <p>Um som ecoa entre as construções. Três batidas. Uma pausa. Mais uma. Alguém, ou alguma coisa, está chamando do outro lado da praça.</p>
+      <div class="narrative-top"><div class="narrator-icon">M</div><div class="narrator-name">NARRAÇÃO · MYTHIRION RISE<small>BASEADA NO CAPÍTULO DO LIVRO</small></div></div>
+      <p>O centro de Riwonda ficou para trás. As vozes do Plant Center, o desprezo do gerente e as ameaças dos seguranças ainda ecoam na cabeça de Ino.</p>
+      <p>Ele caminha até a Ponte das Luzes. Desde pequeno, aquele lugar é seu abrigo. A cidade nunca lhe ofereceu um lar, mas a ponte sempre permaneceu ali: antiga, firme, indiferente à sua aparência e à sua origem.</p>
+      <p>Ino está há cinco dias sem comer. Seu aniversário se aproxima. Em Riwonda, completar dezessete anos não significa ter um futuro garantido. Significa continuar sobrevivendo.</p>
+      <p>Sentado à margem do rio, ele observa o buraco no centro da ponte. Imagina consertá-la com as próprias mãos. Imagina ter trabalho, comida, amigos. Um lugar onde seu nome importe.</p>
+      <p class="quote">Naquela noite, Ino adormece sonhando com uma vida diferente. Quando acordasse, a ponte ainda estaria ali. O mundo, não...</p>
+      <p><strong>Ino está prestes a despertar. O que ele fará quando abrir os olhos?</strong></p>
     </article>
   </div>
   <section class="panel composer">
-    <div class="composer-top"><span class="composer-label">O QUE VOCÊ FAZ?</span><span class="composer-hint">Descreva livremente sua ação · Ctrl + Enter para enviar</span></div>
-    <textarea id="player-action" placeholder="Escreva sua ação, fale com alguém, examine o ambiente ou tente algo inesperado..." aria-label="Descreva sua ação"></textarea>
-    <div class="composer-bottom"><div class="composer-tools"><button class="tool-btn" id="attach-image">＋ Imagem</button><button class="tool-btn" id="dice-roll">⚄ Testar sorte</button></div><button class="send-btn" id="send-action">ENVIAR AÇÃO&nbsp; ↗</button></div>
+    <div class="composer-top"><span class="composer-label">O QUE INO FAZ?</span><span class="composer-hint">Você pode escrever qualquer ação · Ctrl + Enter para enviar</span></div>
+    <div class="suggested-actions" aria-label="Ações sugeridas">
+      <button class="suggestion" data-action="Ino acorda e observa o que mudou ao seu redor.">Observar ao redor</button>
+      <button class="suggestion" data-action="Ino procura algo para comer entre seus pertences e os esconderijos da ponte.">Procurar comida</button>
+      <button class="suggestion" data-action="Ino examina o buraco na ponte e pensa em como poderia consertá-lo.">Examinar a ponte</button>
+    </div>
+    <textarea id="player-action" placeholder="Descreva livremente o que Ino tenta fazer, dizer ou investigar..." aria-label="Descreva a ação de Ino"></textarea>
+    <div class="composer-bottom"><div class="composer-tools"><button class="tool-btn" id="attach-image">＋ Imagem</button><button class="tool-btn" id="dice-roll">⚄ Teste</button></div><button class="send-btn" id="send-action">REALIZAR AÇÃO&nbsp; ↗</button></div>
   </section>
 </section>
 <aside class="rightbar">
-  <section class="panel right-card"><div class="section-head"><h3>OBJETIVO ATUAL</h3><span class="tiny">MISSÃO</span></div><div class="objective"><div class="objective-icon">⚑</div><div><strong>Investigar o chamado</strong><small>Descubra a origem do som na praça em ruínas.</small></div></div><div class="objective-progress"><div class="bar"><span></span></div><small>PROGRESSO · 0 / 3 PISTAS</small></div></section>
-  <section class="panel right-card"><div class="section-head"><h3>RECURSOS</h3><span class="tiny">STATUS</span></div><div class="resource"><span>Moedas</span><strong>24</strong></div><div class="resource"><span>Poções</span><strong>02</strong></div><div class="resource"><span>Fragmentos</span><strong>07</strong></div><div class="resource"><span>Condição</span><strong style="color:#9baa8b">Estável</strong></div></section>
-  <section class="panel right-card"><div class="section-head"><h3>LINHA DO TEMPO</h3><button class="tool-btn" id="world-tab" style="padding:4px 7px">ATLAS</button></div><div class="timeline"><div class="time-item"><span class="time-dot"></span><div><strong>O mundo antes da queda</strong><small>Registros antigos · 18 anos atrás</small></div></div><div class="time-item"><span class="time-dot"></span><div><strong>A Noite das Cinzas</strong><small>O evento que mudou Valedorn</small></div></div><div class="time-item"><span class="time-dot"></span><div><strong>O caminho partido</strong><small>Você está aqui · Presente</small></div></div></div></section>
-  <section class="panel right-card"><div class="section-head"><h3>ÉPOCA DA CAMPANHA</h3><span class="tiny">LINHA TEMPORAL</span></div><select id="era-select" style="width:100%;background:#0b0d0f;color:#d9cdbb;border:1px solid var(--line);padding:10px;border-radius:3px;font-size:10px"><option value="present">Era atual</option><option value="past">18 anos antes da queda</option><option value="ancient">Era dos primeiros reinos</option></select><p style="font-size:9px;color:var(--muted);line-height:1.6;margin:10px 0 0">A época define quais personagens, eventos e conhecimentos existem nesta jornada.</p></section>
-  <div class="system-note">DEMONSTRAÇÃO VISUAL · Os dados desta tela são fictícios. A narração, o cânone do livro e os sistemas de jogo ainda não estão conectados.</div>
+  <section class="panel right-card"><div class="section-head"><h3>SITUAÇÃO ATUAL</h3><span class="tiny">CENA</span></div><div class="objective"><div class="objective-icon">⌖</div><div><strong>Sobreviver em Riwonda</strong><small>Ino precisa encontrar uma forma de se alimentar e continuar vivendo.</small></div></div><div class="objective-progress"><div class="bar"><span></span></div><small>SEM MISSÃO FORMAL · LIVRE EXPLORAÇÃO</small></div></section>
+  <section class="panel right-card"><div class="section-head"><h3>CONDIÇÕES CONHECIDAS</h3><span class="tiny">LIVRO</span></div><div class="resource"><span>Fome</span><strong class="status-warning">Há cinco dias sem comer</strong></div><div class="resource"><span>Moradia</span><strong>Ponte das Luzes</strong></div><div class="resource"><span>Trabalho</span><strong>Desempregado</strong></div><div class="resource"><span>Rede de apoio</span><strong>Nenhuma conhecida</strong></div></section>
+  <section class="panel right-card"><div class="section-head"><h3>LINHA DO TEMPO</h3><button class="tool-btn" id="world-tab" style="padding:4px 7px">CÂNONE</button></div><div class="timeline"><div class="time-item"><span class="time-dot"></span><div><strong>O peso da diferença</strong><small>Infância · experimento e abandono</small></div></div><div class="time-item"><span class="time-dot"></span><div><strong>Segunda guerra alienígena</strong><small>O mundo de Riwonda é transformado</small></div></div><div class="time-item current"><span class="time-dot"></span><div><strong>O peso dos sonhos</strong><small>R2000 · Ino está aqui</small></div></div></div></section>
+  <section class="panel right-card"><div class="section-head"><h3>REGISTRO DA JORNADA</h3><span class="tiny">VERSÃO DEMO</span></div><p class="lore-note">A história começa na linha original do livro. As decisões do jogador poderão criar uma realidade alternativa a partir deste ponto. O passado de Ino não será reescrito.</p></section>
+  <div class="system-note">PROTÓTIPO NARRATIVO · Esta interface usa informações dos capítulos fornecidos. A IA, o inventário persistente e as regras de jogo ainda não estão conectados.</div>
 </aside>
 </main>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<div class="modal-backdrop" id="sheet-modal" role="dialog" aria-modal="true" aria-labelledby="sheet-title"><div class="modal"><div class="modal-head"><h2 id="sheet-title">Ficha do personagem</h2><button class="modal-close" id="sheet-close" aria-label="Fechar">×</button></div><div class="sheet-grid"><div class="sheet-stat"><small>FORÇA</small><strong>12</strong></div><div class="sheet-stat"><small>DESTREZA</small><strong>15</strong></div><div class="sheet-stat"><small>VIGOR</small><strong>14</strong></div><div class="sheet-stat"><small>PERCEPÇÃO</small><strong>11</strong></div><div class="sheet-stat"><small>INTELIGÊNCIA</small><strong>13</strong></div><div class="sheet-stat"><small>VONTADE</small><strong>16</strong></div></div><p class="modal-copy">Ficha ilustrativa para validar a hierarquia visual. Atributos, equipamentos, habilidades e progressão serão definidos pelo sistema oficial do RPG.</p></div></div>
+<div class="modal-backdrop" id="sheet-modal" role="dialog" aria-modal="true" aria-labelledby="sheet-title"><div class="modal"><div class="modal-head"><h2 id="sheet-title">Ficha de Ino</h2><button class="modal-close" id="sheet-close" aria-label="Fechar">×</button></div><div class="sheet-profile"><div><small>NOME</small><strong>Ino</strong></div><div><small>IDADE / ÉPOCA</small><strong>16 anos · R2000</strong></div><div><small>ORIGEM</small><strong>Riwonda</strong></div><div><small>ESPÉCIE</small><strong>Híbrido humano-porkidio</strong></div></div><h3 class="sheet-section-title">CARACTERÍSTICAS CONFIRMADAS PELO LIVRO</h3><div class="trait-list"><div><strong>Intelecto acelerado</strong><span>Desenvolvimento neural antecipado pela alteração genética.</span></div><div><strong>Agilidade</strong><span>Corpo pequeno e ágil, usado para sobreviver e furtar alimentos.</span></div><div><strong>Sobrevivência</strong><span>Cresceu nas ruas, aprendendo a se virar sem apoio.</span></div><div><strong>Identidade híbrida</strong><span>Rejeitado por humanos e porkidios por sua aparência e origem.</span></div></div><p class="modal-copy">Força, resistência, atributos numéricos, habilidades especiais e equipamentos ainda não foram definidos nos trechos do livro usados nesta demonstração. Não serão inventados nesta ficha.</p></div></div>
 <script src="js/rpg.js"></script>
 </body></html>
