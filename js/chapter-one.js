@@ -74,32 +74,9 @@ function finish(){
  $('#objective-title').textContent='Fim do capítulo';$('#objective-copy').textContent='Esta é a última parte disponível da campanha por enquanto.';
  $('#chapter-progress').style.width='100%';$('#progress-label').textContent='CAPÍTULO I · CONCLUÍDO';
 }
-function showChapterTwo(){
- $('#game-workspace').hidden=true;$('#campaign-intro').hidden=false;
- $('.intro-kicker').textContent='MYTHIRION RISE · UNIVERSO DE ESCUDO QUEBRADO';
- $('.intro-label').textContent='CAMPANHA NARRATIVA · CAPÍTULO II';
- $('.intro-copy h1').textContent='O peso dos sonhos...';
- $('.intro-lead').textContent='RIWONDA · R2000 · INO, 16 ANOS';
- const ps=$('.intro-copy').querySelectorAll(':scope > p:not(.intro-lead):not(.intro-note)');
- ps[0].textContent='Depois de uma vida marcada pela rejeição, Ino tenta encontrar um lugar no mundo. Sem família, sem amigos e sem trabalho, a Ponte das Luzes tornou-se seu único abrigo.';
- ps[1].textContent='Há cinco dias ele não come. Seu aniversário de dezessete anos se aproxima, e naquela noite adormece imaginando uma vida diferente: comida, trabalho, amigos e um lugar onde seu nome importe.';
- $('.intro-copy blockquote').textContent='“Quando acordasse, a ponte ainda estaria ali. O mundo, não...”';
- $('.intro-art-top').textContent='REGISTRO 002 · R2000';$('.intro-art-caption small').textContent='PONTE DAS LUZES';$('.intro-art-caption strong').textContent='O último abrigo de Ino';
- $('.intro-start span').textContent='CONTINUAR PARA O CAPÍTULO III';
- $('#start-canon').dataset.stage='chapter3';window.scrollTo({top:0,behavior:'smooth'});
-}
 document.addEventListener('click',e=>{
  const btn=e.target.closest('#start-canon');if(!btn)return;
  e.preventDefault();e.stopImmediatePropagation();
- if(btn.dataset.stage==='chapter3'){
-  $('#campaign-intro').hidden=true;$('#game-workspace').hidden=false;
-  $('#chapter-title').textContent='O peso da fome...';$('#scene-meta').textContent='CAPÍTULO III · RIWONDA · INO, 16 ANOS';
-  $('#ino-condition').textContent='Faminto · sem moradia';
-  const age=$('.level-row span:last-child');if(age)age.textContent='16 anos · R2000';
-  const session=$('.session-list .session strong');if(session)session.textContent='O peso da fome...';
-  const sessionSub=$('.session-list .session small');if(sessionSub)sessionSub.textContent='Capítulo III · Ponte das Luzes';
-  return;
- }
  index=0;$('#campaign-intro').hidden=true;$('#game-workspace').hidden=false;log.innerHTML='';
  $('#player-action').placeholder='Registre uma percepção ou pensamento de Ino...';
  render();entry('NARRAÇÃO · MYTHIRION RISE','CENA 1 · INO, 14 ANOS',chapters[0].text);
