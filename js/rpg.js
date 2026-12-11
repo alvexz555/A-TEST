@@ -9,7 +9,7 @@ const scenes=[
 {tag:'PONTE DE ENTRADA · NEBLINA',kicker:'ALGO OBSERVA',heading:'O que existe lá?',objective:'Atravessar a ponte de entrada',objectiveCopy:'Uma estrutura aparece e desaparece na neblina. Há fumaça, enxofre e sinais de que algo está próximo.',home:'Sem abrigo',group:'Trio unido',trakam:'Companheiro',sairon:'Companheiro',art:'scene-smoke',prompt:'Como o grupo se aproxima do desconhecido?',text:['O vento mudou. Já não era apenas frio: carregava fumaça. Fraca, distante, mas real. Fogo não nascia sozinho. Fogo pedia mãos. E mãos significavam gente.','À frente, a silhueta parecia ganhar forma — ou perdê-la. Era um prédio, talvez. Alto demais, torto demais, errado demais. Se ainda restava comida naquele mundo faminto, poderia estar escondida ali.','Ao chegarem à ponte de entrada, cada passo fazia a madeira ranger. O vento cortava o rosto, trazendo um cheiro metálico e de enxofre. Sombras se contorciam na neblina. Algo se mexeu na água. Um estalo seco ecoou.','A estrutura desapareceu na neblina. Uma presença invisível pairava ali, antiga e cruel. Algo os observava sem precisar se mostrar.','Os três avançaram devagar, silenciosos. A água borbulhava ao redor. Não era apenas uma estrutura que os esperava. Algo mais antigo, mais cruel, estava à espreita.'],choices:[['Avançar devagar','O grupo segue em silêncio, atento ao som da madeira e da água.','Os três avançam com cautela, como no encerramento do capítulo.'],['Observar as sombras','Ino tenta distinguir o que se move dentro da neblina.','As sombras continuam indistintas. A presença não se revela.'],['Prestar atenção no cheiro de fumaça','Ino procura entender de onde vem o sinal de fogo.','A fumaça continua sendo a única pista de que pode haver gente adiante.']]}
 ];
 let sceneIndex=0,history=[];
-const log=$('#action-log'),choiceList=$('#choice-list'),originalSceneMarkup=log.innerHTML;
+const log=$('#action-log'),choiceList=$('#choice-list');
 function addEntry(title,subtitle,paragraphs,kind='M'){
  const article=document.createElement('article');article.className='panel narrative narrative-entry';
  const top=document.createElement('div');top.className='narrative-top';
@@ -45,7 +45,7 @@ function choose(i){
  addEntry('ESCOLHA DE INO','DECISÃO '+String(i+1).padStart(2,'0'),[c[0]+'. '+c[1]],'I');
  addEntry('NARRAÇÃO · MYTHIRION RISE','CONSEQUÊNCIA DA ESCOLHA',[c[2]],'M');
  sceneIndex++;
- if(sceneIndex<scenes.length){renderScene();if(sceneIndex===1)$('#ino-condition').textContent='Faminto · abrigo destruído';if(sceneIndex>=2)$('#ino-condition').textContent='Faminto · sem abrigo';toast('Cena concluída. A rota canônica continua.')}
+ if(sceneIndex<scenes.length){renderScene();if(sceneIndex===1)$('#ino-condition').textContent='Faminto · abrigo destruído';if(sceneIndex>=2)$('#ino-condition').textContent='Faminto · sem abrigo';addEntry('NARRAÇÃO · MYTHIRION RISE','CENA '+(sceneIndex+1)+' · ADAPTAÇÃO DO LIVRO',scenes[sceneIndex].text,'M');toast('Cena concluída. A rota canônica continua.')}
  else finishChapter();
  window.scrollTo({top:0,behavior:'smooth'});
 }
@@ -58,7 +58,7 @@ function finishChapter(){
  addEntry('FIM DO CAPÍTULO','O PESO DA FOME...',['A ponte ficou para trás. A fome continua. Mas Ino já não está sozinho. Diante deles, a neblina esconde algo que ainda não conhecem.'],'M');
  toast('Capítulo concluído. A rota canônica foi preservada.');
 }
-function restart(){sceneIndex=0;history=[];log.innerHTML=originalSceneMarkup;$('#ino-condition').textContent='Faminto · sem moradia';renderScene();toast('Capítulo reiniciado.')}
+function restart(){sceneIndex=0;history=[];log.innerHTML='';$('#ino-condition').textContent='Faminto · sem moradia';renderScene();addEntry('NARRAÇÃO · MYTHIRION RISE','CENA 1 · ADAPTAÇÃO DO LIVRO',scenes[0].text,'M');toast('Capítulo reiniciado.')}
 $('#send-action').addEventListener('click',()=>{const field=$('#player-action'),value=field.value.trim();if(!value){field.focus();toast('Escreva uma ação ou pensamento de Ino.');return}addEntry('AÇÃO LIVRE DE INO','REGISTRO EXPERIMENTAL',[value],'I');field.value='';toast('Ação registrada. Ela não altera a sequência canônica nesta versão.')});
 $('#sheet-open').addEventListener('click',()=>$('#sheet-modal').classList.add('open'));
 $('#sheet-close').addEventListener('click',()=>$('#sheet-modal').classList.remove('open'));
@@ -72,4 +72,4 @@ document.querySelectorAll('.nav-item').forEach(btn=>btn.addEventListener('click'
  else toast('Você está acompanhando a rota canônica de Ino.');
 }));
 $('#new-session').addEventListener('click',()=>{if(confirm('Recomeçar O peso da fome... desde a primeira cena?'))restart()});
-renderScene();
+log.innerHTML='';renderScene();addEntry('NARRAÇÃO · MYTHIRION RISE','CENA 1 · ADAPTAÇÃO DO LIVRO',scenes[0].text,'M');
