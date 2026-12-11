@@ -69,11 +69,10 @@ function choose(i){
  else finish();
 }
 function finish(){
- choices.innerHTML='<div class="chapter-end"><span class="end-mark">✦</span><h3>O peso da diferença...</h3><p>Ino atravessou os acontecimentos da segunda guerra alienígena. A rota canônica segue para R2000, quando ele tenta encontrar um lugar no mundo.</p><button class="send-btn" id="to-chapter-two">CONTINUAR · CAPÍTULO II ↗</button></div>';
- $('#choice-prompt').textContent='Capítulo I concluído';$('#choice-count').textContent='CAPÍTULO CONCLUÍDO';
- $('#objective-title').textContent='A jornada continua';$('#objective-copy').textContent='O próximo registro acompanha Ino aos dezesseis anos, em R2000.';
+ choices.innerHTML='<div class="chapter-end"><span class="end-mark">✦</span><h3>Capítulo I concluído</h3><p>O peso da diferença...<br><br>Por enquanto, a jornada de Ino termina aqui. Novos capítulos serão adicionados futuramente.</p></div>';
+ $('#choice-prompt').textContent='Capítulo I concluído';$('#choice-count').textContent='FIM DO CONTEÚDO DISPONÍVEL';
+ $('#objective-title').textContent='Fim do capítulo';$('#objective-copy').textContent='Esta é a última parte disponível da campanha por enquanto.';
  $('#chapter-progress').style.width='100%';$('#progress-label').textContent='CAPÍTULO I · CONCLUÍDO';
- $('#to-chapter-two').addEventListener('click',showChapterTwo);
 }
 function showChapterTwo(){
  $('#game-workspace').hidden=true;$('#campaign-intro').hidden=false;
