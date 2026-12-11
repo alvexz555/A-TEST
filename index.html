@@ -1,241 +1,68 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#09090b">
-  <meta name="description" content="A.RISE é um ecossistema criativo independente. Conheça projetos, experiências e ideias em construção.">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="A.RISE | Criador de mundos">
-  <meta property="og:description" content="Ideias em construção. Projetos ganhando forma.">
-  <title>A.RISE | Criador de mundos</title>
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/pix-flow.css?v=20261117-15">
-  <script src="js/main.js?v=20261117-10" defer></script>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#090a0c">
+<meta name="description" content="Escudo Quebrado: uma experiência de RPG narrativo.">
+<title>Escudo Quebrado | RPG Narrativo</title><link rel="stylesheet" href="css/rpg.css">
 </head>
 <body>
-  <main class="pix-page">
-    <header class="pix-header">
-      <a class="pix-logo" href="./" aria-label="A.RISE, página inicial">A<span>.</span>RISE</a>
-      <span class="pix-header-label">UMA EXPERIÊNCIA DIGITAL</span>
-    </header>
-
-    <div class="pix-content">
-      <section class="pix-screen" data-pix-screen="intro" aria-labelledby="pix-intro-title">
-        <span class="pix-eyebrow">UMA MENSAGEM PARA VOCÊ</span>
-        <h1 id="pix-intro-title">Você foi<br><span>selecionado.</span></h1>
-        <p class="pix-description">Existe algo que queremos mostrar para você.</p>
-        <button class="pix-button" type="button" data-pix-start>Descobrir <span aria-hidden="true">→</span></button>
-      </section>
-
-      <section class="pix-screen pix-processing-screen" data-pix-screen="processing" aria-labelledby="pix-processing-title" aria-hidden="true" hidden>
-        <span class="pix-eyebrow">ISSO PODE LEVAR ALGUNS INSTANTES</span>
-        <h1 id="pix-processing-title">Analisando<br><span>sua solicitação</span></h1>
-        <div class="pix-processing-console" aria-live="polite" aria-atomic="true">
-          <div class="pix-processing-status">
-            <span class="pix-status-dot" aria-hidden="true"></span>
-            <p><span data-pix-processing-message>Iniciando consulta</span></p>
-            <strong data-pix-processing-percent>00%</strong>
-          </div>
-          <div class="pix-progress-track" role="progressbar" aria-label="Progresso da simulação" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" data-pix-progress>
-            <span data-pix-progress-fill></span>
-          </div>
-          <div class="pix-processing-meta">
-            <span data-pix-processing-step>ETAPA 01 / 05</span>
-            <span>AGUARDE</span>
-          </div>
-        </div>
-      </section>
-
-      <section class="pix-screen pix-charge-screen" data-pix-screen="reveal" aria-label="Cobrança fictícia" aria-hidden="true" hidden>
-        <div class="pix-reveal-card">
-          <p class="pix-charge-context">COBRANÇA EXTRAORDINÁRIA</p>
-          <p class="pix-reveal-label">VALOR A PAGAR</p>
-          <strong class="pix-amount">R$ 1.000.000,00</strong>
-          <span class="pix-fiction-label">PAGAMENTO PENDENTE</span>
-        </div>
-      </section>
-
-      <section class="pix-screen pix-joke-screen" data-pix-screen="joke" aria-labelledby="pix-reveal-title" aria-hidden="true" hidden>
-        <h1 id="pix-reveal-title">É brincadeira,<br><span>pô!</span></h1>
-        <p class="pix-description">Você foi selecionado para conhecer a A.RISE.</p>
-        <button class="pix-button" type="button" data-pix-presentation>Continuar <span aria-hidden="true">→</span></button>
-        <button class="pix-text-button" type="button" data-pix-restart>Ver novamente</button>
-      </section>
-
-      <section class="pix-screen pix-presentation-screen" data-pix-screen="presentation" aria-labelledby="pix-presentation-title" aria-hidden="true" hidden>
-        <span class="pix-eyebrow">QUEM SOMOS</span>
-        <h1 id="pix-presentation-title">A <span>ascensão.</span></h1>
-        <p class="pix-description">Somos uma iniciativa independente que transforma ideias em realidade. Exploramos tecnologia, jogos e desenvolvimento por meio de criações próprias.</p>
-
-        <div class="pix-presentation-values">
-          <h2>Nossa essência</h2>
-          <div class="pix-presentation-pillars" aria-label="Nossos pilares">
-            <div class="pix-presentation-pillar"><strong>Criatividade para imaginar.</strong></div>
-            <div class="pix-presentation-pillar"><strong>Tecnologia para construir.</strong></div>
-            <div class="pix-presentation-pillar"><strong>Inovação para evoluir.</strong></div>
-          </div>
-        </div>
-
-        <p class="pix-presentation-closing">Estamos construindo algo maior. E isso é só o começo.</p>
-        <button class="pix-button" type="button" data-pix-presentation-projects>Conhecer os projetos <span aria-hidden="true">→</span></button>
-        <p class="pix-small">Apoiar é opcional. Conhecer nosso trabalho já faz parte da jornada.</p>
-      </section>
-
-      <section class="pix-screen" data-pix-screen="donation" aria-labelledby="pix-donation-title" aria-hidden="true" hidden>
-        <span class="pix-eyebrow">VOCÊ DECIDE</span>
-        <div class="pix-symbol pix-symbol-small" aria-hidden="true">♡</div>
-        <h1 id="pix-donation-title">Quer apoiar<br><span>os projetos?</span></h1>
-        <p class="pix-description">A cobrança extraordinária acabou. Mas, se quiser ajudar a tirar novos projetos do papel, você pode contribuir com qualquer valor pela chave Pix abaixo.</p>
-        <div class="pix-panel">
-          <span class="pix-reveal-label">CHAVE PIX PARA DOAÇÃO</span>
-          <p class="pix-key" data-pix-key-display>Chave Pix ainda não configurada.</p>
-          <button class="pix-button pix-button-secondary" type="button" data-pix-copy>Copiar chave Pix</button>
-          <p class="pix-status" data-pix-status aria-live="polite">A contribuição é totalmente opcional.</p>
-        </div>
-        <button class="pix-button" type="button" data-pix-journey>Continuar <span aria-hidden="true">→</span></button>
-        <p class="pix-small">Você pode continuar sem fazer nenhuma doação.</p>
-      </section>
-
-      <section class="pix-screen" data-pix-screen="journey" aria-labelledby="pix-journey-title" aria-hidden="true" hidden>
-        <span class="pix-eyebrow">SUA ATENÇÃO É O NOSSO MAIOR APOIO</span>
-        <h1 id="pix-journey-title">Faça parte<br><span>dessa jornada.</span></h1>
-        <p class="pix-description">Conheça o que estamos construindo, acompanhe nossos projetos e descubra como as ideias da A.RISE ganham forma.</p>
-
-        <a class="instagram-link" href="https://www.instagram.com/alvex.rise/" target="_blank" rel="noopener noreferrer" aria-label="Acompanhar a A.RISE no Instagram, abre em nova aba">
-          <span class="instagram-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="3" y="3" width="18" height="18" rx="5"></rect>
-              <circle cx="12" cy="12" r="4"></circle>
-              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
-            </svg>
-          </span>
-          <span class="instagram-copy">
-            <strong>Instagram · @alvex.rise</strong>
-            <small>Acompanhe os bastidores, testes e próximas atualizações.</small>
-          </span>
-          <span class="instagram-arrow" aria-hidden="true">↗</span>
-        </a>
-
-        <p class="pix-small">Bem-vindo à A.RISE.</p>
-      </section>
+<div class="app-shell">
+<header class="topbar">
+  <div class="brand"><div class="brand-mark"><span>Q</span></div><div><div class="brand-name">ESCUDO QUEBRADO</div><div class="brand-sub">RPG NARRATIVO · A.RISE</div></div></div>
+  <div class="top-center">CRÔNICAS DE UM MUNDO EM RUÍNAS</div>
+  <div class="top-actions"><button class="ghost-btn" id="new-session">＋ NOVA JORNADA</button><button class="icon-btn" id="sheet-open" aria-label="Abrir ficha do personagem">FICHA</button><div class="avatar">A</div></div>
+</header>
+<main class="workspace">
+<aside class="sidebar">
+  <section class="panel profile-card">
+    <div class="profile-art" aria-hidden="true"></div><h2 class="profile-name">Aventureiro</h2><div class="profile-class">VIAJANTE · NÍVEL 04</div>
+    <div class="level-row"><span>Experiência</span><span>680 / 1.000 XP</span></div><div class="bar"><span></span></div>
+    <div class="stat-grid"><div class="stat"><strong>72</strong><small>VIDA</small></div><div class="stat"><strong>38</strong><small>FOCO</small></div><div class="stat"><strong>54</strong><small>VIGOR</small></div></div>
+  </section>
+  <nav class="panel nav-panel panel-pad" aria-label="Navegação da campanha">
+    <div class="section-head"><h3>JORNADA</h3><span class="tiny">01 / 04</span></div>
+    <div class="nav-list">
+      <button class="nav-item active" data-target="story"><span>⌂</span><span>História</span></button>
+      <button class="nav-item" data-target="character"><span>♙</span><span>Personagem</span></button>
+      <button class="nav-item" data-target="inventory"><span>▤</span><span>Inventário</span></button>
+      <button class="nav-item" data-target="journal"><span>✧</span><span>Diário</span></button>
     </div>
-
-    <footer class="pix-footer">
-      <span>© <span data-current-year>2026</span> A.RISE</span>
-      <span>CRIADOR DE MUNDOS.</span>
-    </footer>
-  </main>
-
-  <main class="page portfolio-page" id="portfolio" hidden>
-    <header class="header">
-      <a class="logo" href="./" aria-label="A.RISE, página inicial">A<span>.</span>RISE</a>
-      <span class="header-label">A.RISE · CRIADOR DE MUNDOS</span>
-      <nav class="portfolio-nav" aria-label="Navegação principal">
-        <a href="#projects-title">Projetos</a>
-        <a href="#design-title">Design</a>
-      </nav>
-    </header>
-
-    <section class="hero portfolio-hero" aria-labelledby="portfolio-title">
-      <p class="eyebrow">IDEIAS EM CONSTRUÇÃO. NOVOS MUNDOS A CAMINHO.</p>
-      <h1 id="portfolio-title">O futuro começa<br>com uma <span>ideia.</span></h1>
-      <div class="portfolio-intro">
-        <span class="development-line" aria-hidden="true"></span>
-        <p>Este é o espaço para acompanhar o que estamos criando. Alguns projetos já podem ser explorados; outros ainda estão tomando forma.</p>
-      </div>
-    </section>
-
-    <section class="portfolio-projects" aria-labelledby="projects-title">
-      <div class="portfolio-section-heading">
-        <p class="eyebrow">O QUE ESTAMOS CONSTRUINDO</p>
-        <h2 id="projects-title">Projetos<span>.</span></h2>
-      </div>
-
-      <article class="portfolio-card">
-        <div class="portfolio-card-top"><span class="portfolio-tag">JOGO</span><span class="portfolio-status">PUBLICADO</span></div>
-        <h3>ON RED</h3>
-        <p>
-ON RED é um jogo arcade de sobrevivência que combina reflexos, estratégia e habilidades especiais. Enfrente quadrados perseguidores, desvie de obstáculos e utilize mecânicas como Perfect Timing para eliminar ameaças, Ping Pong para ganhar impulso e destruir hexágonos, e MERGE para recuperar vida e conquistar vantagens. Prepare-se também para uma Boss Fight intensa, com ataques especiais e um confronto que coloca suas habilidades à prova. Sobreviva e descubra até onde consegue chegar!
-</p>
-        <a class="portfolio-link" href="https://playgama.ai/play/mcg3gx7hgipnkt" target="_blank" rel="noopener noreferrer">Jogar ON RED <span aria-hidden="true">↗</span></a>
-      </article>
-
-      <article class="portfolio-card">
-        <div class="portfolio-card-top"><span class="portfolio-tag">FERRAMENTA EDUCATIVA</span><span class="portfolio-status">PUBLICADO</span></div>
-        <h3>HIT LAB</h3>
-        <p>
-O HIT LAB é um laboratório interativo de desenvolvimento de jogos, criado para ensinar como funcionam hitboxes e sistemas de colisão. Explore demonstrações em tempo real, manipule objetos, altere parâmetros e acompanhe as mudanças diretamente no código JavaScript. Aprenda conceitos, teste mecânicas e descubra como construir seus próprios sistemas de colisão.
-</p>
-        <a class="portfolio-link" href="./projetos/hitbox-lab/">Explorar o laboratório <span aria-hidden="true">↗</span></a>
-      </article>
-
-      <article class="portfolio-card">
-        <div class="portfolio-card-top"><span class="portfolio-tag">PLATAFORMA DE PRODUTIVIDADE</span><span class="portfolio-status">EM DESENVOLVIMENTO</span></div>
-        <h3>RITMO</h3>
-        <p>
-Transforme sua rotina em uma jornada de evolução. O RITMO é uma plataforma de organização pessoal gamificada, inspirada em RPGs, que transforma tarefas, hábitos e objetivos em missões. Evolua de nível, acumule XP, desbloqueie conquistas e acompanhe seu progresso. Com um sistema de economia baseado em Microcoins, você aprende a economizar para conquistar recompensas. Personalize seu personagem, estabeleça regras e utilize o Watson, um assistente de IA que organiza sua rotina em missões, agendas e exercícios. Na versão Plus, o RITMO também conta com integração ao GG Fit, expandindo a experiência para o treinamento físico em casa.
-</p>
-        <a class="portfolio-link" href="https://alvexz555.github.io/RITMO/" target="_blank" rel="noopener noreferrer">Acessar projeto <span aria-hidden="true">↗</span></a>
-      </article>
-
-      <article class="portfolio-card">
-        <div class="portfolio-card-top"><span class="portfolio-tag">CATALOGO DIGITAL</span><span class="portfolio-status">PUBLICADO</span></div>
-        <h3>PXT</h3>
-        <p>
-Encontre seu próximo fone sem complicação. A PXT é um catálogo digital especializado em fones de ouvido, criado para facilitar a busca e a escolha do produto ideal. Com uma seleção objetiva de opções, imagens e descrições simplificadas, a plataforma ajuda você a encontrar o que procura sem perder tempo. Ao escolher um produto, você é direcionado ao Mercado Livre para continuar a compra com praticidade e segurança.
-</p>
-        <a class="portfolio-link" href="./pxt.html">Conhecer o projeto <span aria-hidden="true">↗</span></a>
-      </article>
-
-      <article class="portfolio-card">
-        <div class="portfolio-card-top"><span class="portfolio-tag">DIVULGAÇÃO DE JOGO</span><span class="portfolio-status">EM DESENVOLVIMENTO</span></div>
-        <h3>INEVITÁVEL</h3>
-        <p>
-Conheça Inevitável, um jogo original criado pela A.RISE e atualmente em desenvolvimento. Seu site oficial apresenta o universo do jogo, sua história, mecânicas e o sistema de contaminação por meio de uma experiência interativa e visualmente envolvente. Explore informações, assista ao trailer e descubra detalhes do projeto através de elementos que respondem à interação do usuário. Mais do que apresentar um jogo, o site busca despertar curiosidade e aproximar o público de seu universo antes do lançamento.
-</p>
-        <a class="portfolio-link" href="https://alvexz555.github.io/inevitavel-site/" target="_blank" rel="noopener noreferrer">Acessar projeto <span aria-hidden="true">↗</span></a>
-      </article>
-
-      <article class="portfolio-card">
-        <div class="portfolio-card-top"><span class="portfolio-tag">EXPERIÊNCIA DIGITAL</span><span class="portfolio-status">PUBLICADO</span></div>
-        <h3>CONVITE DE ANIVERSÁRIO INTERATIVO</h3>
-        <p>
-Um convite de aniversário interativo, criado para transformar um simples convite em uma experiência digital personalizada. Com uma apresentação visual envolvente, botões interativos e informações importantes sobre o evento, o projeto permite apresentar a localização da festa, sugestões de presentes e outros detalhes para os convidados. Uma solução criativa e personalizada, desenvolvida para tornar a comunicação do evento mais prática, bonita e especial.
-</p>
-        <a class="portfolio-link" href="https://alvexz555.github.io/festa-da-anny/" target="_blank" rel="noopener noreferrer">Acessar projeto <span aria-hidden="true">↗</span></a>
-      </article>
-    </section>
-
-
-    <section class="design-section" aria-labelledby="design-title" id="design">
-      <div class="portfolio-section-heading">
-        <p class="eyebrow">IDENTIDADE, COMPOSIÇÃO E COMUNICAÇÃO VISUAL</p>
-        <h2 id="design-title">Design<span>.</span></h2>
-        <p class="design-intro">Uma segunda perspectiva sobre o que criamos: marcas, conceitos, peças visuais e experiências que dão forma às ideias.</p>
-      </div>
-      <article class="design-feature">
-        <div class="portfolio-card-top"><span class="portfolio-tag">IDENTIDADE VISUAL · ESTUDO DE CASO</span><span class="portfolio-status">PXT</span></div>
-        <p class="design-kicker">DO CONCEITO AO PRODUTO</p>
-        <h3>Pixel Store <span>→</span> PXT</h3>
-        <p>A identidade visual que deu origem ao projeto PXT. Explore o conceito da Pixel Store, suas escolhas visuais e a evolução até se tornar um catálogo digital especializado em fones de ouvido.</p>
-        <a class="portfolio-link portfolio-link-primary" href="./pxt.html">Ver processo criativo <span aria-hidden="true">↗</span></a>
-      </article>
-    </section>
-
-    <section class="journey-section portfolio-support" aria-labelledby="journey-section-title">
-      <p class="eyebrow">APOIE O QUE ESTAMOS CONSTRUINDO</p>
-      <h2 id="journey-section-title">Projetos crescem<br>com apoio<span>.</span></h2>
-      <p>Se quiser contribuir com a A.RISE, você pode apoiar o desenvolvimento dos nossos projetos. A doação é opcional.</p>
-      <a class="portfolio-link" href="#apoio" data-pix-continue-donation>Conhecer as opções de apoio <span aria-hidden="true">↗</span></a>
-    </section>
-
-    <footer class="footer">
-      <span>© <span data-current-year>2026</span> A.RISE</span>
-      <span class="signature">CRIADOR DE MUNDOS<span>.</span></span>
-    </footer>
-  </main>
-
-  <div class="pix-impact-overlay" data-pix-impact hidden aria-hidden="true"></div>
-</body>
-</html>
+  </nav>
+  <section class="panel panel-pad session-panel">
+    <div class="section-head"><h3>SUAS CRÔNICAS</h3><span class="tiny">1 ATIVA</span></div>
+    <div class="session-list"><div class="session"><strong>As cinzas de Valedorn</strong><small>Última sessão · Agora</small></div></div>
+  </section>
+</aside>
+<section class="center">
+  <div class="story-head"><div><h1 class="story-title">As cinzas de Valedorn</h1><div class="story-meta">CAPÍTULO I <span style="color:#705a43">/</span> O CAMINHO PARTIDO · <span id="era-label">ERA ATUAL</span></div></div><span class="chapter-chip">CAMPANHA 001</span></div>
+  <section class="panel scene-card">
+    <div class="scene-art" role="img" aria-label="Paisagem sombria de ruínas antigas sob uma lua pálida"><div class="moon"></div><div class="ruin one"></div><div class="ruin two"></div><div class="ruin three"></div><span class="scene-tag">ILUSTRAÇÃO DA CENA · DEMO</span><div class="scene-caption"><span>VALE DE VALedORN · FRONTEIRA NORTE</span><h2>Onde a estrada termina</h2></div></div>
+  </section>
+  <div id="action-log">
+    <article class="panel narrative">
+      <div class="narrative-top"><div class="narrator-icon">M</div><div class="narrator-name">MESTRE DA CRÔNICA<small>NARRAÇÃO · CENA ATUAL</small></div></div>
+      <p>O vento atravessa as ruínas de Valedorn, carregando cinzas de um incêndio que ninguém parece disposto a explicar. À sua frente, a estrada desaparece sob pedras antigas. Ao longe, uma torre permanece de pé, embora seu topo esteja partido.</p>
+      <p>Você sente o peso do escudo preso às costas. O metal está frio. Há marcas em sua superfície que não estavam ali quando a jornada começou.</p>
+      <p class="quote">“Algumas histórias começam quando tudo já foi perdido.”</p>
+      <p>Um som ecoa entre as construções. Três batidas. Uma pausa. Mais uma. Alguém, ou alguma coisa, está chamando do outro lado da praça.</p>
+    </article>
+  </div>
+  <section class="panel composer">
+    <div class="composer-top"><span class="composer-label">O QUE VOCÊ FAZ?</span><span class="composer-hint">Descreva livremente sua ação · Ctrl + Enter para enviar</span></div>
+    <textarea id="player-action" placeholder="Escreva sua ação, fale com alguém, examine o ambiente ou tente algo inesperado..." aria-label="Descreva sua ação"></textarea>
+    <div class="composer-bottom"><div class="composer-tools"><button class="tool-btn" id="attach-image">＋ Imagem</button><button class="tool-btn" id="dice-roll">⚄ Testar sorte</button></div><button class="send-btn" id="send-action">ENVIAR AÇÃO&nbsp; ↗</button></div>
+  </section>
+</section>
+<aside class="rightbar">
+  <section class="panel right-card"><div class="section-head"><h3>OBJETIVO ATUAL</h3><span class="tiny">MISSÃO</span></div><div class="objective"><div class="objective-icon">⚑</div><div><strong>Investigar o chamado</strong><small>Descubra a origem do som na praça em ruínas.</small></div></div><div class="objective-progress"><div class="bar"><span></span></div><small>PROGRESSO · 0 / 3 PISTAS</small></div></section>
+  <section class="panel right-card"><div class="section-head"><h3>RECURSOS</h3><span class="tiny">STATUS</span></div><div class="resource"><span>Moedas</span><strong>24</strong></div><div class="resource"><span>Poções</span><strong>02</strong></div><div class="resource"><span>Fragmentos</span><strong>07</strong></div><div class="resource"><span>Condição</span><strong style="color:#9baa8b">Estável</strong></div></section>
+  <section class="panel right-card"><div class="section-head"><h3>LINHA DO TEMPO</h3><button class="tool-btn" id="world-tab" style="padding:4px 7px">ATLAS</button></div><div class="timeline"><div class="time-item"><span class="time-dot"></span><div><strong>O mundo antes da queda</strong><small>Registros antigos · 18 anos atrás</small></div></div><div class="time-item"><span class="time-dot"></span><div><strong>A Noite das Cinzas</strong><small>O evento que mudou Valedorn</small></div></div><div class="time-item"><span class="time-dot"></span><div><strong>O caminho partido</strong><small>Você está aqui · Presente</small></div></div></div></section>
+  <section class="panel right-card"><div class="section-head"><h3>ÉPOCA DA CAMPANHA</h3><span class="tiny">LINHA TEMPORAL</span></div><select id="era-select" style="width:100%;background:#0b0d0f;color:#d9cdbb;border:1px solid var(--line);padding:10px;border-radius:3px;font-size:10px"><option value="present">Era atual</option><option value="past">18 anos antes da queda</option><option value="ancient">Era dos primeiros reinos</option></select><p style="font-size:9px;color:var(--muted);line-height:1.6;margin:10px 0 0">A época define quais personagens, eventos e conhecimentos existem nesta jornada.</p></section>
+  <div class="system-note">DEMONSTRAÇÃO VISUAL · Os dados desta tela são fictícios. A narração, o cânone do livro e os sistemas de jogo ainda não estão conectados.</div>
+</aside>
+</main>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-backdrop" id="sheet-modal" role="dialog" aria-modal="true" aria-labelledby="sheet-title"><div class="modal"><div class="modal-head"><h2 id="sheet-title">Ficha do personagem</h2><button class="modal-close" id="sheet-close" aria-label="Fechar">×</button></div><div class="sheet-grid"><div class="sheet-stat"><small>FORÇA</small><strong>12</strong></div><div class="sheet-stat"><small>DESTREZA</small><strong>15</strong></div><div class="sheet-stat"><small>VIGOR</small><strong>14</strong></div><div class="sheet-stat"><small>PERCEPÇÃO</small><strong>11</strong></div><div class="sheet-stat"><small>INTELIGÊNCIA</small><strong>13</strong></div><div class="sheet-stat"><small>VONTADE</small><strong>16</strong></div></div><p class="modal-copy">Ficha ilustrativa para validar a hierarquia visual. Atributos, equipamentos, habilidades e progressão serão definidos pelo sistema oficial do RPG.</p></div></div>
+<script src="js/rpg.js"></script>
+</body></html>
