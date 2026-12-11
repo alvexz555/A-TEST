@@ -73,3 +73,13 @@ document.querySelectorAll('.nav-item').forEach(btn=>btn.addEventListener('click'
 }));
 $('#new-session').addEventListener('click',()=>{if(confirm('Recomeçar O peso da fome... desde a primeira cena?'))restart()});
 log.innerHTML='';renderScene();addEntry('NARRAÇÃO · MYTHIRION RISE','CENA 1 · ADAPTAÇÃO DO LIVRO',scenes[0].text,'M');
+
+const startCanon=$('#start-canon');
+if(startCanon){
+ startCanon.addEventListener('click',()=>{
+  $('#campaign-intro').hidden=true;
+  $('#game-workspace').hidden=false;
+  window.scrollTo({top:0,behavior:'instant'});
+  toast('Rota canônica iniciada. A jornada de Ino começa agora.');
+ });
+}
