@@ -65,3 +65,34 @@ body{background:radial-gradient(ellipse at 50% -20%,rgba(24,111,116,.22),transpa
 .trait-list strong{display:block;font-size:10px;font-weight:600;margin-bottom:4px}
 .trait-list span{display:block;color:#a8b0aa;font-size:9px;line-height:1.5}
 @media(max-width:760px){.ino-facts{grid-column:1/-1}.profile-note{grid-column:1/-1}.suggested-actions{gap:5px}.suggestion{font-size:8px;padding:7px}}
+
+/* Capítulo II: O peso da fome */
+.choice-panel{padding:17px}
+.choice-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:13px}
+.choice-heading p{font-family:Georgia,serif;color:#d9d2c4;font-size:14px;margin:6px 0 0}
+.choice-count{font-size:8px;letter-spacing:.13em;color:#8fdde0;border:1px solid rgba(57,212,220,.22);padding:7px 9px;white-space:nowrap}
+.choice-list{display:grid;gap:8px}
+.choice-button{width:100%;display:grid;grid-template-columns:30px 1fr 18px;align-items:center;gap:11px;text-align:left;padding:13px;background:rgba(57,212,220,.035);border:1px solid rgba(57,212,220,.16);color:var(--paper);border-radius:3px;transition:background .18s,border-color .18s,transform .18s}
+.choice-button:hover{background:rgba(57,212,220,.09);border-color:rgba(57,212,220,.48);transform:translateY(-1px)}
+.choice-number{font-family:var(--serif);font-size:12px;color:#83d7d8}
+.choice-copy strong{display:block;font-size:11px;font-weight:600;margin-bottom:4px}
+.choice-copy small{display:block;color:#9daaa6;font-size:9px;line-height:1.5}
+.choice-arrow{color:#8bcfd0;font-size:13px;text-align:right}
+.choice-foot{display:flex;justify-content:space-between;gap:12px;margin-top:12px;color:#8f9b98;font-size:8px;line-height:1.5}
+.choice-foot span:last-child{color:#78cacc;letter-spacing:.08em;text-align:right}
+.free-action{padding:14px}
+.free-action textarea{width:100%;min-height:66px;resize:vertical;background:#0b0f11;border:1px solid rgba(255,255,255,.1);border-radius:3px;color:#eee4d5;padding:11px;outline:none;font-size:11px;line-height:1.6}
+.free-action textarea:focus{border-color:rgba(57,212,220,.55)}
+.free-action textarea::placeholder{color:#6e7b79}
+.free-note{font-size:8px;color:#8d9996;line-height:1.5}
+.free-action .composer-bottom{gap:10px}
+.narrative-entry .choice-result{color:#9fe0dc;border-left:2px solid var(--cyan);padding-left:12px;margin-top:12px}
+.scene-art.scene-broken{background:linear-gradient(180deg,rgba(5,9,12,.06),rgba(5,9,12,.2) 42%,#0b1418),radial-gradient(ellipse at 50% 80%,rgba(34,190,198,.22),transparent 38%),linear-gradient(115deg,#10191d,#253236 48%,#081014)}
+.scene-art.scene-river{background:linear-gradient(180deg,rgba(5,9,12,.08),rgba(5,9,12,.22) 42%,#0b1418),radial-gradient(ellipse at 50% 86%,rgba(33,112,132,.3),transparent 42%),linear-gradient(115deg,#10191d,#1d3038 48%,#081014)}
+.scene-art.scene-fog{background:linear-gradient(180deg,rgba(5,9,12,.04),rgba(5,9,12,.28) 48%,#0b1418),radial-gradient(ellipse at 50% 70%,rgba(135,147,139,.18),transparent 42%),linear-gradient(115deg,#11191b,#303a39 48%,#0b1114)}
+.scene-art.scene-smoke{background:linear-gradient(180deg,rgba(5,9,12,.08),rgba(5,9,12,.32) 48%,#0b1418),radial-gradient(ellipse at 68% 44%,rgba(169,128,81,.24),transparent 34%),linear-gradient(115deg,#10191d,#292d2a 48%,#080d10)}
+.chapter-end{padding:14px 8px;text-align:center}
+.chapter-end .end-mark{font-size:22px;color:var(--cyan)}
+.chapter-end h3{font-family:var(--serif);font-size:17px;font-weight:500;margin:8px 0}
+.chapter-end p{font-size:11px;line-height:1.7;color:#aab4ae;max-width:430px;margin:0 auto 14px}
+@media(max-width:760px){.choice-panel{padding:13px}.choice-button{padding:11px 9px;grid-template-columns:25px 1fr 15px}.choice-foot{display:block}.choice-foot span{display:block}.choice-foot span:last-child{text-align:left;margin-top:4px}.free-action .composer-bottom{align-items:flex-start;flex-direction:column}.free-action .send-btn{align-self:flex-end}}
