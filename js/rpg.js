@@ -12,3 +12,5 @@ $('#new-session').addEventListener('click',()=>{if(confirm('Começar uma nova jo
 $('#era-select').addEventListener('change',e=>{const label=e.target.options[e.target.selectedIndex].text;$('#era-label').textContent=label.toUpperCase();toast('Época selecionada: '+label)});
 $('#attach-image').addEventListener('click',()=>toast('A geração e o envio de imagens serão conectados em uma etapa futura.'));
 $('#dice-roll').addEventListener('click',()=>{const n=Math.floor(Math.random()*20)+1;toast('Teste demonstrativo: d20 = '+n)});
+
+$('#world-tab').addEventListener('click',()=>toast('Atlas temporal em construção: eras, regiões e eventos históricos.'));
