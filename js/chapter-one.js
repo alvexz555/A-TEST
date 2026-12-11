@@ -65,6 +65,11 @@ function render(){
  $('#objective-title').textContent=s.objective;$('#objective-copy').textContent=s.objectiveCopy;
  $('#home-status').textContent=s.home;$('#group-status').textContent=s.group;$('#trakam-status').textContent=s.trakam;$('#sairon-status').textContent=s.sairon;
  $('#ino-condition').textContent=index<3?'Bebê · experimento genético':index<4?'Sobrevivente · rejeitado':'Sobrevivente · guerra';
+ const age=$('.level-row span:last-child');if(age)age.textContent=index<3?'Bebê · primeiros dias':index<4?'Infância · Riwonda':'14 anos · segunda guerra';
+ const note=$('.profile-note');if(note)note.textContent=index<3?'Um bebê marcado por um experimento genético.':index<4?'Cresceu entre a rejeição de humanos e porkidios.':'Aos 14 anos, presencia a segunda guerra alienígena.';
+ const session=$('.session-list .session strong');if(session)session.textContent='O peso da diferença...';
+ const sessionSub=$('.session-list .session small');if(sessionSub)sessionSub.textContent='Capítulo I · Origens de Ino';
+ const sheetAge=$('.sheet-profile > div:nth-child(2) strong');if(sheetAge)sheetAge.textContent=index<3?'Bebê · primeiros dias':index<4?'Infância · Riwonda':'14 anos · Riwonda';
  $('#chapter-progress').style.width=((index+1)/chapters.length*100)+'%';$('#progress-label').textContent='CAPÍTULO I · EM ANDAMENTO';
  choices.innerHTML='';s.choices.forEach((c,i)=>{const b=document.createElement('button');b.className='choice-button';b.type='button';b.innerHTML='<span class="choice-number">0'+(i+1)+'</span><span class="choice-copy"><strong></strong><small></small></span><span class="choice-arrow">↗</span>';b.querySelector('strong').textContent=c[0];b.querySelector('small').textContent=c[1];b.addEventListener('click',()=>choose(i));choices.append(b)});
 }
@@ -102,6 +107,9 @@ document.addEventListener('click',e=>{
   $('#campaign-intro').hidden=true;$('#game-workspace').hidden=false;
   $('#chapter-title').textContent='O peso da fome...';$('#scene-meta').textContent='CAPÍTULO III · RIWONDA · INO, 16 ANOS';
   $('#ino-condition').textContent='Faminto · sem moradia';
+  const age=$('.level-row span:last-child');if(age)age.textContent='16 anos · R2000';
+  const session=$('.session-list .session strong');if(session)session.textContent='O peso da fome...';
+  const sessionSub=$('.session-list .session small');if(sessionSub)sessionSub.textContent='Capítulo III · Ponte das Luzes';
   return;
  }
  stage=1;index=0;$('#campaign-intro').hidden=true;$('#game-workspace').hidden=false;log.innerHTML='';
