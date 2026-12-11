@@ -96,3 +96,26 @@ body{background:radial-gradient(ellipse at 50% -20%,rgba(24,111,116,.22),transpa
 .chapter-end h3{font-family:var(--serif);font-size:17px;font-weight:500;margin:8px 0}
 .chapter-end p{font-size:11px;line-height:1.7;color:#aab4ae;max-width:430px;margin:0 auto 14px}
 @media(max-width:760px){.choice-panel{padding:13px}.choice-button{padding:11px 9px;grid-template-columns:25px 1fr 15px}.choice-foot{display:block}.choice-foot span{display:block}.choice-foot span:last-child{text-align:left;margin-top:4px}.free-action .composer-bottom{align-items:flex-start;flex-direction:column}.free-action .send-btn{align-self:flex-end}}
+
+/* Tela de apresentação preservada antes da entrada na campanha */
+[hidden]{display:none!important}
+.campaign-intro{min-height:calc(100vh - 68px);padding:clamp(24px,5vw,64px);display:grid;place-items:center;background:radial-gradient(ellipse at 78% 45%,rgba(44,174,181,.10),transparent 42%),linear-gradient(135deg,#0a0d10,#101719 58%,#090b0e)}
+.intro-shell{width:min(1180px,100%);border:1px solid rgba(93,211,215,.2);background:linear-gradient(145deg,rgba(20,29,31,.96),rgba(10,14,17,.98));padding:clamp(22px,4vw,48px);box-shadow:0 28px 90px rgba(0,0,0,.35)}
+.intro-kicker,.intro-label,.intro-footer,.intro-art-top{font-size:10px;letter-spacing:.19em;color:#78d7d9}
+.intro-layout{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(260px,.82fr);gap:clamp(24px,5vw,64px);align-items:stretch;margin-top:28px}
+.intro-copy h1{font-family:var(--serif);font-size:clamp(32px,5vw,58px);font-weight:500;line-height:1.12;margin:14px 0;color:#e9e0d0}
+.intro-lead{color:#d4b77e;font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin:0 0 26px}
+.intro-copy>p:not(.intro-lead){max-width:650px;color:#c4c7c1;line-height:1.9;font-size:14px}
+.intro-copy blockquote{margin:25px 0;padding:8px 0 8px 18px;border-left:2px solid #52cbd0;color:#e3e8df;font-family:var(--serif);font-size:clamp(17px,2vw,22px);font-style:italic;line-height:1.7}
+.intro-copy .intro-note{font-size:11px!important;color:#929e9d!important;border-top:1px solid rgba(255,255,255,.08);padding-top:18px;margin-top:24px}
+.intro-start{margin-top:16px;min-height:52px;padding:0 20px;display:flex;align-items:center;gap:35px;border:1px solid #9b9a69;background:linear-gradient(115deg,#9b8150,#6d6546 55%,#226b70);color:#fff6df;letter-spacing:.13em;font-size:11px}
+.intro-start strong{font-size:18px}.intro-start:hover{filter:brightness(1.12);transform:translateY(-1px)}
+.intro-art{min-height:440px;position:relative;overflow:hidden;border:1px solid rgba(91,211,215,.24);background:linear-gradient(180deg,rgba(5,10,12,.08),rgba(5,10,12,.85)),radial-gradient(ellipse at 50% 68%,rgba(36,180,188,.24),transparent 35%),linear-gradient(125deg,#172528,#263a3b 48%,#0a1114)}
+.intro-art:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 49.8%,rgba(96,215,218,.18) 50%,transparent 50.2%),repeating-linear-gradient(100deg,transparent 0 65px,rgba(255,255,255,.025) 66px 67px)}
+.intro-art:after{content:"";position:absolute;left:-8%;right:-8%;height:24%;bottom:18%;border-top:8px solid rgba(117,137,126,.48);border-bottom:8px solid rgba(117,137,126,.28);transform:perspective(180px) rotateX(15deg);background:repeating-linear-gradient(0deg,transparent 0 22px,rgba(185,154,105,.23) 23px 25px)}
+.intro-art-top{position:absolute;top:20px;left:20px;z-index:1}
+.intro-art-caption{position:absolute;z-index:2;left:24px;right:24px;bottom:28px;display:flex;flex-direction:column;gap:8px}
+.intro-art-caption small{color:#78d7d9;font-size:10px;letter-spacing:.2em}
+.intro-art-caption strong{font-family:var(--serif);font-size:clamp(20px,3vw,30px);font-weight:500}
+.intro-footer{display:flex;justify-content:space-between;gap:12px;border-top:1px solid rgba(255,255,255,.08);margin-top:30px;padding-top:18px;font-size:9px;color:#7f9998}
+@media(max-width:760px){.campaign-intro{padding:18px 12px}.intro-shell{padding:22px 18px}.intro-layout{grid-template-columns:1fr}.intro-art{min-height:230px;grid-row:1}.intro-copy h1{font-size:34px}.intro-footer{flex-direction:column}.intro-start{width:100%;justify-content:space-between}}
