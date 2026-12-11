@@ -77,6 +77,15 @@ function finish(){
  $('#chapter-progress').style.width='100%';$('#progress-label').textContent='CAPÍTULO I · CONCLUÍDO';
 }
 document.addEventListener('click',e=>{
+ const powerButton=e.target.closest('#powers-toggle');
+ if(powerButton){
+  const content=document.querySelector('#powers-content');
+  const expanded=powerButton.getAttribute('aria-expanded')==='true';
+  powerButton.setAttribute('aria-expanded',String(!expanded));
+  content.hidden=expanded;
+ }
+});
+document.addEventListener('click',e=>{
  const btn=e.target.closest('#start-canon');if(!btn)return;
  e.preventDefault();e.stopImmediatePropagation();
  index=0;$('#campaign-intro').hidden=true;$('#game-workspace').hidden=false;log.innerHTML='';
