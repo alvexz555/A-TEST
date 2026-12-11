@@ -119,3 +119,23 @@ body{background:radial-gradient(ellipse at 50% -20%,rgba(24,111,116,.22),transpa
 .intro-art-caption strong{font-family:var(--serif);font-size:clamp(20px,3vw,30px);font-weight:500}
 .intro-footer{display:flex;justify-content:space-between;gap:12px;border-top:1px solid rgba(255,255,255,.08);margin-top:30px;padding-top:18px;font-size:9px;color:#7f9998}
 @media(max-width:760px){.campaign-intro{padding:18px 12px}.intro-shell{padding:22px 18px}.intro-layout{grid-template-columns:1fr}.intro-art{min-height:230px;grid-row:1}.intro-copy h1{font-size:34px}.intro-footer{flex-direction:column}.intro-start{width:100%;justify-content:space-between}}
+
+
+/* Painel de poderes: estrutura futura de habilidades */
+.powers-card{padding:0;overflow:hidden}
+.powers-toggle{width:100%;display:flex;align-items:center;gap:12px;padding:15px 16px;background:transparent;border:0;color:var(--paper);text-align:left;cursor:pointer}
+.powers-symbol{display:grid;place-items:center;width:34px;height:34px;border:1px solid rgba(57,212,220,.25);border-radius:50%;color:#8fdde0;font-size:18px}
+.powers-heading{display:flex;flex:1;flex-direction:column;gap:4px}
+.powers-heading strong{font-size:10px;letter-spacing:.15em}
+.powers-heading small,.powers-intro{font-size:9px;color:#8f9b98;line-height:1.6}
+.powers-chevron{color:#8fdde0;font-size:17px;transition:transform .2s}
+.powers-toggle[aria-expanded="true"] .powers-chevron{transform:rotate(180deg)}
+.powers-content{padding:0 16px 16px;border-top:1px solid rgba(255,255,255,.07)}
+.powers-intro{margin:12px 0}
+.power-unknown-list{display:grid;gap:8px}
+.power-unknown{display:flex;align-items:center;gap:10px;padding:11px;background:rgba(57,212,220,.035);border:1px solid rgba(57,212,220,.13);border-radius:3px}
+.power-lock{display:grid;place-items:center;width:28px;height:28px;border:1px solid rgba(255,255,255,.12);color:#82908e;font-size:13px}
+.power-unknown>span:nth-child(2){display:flex;flex:1;flex-direction:column;gap:4px}
+.power-unknown strong{font-size:9px;color:#c9d0c9;font-weight:600}
+.power-unknown small{font-size:8px;color:#899592}
+.power-status{font-size:8px;letter-spacing:.12em;color:#6f8582}
