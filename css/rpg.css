@@ -139,3 +139,13 @@ body{background:radial-gradient(ellipse at 50% -20%,rgba(24,111,116,.22),transpa
 .power-unknown strong{font-size:9px;color:#c9d0c9;font-weight:600}
 .power-unknown small{font-size:8px;color:#899592}
 .power-status{font-size:8px;letter-spacing:.12em;color:#6f8582}
+
+/* Retrato oficial de Ino enviado pelo criador */
+.profile-art{height:220px;background-color:#0b1012;background-image:linear-gradient(180deg,rgba(8,10,12,.02),rgba(8,10,12,.48)),url('../assets/ino-portrait.svg');background-size:auto 100%;background-position:center;background-repeat:no-repeat;border-bottom:1px solid var(--line)}
+.profile-art:before,.profile-art:after{display:none}
+.choice-feedback{margin:12px 0;padding:13px 15px;border:1px solid rgba(169,74,67,.55);background:rgba(85,25,27,.28);color:#ffd9d9;border-radius:4px;font-size:10px;line-height:1.65;animation:feedback-in .22s ease-out}
+.choice-feedback.success{border-color:rgba(90,165,112,.65);background:rgba(24,83,48,.24);color:#d7ffe2}
+.choice-button.is-correct{border-color:#68b77e;background:rgba(48,130,76,.2);box-shadow:0 0 0 1px rgba(104,183,126,.2),0 0 22px rgba(73,160,99,.12)}
+.choice-button:disabled{cursor:default;opacity:.72;transform:none}
+@keyframes feedback-in{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:760px){.profile-art{height:250px;background-size:auto 100%}}
