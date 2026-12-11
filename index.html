@@ -10,14 +10,14 @@
 <header class="topbar">
   <div class="brand"><div class="brand-mark"><span>MR</span></div><div><div class="brand-name">MYTHIRION RISE</div><div class="brand-sub">UNIVERSO DE ESCUDO QUEBRADO</div></div></div>
   <div class="top-center">CRÔNICAS DE UM MUNDO PARTIDO</div>
-  <div class="top-actions"><button class="ghost-btn" id="new-session">↺ RECOMEÇAR CENA</button><button class="icon-btn" id="sheet-open" aria-label="Abrir ficha de Ino">FICHA DE INO</button><div class="avatar">INO</div></div>
+  <div class="top-actions"><button class="ghost-btn" id="new-session">↺ RECOMEÇAR CAPÍTULO</button><button class="icon-btn" id="sheet-open" aria-label="Abrir ficha de Ino">FICHA DE INO</button><div class="avatar">INO</div></div>
 </header>
 <main class="workspace">
 <aside class="sidebar">
   <section class="panel profile-card">
     <div class="profile-art" aria-hidden="true"></div><h2 class="profile-name">Ino</h2><div class="profile-class">HÍBRIDO HUMANO-PORKIDIO</div>
     <div class="level-row"><span>Idade</span><span>16 anos · R2000</span></div>
-    <div class="ino-facts"><div><span>Origem</span><strong>Riwonda</strong></div><div><span>Condição</span><strong>Faminto · sem moradia</strong></div></div>
+    <div class="ino-facts"><div><span>Origem</span><strong>Riwonda</strong></div><div><span>Condição</span><strong id="ino-condition">Faminto · sem moradia</strong></div></div>
     <div class="profile-note">Quase 17 anos. Um sobrevivente que nunca encontrou um lugar onde pudesse pertencer.</div>
   </section>
   <nav class="panel nav-panel panel-pad" aria-label="Navegação da jornada">
@@ -30,47 +30,54 @@
     </div>
   </nav>
   <section class="panel panel-pad session-panel">
-    <div class="section-head"><h3>CRÔNICA ATUAL</h3><span class="tiny">01</span></div>
-    <div class="session-list"><div class="session"><strong>O peso dos sonhos...</strong><small>Capítulo I · Riwonda</small></div></div>
+    <div class="section-head"><h3>CRÔNICA ATUAL</h3><span class="tiny">02</span></div>
+    <div class="session-list"><div class="session"><strong>O peso da fome...</strong><small>Capítulo II · Ponte das Luzes</small></div></div>
   </section>
 </aside>
 <section class="center">
-  <div class="story-head"><div><h1 class="story-title">O peso dos sonhos...</h1><div class="story-meta">CAPÍTULO I <span style="color:#39d4dc">/</span> R2000 · RIWONDA · INO, 16 ANOS</div></div><span class="chapter-chip">LINHA ORIGINAL</span></div>
+  <div class="story-head"><div><h1 class="story-title" id="chapter-title">O peso da fome...</h1><div class="story-meta" id="scene-meta">CAPÍTULO II / R2000 · RIWONDA · INO, 16 ANOS</div></div><span class="chapter-chip">ROTA CANÔNICA</span></div>
   <section class="panel scene-card">
-    <div class="scene-art bridge-scene" role="img" aria-label="Ponte antiga iluminada sobre um rio escuro em Riwonda, durante a noite"><div class="moon"></div><div class="bridge-rail"></div><div class="bridge-pillar"></div><span class="scene-tag">PONTE DAS LUZES · RiwONDA</span><div class="scene-caption"><span>O ÚNICO LUGAR QUE INO CHAMA DE LAR</span><h2>Quando o mundo o rejeita</h2></div></div>
+    <div class="scene-art bridge-scene" id="scene-art" role="img" aria-label="Ponte de madeira sobre um rio escuro coberto por neblina">
+      <div class="moon"></div><div class="bridge-rail"></div><div class="bridge-pillar"></div>
+      <span class="scene-tag" id="scene-tag">PONTE DAS LUZES · RIWONDA</span>
+      <div class="scene-caption"><span id="scene-kicker">O ABRIGO DE INO</span><h2 id="scene-heading">O dia amanheceu</h2></div>
+    </div>
   </section>
   <div id="action-log">
     <article class="panel narrative">
-      <div class="narrative-top"><div class="narrator-icon">M</div><div class="narrator-name">NARRAÇÃO · MYTHIRION RISE<small>BASEADA NO CAPÍTULO DO LIVRO</small></div></div>
-      <p>O centro de Riwonda ficou para trás. As vozes do Plant Center, o desprezo do gerente e as ameaças dos seguranças ainda ecoam na cabeça de Ino.</p>
-      <p>Ele caminha até a Ponte das Luzes. Desde pequeno, aquele lugar é seu abrigo. A cidade nunca lhe ofereceu um lar, mas a ponte sempre permaneceu ali: antiga, firme, indiferente à sua aparência e à sua origem.</p>
-      <p>Ino está há cinco dias sem comer. Seu aniversário se aproxima. Em Riwonda, completar dezessete anos não significa ter um futuro garantido. Significa continuar sobrevivendo.</p>
-      <p>Sentado à margem do rio, ele observa o buraco no centro da ponte. Imagina consertá-la com as próprias mãos. Imagina ter trabalho, comida, amigos. Um lugar onde seu nome importe.</p>
-      <p class="quote">Naquela noite, Ino adormece sonhando com uma vida diferente. Quando acordasse, a ponte ainda estaria ali. O mundo, não...</p>
-      <p><strong>Ino está prestes a despertar. O que ele fará quando abrir os olhos?</strong></p>
+      <div class="narrative-top"><div class="narrator-icon">M</div><div class="narrator-name">NARRAÇÃO · MYTHIRION RISE<small>ADAPTAÇÃO DO CAPÍTULO ORIGINAL</small></div></div>
+      <p>O dia amanheceu. Acima da ponte, a madeira estremeceu. Ino acordou assustado com o som de cascos batendo contra as tábuas.</p>
+      <p>Duas figuras lutavam por um pedaço de pão. Eram porkidios: grandes, de corpos densos, focinhos alongados e olhos pequenos marcados pela fome. O sangue azul-escuro já manchava parte da ponte.</p>
+      <p>O maior se chamava Trakam. O menor, Sairon. Eram irmãos. Ino permaneceu imóvel enquanto a discussão se transformava em briga.</p>
+      <p class="quote">A palavra “irmão” ecoou na mente de Ino. Ele nunca tivera alguém a quem pudesse chamar assim.</p>
+      <p>A madeira cedeu. A ponte que sempre fora seu abrigo começou a desabar.</p>
     </article>
   </div>
-  <section class="panel composer">
-    <div class="composer-top"><span class="composer-label">O QUE INO FAZ?</span><span class="composer-hint">Você pode escrever qualquer ação · Ctrl + Enter para enviar</span></div>
-    <div class="suggested-actions" aria-label="Ações sugeridas">
-      <button class="suggestion" data-action="Ino acorda e observa o que mudou ao seu redor.">Observar ao redor</button>
-      <button class="suggestion" data-action="Ino procura algo para comer entre seus pertences e os esconderijos da ponte.">Procurar comida</button>
-      <button class="suggestion" data-action="Ino examina o buraco na ponte e pensa em como poderia consertá-lo.">Examinar a ponte</button>
+  <section class="panel choice-panel" id="choice-panel">
+    <div class="choice-heading"><div><span class="composer-label">SUA ESCOLHA</span><p id="choice-prompt">Como Ino reage ao conflito?</p></div><span class="choice-count" id="choice-count">CENA 1 DE 5</span></div>
+    <div class="choice-list" id="choice-list">
+      <button class="choice-button" data-choice="0"><span class="choice-number">01</span><span class="choice-copy"><strong>Manter-se imóvel</strong><small>Ino observa sem interferir, como no relato original.</small></span><span class="choice-arrow">↗</span></button>
+      <button class="choice-button" data-choice="1"><span class="choice-number">02</span><span class="choice-copy"><strong>Observar os irmãos</strong><small>Tentar entender quem são aqueles dois porkidios.</small></span><span class="choice-arrow">↗</span></button>
+      <button class="choice-button" data-choice="2"><span class="choice-number">03</span><span class="choice-copy"><strong>Prestar atenção no pão</strong><small>A fome dos dois desperta a própria fome de Ino.</small></span><span class="choice-arrow">↗</span></button>
     </div>
-    <textarea id="player-action" placeholder="Descreva livremente o que Ino tenta fazer, dizer ou investigar..." aria-label="Descreva a ação de Ino"></textarea>
-    <div class="composer-bottom"><div class="composer-tools"><button class="tool-btn" id="attach-image">＋ Imagem</button><button class="tool-btn" id="dice-roll">⚄ Teste</button></div><button class="send-btn" id="send-action">REALIZAR AÇÃO&nbsp; ↗</button></div>
+    <div class="choice-foot"><span>As escolhas definem a perspectiva de Ino nesta versão canônica.</span><span>OS ACONTECIMENTOS DO LIVRO SÃO PRESERVADOS</span></div>
+  </section>
+  <section class="panel free-action">
+    <div class="composer-top"><span class="composer-label">AÇÃO LIVRE · EXPERIMENTAL</span><span class="composer-hint">Sem interpretação por IA nesta versão</span></div>
+    <textarea id="player-action" placeholder="Registre uma ação ou pensamento de Ino..."></textarea>
+    <div class="composer-bottom"><span class="free-note">A ação fica registrada, mas não altera os eventos canônicos.</span><button class="send-btn" id="send-action">REGISTRAR AÇÃO ↗</button></div>
   </section>
 </section>
 <aside class="rightbar">
-  <section class="panel right-card"><div class="section-head"><h3>SITUAÇÃO ATUAL</h3><span class="tiny">CENA</span></div><div class="objective"><div class="objective-icon">⌖</div><div><strong>Sobreviver em Riwonda</strong><small>Ino precisa encontrar uma forma de se alimentar e continuar vivendo.</small></div></div><div class="objective-progress"><div class="bar"><span></span></div><small>SEM MISSÃO FORMAL · LIVRE EXPLORAÇÃO</small></div></section>
-  <section class="panel right-card"><div class="section-head"><h3>CONDIÇÕES CONHECIDAS</h3><span class="tiny">LIVRO</span></div><div class="resource"><span>Fome</span><strong class="status-warning">Há cinco dias sem comer</strong></div><div class="resource"><span>Moradia</span><strong>Ponte das Luzes</strong></div><div class="resource"><span>Trabalho</span><strong>Desempregado</strong></div><div class="resource"><span>Rede de apoio</span><strong>Nenhuma conhecida</strong></div></section>
-  <section class="panel right-card"><div class="section-head"><h3>LINHA DO TEMPO</h3><button class="tool-btn" id="world-tab" style="padding:4px 7px">CÂNONE</button></div><div class="timeline"><div class="time-item"><span class="time-dot"></span><div><strong>O peso da diferença</strong><small>Infância · experimento e abandono</small></div></div><div class="time-item"><span class="time-dot"></span><div><strong>Segunda guerra alienígena</strong><small>O mundo de Riwonda é transformado</small></div></div><div class="time-item current"><span class="time-dot"></span><div><strong>O peso dos sonhos</strong><small>R2000 · Ino está aqui</small></div></div></div></section>
-  <section class="panel right-card"><div class="section-head"><h3>REGISTRO DA JORNADA</h3><span class="tiny">VERSÃO DEMO</span></div><p class="lore-note">A história começa na linha original do livro. As decisões do jogador poderão criar uma realidade alternativa a partir deste ponto. O passado de Ino não será reescrito.</p></section>
-  <div class="system-note">PROTÓTIPO NARRATIVO · Esta interface usa informações dos capítulos fornecidos. A IA, o inventário persistente e as regras de jogo ainda não estão conectados.</div>
+  <section class="panel right-card"><div class="section-head"><h3>SITUAÇÃO ATUAL</h3><span class="tiny">CENA</span></div><div class="objective"><div class="objective-icon">⌖</div><div><strong id="objective-title">A ponte está em perigo</strong><small id="objective-copy">A discussão entre os irmãos ameaça o único abrigo de Ino.</small></div></div><div class="objective-progress"><div class="bar"><span id="chapter-progress" style="width:20%"></span></div><small id="progress-label">CAPÍTULO EM ANDAMENTO</small></div></section>
+  <section class="panel right-card"><div class="section-head"><h3>PERSONAGENS</h3><span class="tiny">ENCONTRADOS</span></div><div class="resource"><span>Ino</span><strong>Jogador</strong></div><div class="resource"><span>Trakam</span><strong id="trakam-status">Desconhecido</strong></div><div class="resource"><span>Sairon</span><strong id="sairon-status">Desconhecido</strong></div></section>
+  <section class="panel right-card"><div class="section-head"><h3>CONDIÇÕES</h3><span class="tiny">LIVRO</span></div><div class="resource"><span>Fome</span><strong class="status-warning">Sem comida</strong></div><div class="resource"><span>Moradia</span><strong id="home-status">Ponte das Luzes</strong></div><div class="resource"><span>Grupo</span><strong id="group-status">Sozinho</strong></div></section>
+  <section class="panel right-card"><div class="section-head"><h3>REGISTRO DA JORNADA</h3><span class="tiny">CÂNONE</span></div><div class="timeline"><div class="time-item"><span class="time-dot"></span><div><strong>O peso da diferença</strong><small>Infância · origem de Ino</small></div></div><div class="time-item"><span class="time-dot"></span><div><strong>O peso dos sonhos</strong><small>R2000 · a vida na ponte</small></div></div><div class="time-item current"><span class="time-dot"></span><div><strong>O peso da fome</strong><small>Capítulo atual</small></div></div></div><p class="lore-note">Esta é a campanha canônica. As escolhas mudam a perspectiva e os registros da jornada, sem criar acontecimentos que contradigam o livro.</p></section>
+  <div class="system-note">PROTÓTIPO JOGÁVEL · Escolhas roteirizadas e progressão local. Sem Gemini, salvamento em nuvem ou sistema de atributos nesta etapa.</div>
 </aside>
 </main>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<div class="modal-backdrop" id="sheet-modal" role="dialog" aria-modal="true" aria-labelledby="sheet-title"><div class="modal"><div class="modal-head"><h2 id="sheet-title">Ficha de Ino</h2><button class="modal-close" id="sheet-close" aria-label="Fechar">×</button></div><div class="sheet-profile"><div><small>NOME</small><strong>Ino</strong></div><div><small>IDADE / ÉPOCA</small><strong>16 anos · R2000</strong></div><div><small>ORIGEM</small><strong>Riwonda</strong></div><div><small>ESPÉCIE</small><strong>Híbrido humano-porkidio</strong></div></div><h3 class="sheet-section-title">CARACTERÍSTICAS CONFIRMADAS PELO LIVRO</h3><div class="trait-list"><div><strong>Intelecto acelerado</strong><span>Desenvolvimento neural antecipado pela alteração genética.</span></div><div><strong>Agilidade</strong><span>Corpo pequeno e ágil, usado para sobreviver e furtar alimentos.</span></div><div><strong>Sobrevivência</strong><span>Cresceu nas ruas, aprendendo a se virar sem apoio.</span></div><div><strong>Identidade híbrida</strong><span>Rejeitado por humanos e porkidios por sua aparência e origem.</span></div></div><p class="modal-copy">Força, resistência, atributos numéricos, habilidades especiais e equipamentos ainda não foram definidos nos trechos do livro usados nesta demonstração. Não serão inventados nesta ficha.</p></div></div>
+<div class="modal-backdrop" id="sheet-modal" role="dialog" aria-modal="true" aria-labelledby="sheet-title"><div class="modal"><div class="modal-head"><h2 id="sheet-title">Ficha de Ino</h2><button class="modal-close" id="sheet-close" aria-label="Fechar">×</button></div><div class="sheet-profile"><div><small>NOME</small><strong>Ino</strong></div><div><small>IDADE / ÉPOCA</small><strong>16 anos · R2000</strong></div><div><small>ORIGEM</small><strong>Riwonda</strong></div><div><small>ESPÉCIE</small><strong>Híbrido humano-porkidio</strong></div></div><h3 class="sheet-section-title">CARACTERÍSTICAS CONFIRMADAS PELO LIVRO</h3><div class="trait-list"><div><strong>Intelecto acelerado</strong><span>Desenvolvimento neural antecipado pela alteração genética.</span></div><div><strong>Agilidade</strong><span>Corpo pequeno e ágil, usado para sobreviver e furtar alimentos.</span></div><div><strong>Sobrevivência</strong><span>Cresceu nas ruas, aprendendo a se virar sem apoio.</span></div><div><strong>Identidade híbrida</strong><span>Rejeitado por humanos e porkidios por sua aparência e origem.</span></div></div><p class="modal-copy">Atributos numéricos, habilidades especiais e equipamentos ainda não foram definidos pelo material usado nesta demonstração.</p></div></div>
 <script src="js/rpg.js"></script>
 </body></html>
