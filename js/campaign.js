@@ -53,6 +53,21 @@ function startChapter(){log.innerHTML='';render();const c=chapter();
  window.scrollTo({top:0,behavior:'smooth'})}
 
 const TRIGGERS={
+ '0:0:0':{ending:'acolhido',title:'Ser acolhido pela família',desc:'Crescer com colo, casa e nome chamado com carinho.'},
+ '1:2:0':{ending:'ladrao',title:'Roubar comida',desc:'Pegar a fruta que custa uma casa e sair correndo.'},
+ '2:0:1':{ending:'pao',title:'Pegar o pão e correr',desc:'Aproveitar a briga dos irmãos e ficar com o pão.'},
+ '3:4:1':{ending:'esquerda',title:'Ignorar a placa',desc:'Não limpar o musgo e seguir pela esquerda.'},
+ '4:2:0':{ending:'triangulo',title:'Escolher um triângulo',desc:'Estender a mão pro triângulo obscuro, o que absorve.'},
+ '5:1:1':{ending:'blord',title:'Atacar primeiro',desc:'Avançar contra a criatura sem pele.'},
+ '6:0:0':{ending:'queda',title:'Pular da mão',desc:'Saltar da palma do Zeflyn antes que ela se feche.'},
+ '10:2:0':{ending:'nome',title:'Não gravar nada',desc:'A gente lembra. Não precisa de pedra.'},
+ '13:7:1':{ending:'eliminar',title:'Aceitar eliminar',desc:'Derrubar um pilar maligno, como o idoso ofereceu.'},
+ '14:5:1':{ending:'propriedade',title:'Render-se a Cybergrad',desc:'Levantar as mãos e aceitar ser propriedade.'},
+ '15:1:0':{ending:'papel',title:'Rasgar o papel',desc:'Destruir a frase ridícula e jogar no rio.'},
+ '16:4:0':{ending:'olhos',title:'Abrir os olhos',desc:'Encarar a criatura em vez de se esconder dela.'},
+ '17:9:0':{ending:'naoficar',title:'Escolher sumir',desc:'Não ficar. Ser ninguém.'},
+ '20:7:2':{ending:'monstro',title:'Trakam vence a briga',desc:'O golpe acerta Shidda em cheio.'},
+ '21:4:0':{ending:'aguas',title:'Ficar e lutar',desc:'Não remar. Enfrentar Letharg no gelo.'},
  '1:1:2':{ending:'capitao',flag:'capitao',title:'Aceitar a convocação',desc:'Lutar contra a própria cidade em troca de ser capitão.',msg:'Desvio registrado: Ino aceitou a convocação. A história continua — por enquanto.'},
  '9:1:2':{ending:'capitao',needs:'capitao',title:'Esconder o pergaminho e obedecer',desc:'Guardar o segredo do cativeiro e cumprir ordens.',msg:'Sem ter aceitado a convocação, esconder o pergaminho não abre caminho nenhum.'},
  '8:2:1':{ending:'corretor',title:'O tiro passa raspando',desc:'A silhueta se aproxima e Trakam reconhece o irmão antes do segundo tiro.'},
@@ -87,7 +102,7 @@ function renderRoute(){const e=ENDINGS[route],s=e.scenes[routeIndex];
  choices.append(b);en.scrollIntoView({behavior:'smooth',block:'center'})}
 function finishRoute(){const e=ENDINGS[route];
  if(!unlocked.includes(route))unlocked.push(route);save();
- choices.innerHTML='<div class="chapter-end"><span class="end-mark">✦</span><h3></h3><p></p><button class="send-btn" id="back-canon">VOLTAR À ROTA CANÔNICA ↺</button></div>';
+ choices.innerHTML='<div class="chapter-end"><span class="end-mark">✦</span><h3></h3><p></p><button class="send-btn" id="back-canon">VOLTAR À HISTÓRIA ↺</button></div>';
  choices.querySelector('h3').textContent='Final alternativo desbloqueado: '+e.title;
  choices.querySelector('p').textContent='Finais desbloqueados: '+unlocked.length+' de '+Object.keys(ENDINGS).length+'. A história do livro continua esperando a escolha certa.';
  $('#back-canon').addEventListener('click',()=>{route=null;startChapter()});
