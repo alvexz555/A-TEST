@@ -29,12 +29,17 @@ function render(){const c=chapter(),s=c.scenes[sceneIndex];
  $('#chapter-progress').style.width=Math.round(done/total*100)+'%';
  $('#progress-label').textContent=c.label.toUpperCase()+' · '+(chapterIndex+1)+' DE '+CAMPAIGN.length+' CAPÍTULOS';
  const age=$('.level-row span:last-child');if(age)age.textContent=c.age;
- renderChapterList();
+ renderChapterList();renderPowers();
  choices.innerHTML='';
  s.choices.forEach((ch,i)=>{const b=document.createElement('button');b.className='choice-button';b.type='button';
   b.innerHTML='<span class="choice-number">0'+(i+1)+'</span><span class="choice-copy"><strong></strong><small></small></span><span class="choice-arrow">↗</span>';
   const tr=triggerFor(i);b.querySelector('strong').textContent=tr?tr.title:ch[0];b.querySelector('small').textContent=tr?tr.desc:ch[1];
   b.addEventListener('click',()=>choose(i));choices.append(b)})}
+function renderPowers(){const intro=$('#powers-intro'),list=$('#power-list');if(!intro||!list)return;
+ if(chapterIndex>=17){intro.textContent='A antecipação despertou no capítulo 17: Ino vê o futuro segundos antes de acontecer — um Sharingan instável. Usar poderes vai exigir girar um dado virtual: número baixo traz problema, número alto ajuda. A mecânica ativa quando a IA que dita os acontecimentos entrar no jogo.';
+  list.innerHTML='<div class="power-unknown"><span class="power-lock">◉</span><span><strong>Antecipação</strong><small>Categoria: defesa · Desbloqueado no capítulo 17</small></span><span class="power-status">DADO EM BREVE</span></div><div class="power-unknown"><span class="power-lock">?</span><span><strong>Poder não descoberto</strong><small>Categoria: ataque · Bloqueado</small></span><span class="power-status">???</span></div>'}
+ else{intro.textContent='Ino ainda não descobriu seus poderes. Novas habilidades poderão desbloquear ações especiais de ataque ou defesa.';
+  list.innerHTML='<div class="power-unknown"><span class="power-lock">?</span><span><strong>Poder não descoberto</strong><small>Categoria: ataque · Bloqueado</small></span><span class="power-status">???</span></div><div class="power-unknown"><span class="power-lock">?</span><span><strong>Poder não descoberto</strong><small>Categoria: defesa · Bloqueado</small></span><span class="power-status">???</span></div>'}}
 function startChapter(){log.innerHTML='';render();const c=chapter();
  entry('NARRAÇÃO · MYTHIRION RISE',c.label.toUpperCase()+' · CENA 1',c.scenes[0].text);
  window.scrollTo({top:0,behavior:'smooth'})}
