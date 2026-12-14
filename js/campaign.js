@@ -54,13 +54,13 @@ function startChapter(){log.innerHTML='';render();const c=chapter();
 
 const TRIGGERS={
  '1:1:2':{ending:'capitao',flag:'capitao',title:'Aceitar a convocação',desc:'Lutar contra a própria cidade em troca de ser capitão.',msg:'Desvio registrado: Ino aceitou a convocação. A rota canônica continua — por enquanto.'},
- '9:2:2':{ending:'capitao',needs:'capitao',title:'Esconder o pergaminho e obedecer',desc:'Guardar o segredo do cativeiro e cumprir ordens.',msg:'Sem ter aceitado a convocação, esconder o pergaminho não abre caminho nenhum.'},
+ '9:1:2':{ending:'capitao',needs:'capitao',title:'Esconder o pergaminho e obedecer',desc:'Guardar o segredo do cativeiro e cumprir ordens.',msg:'Sem ter aceitado a convocação, esconder o pergaminho não abre caminho nenhum.'},
  '8:2:1':{ending:'corretor',title:'O tiro passa raspando',desc:'A silhueta se aproxima e Trakam reconhece o irmão antes do segundo tiro.'},
  '18:2:1':{ending:'bump',flag:'bump',title:'Pegar a garrafa',desc:'Guardar o Bump concentrado que Lupyter jogou aos pés de Lucky.',msg:'Desvio registrado: Ino pegou a garrafa. A rota canônica continua — por enquanto.'},
  '19:2:1':{ending:'bump',needs:'bump',title:'Beber pra lembrar',desc:'Beber o Bump buscando as memórias que o poder apagou.',msg:'Sem a garrafa, não há o que beber. O caminho continua fechado.'},
  '18:1:1':{ending:'tilt',title:'Aceitar a ordem do Observador',desc:'Eliminar o Tilt, como Lupyter disse que devia ser.'},
- '13:1:2':{ending:'frasco',title:'Não resistir',desc:'Ficar no frasco, onde ninguém rejeita um ponto de luz.'},
- '2:2:0':{ending:'ponte',title:'Ficar na ponte',desc:'Não ir com os irmãos. Ficar com os pedaços do único lar que teve.'}
+ '13:0:1':{ending:'frasco',title:'Não resistir',desc:'Ficar no frasco, onde ninguém rejeita um ponto de luz.'},
+ '2:2:1':{ending:'ponte',title:'Ficar na ponte',desc:'Não ir com os irmãos. Ficar com os pedaços do único lar que teve.'}
 };
 function triggerFor(i){return TRIGGERS[chapterIndex+':'+sceneIndex+':'+i]}
 function startRoute(id){route=id;routeIndex=0;log.innerHTML='';renderRoute();

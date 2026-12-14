@@ -1,154 +1,149 @@
-// Mythirion Rise — dados da campanha (rota canônica de Escudo Quebrado).
-// Baseado nos resumos capítulo por capítulo de escudo-quebrado/leitura.md.
-// Cada cena tem UMA escolha canônica (campo correct); as demais são erradas
-// e serão usadas depois para finais alternativos. Não avançam a história.
+// Mythirion Rise — campanha canônica de Escudo Quebrado (prólogo + caps. 1-21).
+// Reconstruída em 2026-12-14 a partir da leitura integral do texto publicado no Wattpad.
+// Cada cena tem UMA escolha canônica; as erradas são desvios que não avançam.
 window.CAMPAIGN = [
   {
     "id": "prologo",
     "label": "PRÓLOGO",
     "title": "O peso da diferença...",
-    "age": "14 anos",
+    "age": "0–14 anos",
     "place": "Riwonda",
     "scenes": [
       {
-        "tag": "RIWONDA · NASCIMENTO",
-        "kicker": "SEM NARIZ",
+        "tag": "PRÓLOGO · RIWONDA",
+        "kicker": "NASCEU DIFERENTE",
         "heading": "Nasceu diferente",
-        "objective": "Sobreviver ao começo",
-        "objectiveCopy": "Ino nasce sem nariz, é abandonado pela família e vira experimento: DNA humano misturado com porkidio.",
-        "home": "Sem lar",
-        "group": "Sozinho",
-        "condition": "Recém-nascido · sem nariz",
+        "objective": "Nasceu diferente",
+        "objectiveCopy": "Ino nasceu quase humano, mas sem nariz — o primeiro nascimento sem nariz registrado em Riwonda. A própria família o abandonou.",
+        "home": "Riwonda",
+        "group": "Jornada de Ino",
+        "condition": "0–14 anos · Riwonda",
         "art": "scene-fog",
-        "prompt": "O que acontece com o bebê que nasceu sem nariz?",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "Ino nasceu sem nariz. Antes de conhecer qualquer palavra, já conheceu a rejeição: a própria família o abandonou, como quem descarta um erro.",
-          "Em algum lugar entre a ciência e a crueldade, misturaram o DNA dele com DNA porkidio. O nariz humano regenerou — e, uma semana depois, virou um focinho suíno.",
-          "Ele não era humano o bastante para os humanos, nem porkidio o bastante para os porkidios. Nasceu entre dois povos, e nenhum dos dois o quis."
+          "Ino nasceu quase humano, mas sem nariz — o primeiro nascimento sem nariz registrado em Riwonda. A própria família o abandonou.",
+          "Com alguns dias, o nariz humano se regenerou. Era parte de um experimento cruel: DNA humano misturado com DNA porkidio, raça de porcos mutantes criada em laboratório, sem inteligência, só deformações."
         ],
         "choices": [
           [
             "Ser acolhido pela família",
-            "Crescer com um lar e um nome dado com carinho.",
-            "Esse não é o caminho do livro. No cânone, Ino foi abandonado pela família e cresceu sozinho, marcado pelo experimento que lhe deu o focinho. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Crescer com lar e nome dado com carinho.",
+            "Esse não é o caminho do livro. No cânone, sobreviver ao experimento — o nariz regenera — e uma semana depois vira focinho suíno. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
             "Sobreviver ao experimento",
-            "O corpo regenera o nariz — e ganha um focinho suíno uma semana depois.",
-            "Ino sobreviveu ao experimento. O nariz regenerado virou focinho, e a marca dele ficou visível para o mundo inteiro."
+            "O nariz regenera — e uma semana depois vira focinho suíno.",
+            "Com alguns dias, o nariz humano se regenerou. Era parte de um experimento cruel: DNA humano misturado com DNA porkidio, raça de porcos mutantes criada em laboratório, sem inteligência, só deformações."
           ],
           [
             "Nascer como os outros",
-            "Ter um rosto comum e uma infância comum.",
-            "Esse não é o caminho do livro. No cânone, Ino nasceu sem nariz, foi abandonado e misturado com DNA porkidio. A diferença dele começou no nascimento. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Rosto comum, infância comum.",
+            "Esse não é o caminho do livro. No cânone, sobreviver ao experimento — o nariz regenera — e uma semana depois vira focinho suíno. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 1
       },
       {
-        "tag": "RIWONDA · INFÂNCIA",
+        "tag": "PRÓLOGO · RIWONDA",
         "kicker": "MENTE CEDO DEMAIS",
         "heading": "Mente cedo demais",
-        "objective": "Comer para continuar vivo",
-        "objectiveCopy": "A mente de Ino desperta cedo demais. Sozinho, ele cresce comendo lixo e furtando, rejeitado pelos dois povos.",
-        "home": "Ruas de Riwonda",
-        "group": "Sozinho",
-        "condition": "Criança · faminto",
-        "art": "scene-smoke",
-        "prompt": "Como Ino sobrevive à infância sozinho?",
+        "objective": "Mente cedo demais",
+        "objectiveCopy": "Uma semana depois, o DNA porkidio sofreu mutação tardia e a carne do rosto se moldou em focinho suíno. Ino virou anomalia viva, sem pertencer a nenhum mundo.",
+        "home": "Riwonda",
+        "group": "Jornada de Ino",
+        "condition": "0–14 anos · Riwonda",
+        "art": "bridge-scene",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "A mente de Ino despertou cedo demais. Enquanto outras crianças aprendiam a brincar, ele já entendia demais: entendia o olhar das pessoas, o nojo, a distância.",
-          "Cresceu comendo lixo e furtando o que conseguia. Os humanos o rejeitavam pelo focinho; os porkidios, por parecer humano demais. Rejeição dupla, dos dois lados da própria origem.",
-          "Foi assim, com fome e sozinho, que Ino aprendeu a sobreviver antes de aprender a pertencer."
+          "Uma semana depois, o DNA porkidio sofreu mutação tardia e a carne do rosto se moldou em focinho suíno. Ino virou anomalia viva, sem pertencer a nenhum mundo.",
+          "O cérebro dele se desenvolvia rápido demais: conexões neurais aceleradas. Enquanto outros bebês mal compreendiam o mundo, Ino já percebia olhares de repulsa, vozes sussurradas e portas se fechando. Não entendia tudo — mas entendia o suficiente."
+        ],
+        "choices": [
+          [
+            "Fugir ainda bebê",
+            "Achar a saída aberta do laboratório onde foi abandonado.",
+            "O cérebro dele se desenvolvia rápido demais: conexões neurais aceleradas. Enquanto outros bebês mal compreendiam o mundo, Ino já percebia olhares de repulsa, vozes sussurradas e portas se fechando. Não entendia tudo — mas entendia o suficiente."
+          ],
+          [
+            "Ficar no laboratório",
+            "Crescer como cobaia observada.",
+            "Esse não é o caminho do livro. No cânone, fugir ainda bebê — achar a saída aberta do laboratório onde foi abandonado. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Esperar alguém voltar",
+            "Acreditar que a família retorna.",
+            "Esse não é o caminho do livro. No cânone, fugir ainda bebê — achar a saída aberta do laboratório onde foi abandonado. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 0
+      },
+      {
+        "tag": "PRÓLOGO · RIWONDA",
+        "kicker": "SEM LUGAR ONDE COUBESSE",
+        "heading": "Sem lugar onde coubesse",
+        "objective": "Sem lugar onde coubesse",
+        "objectiveCopy": "Ino nunca teve amigos. Cresceu comendo lixo e furtando o que podia, roubando dos porkidios sem ser visto, sobrevivendo nas sombras da cidade.",
+        "home": "Riwonda",
+        "group": "Jornada de Ino",
+        "condition": "0–14 anos · Riwonda",
+        "art": "scene-river",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Ino nunca teve amigos. Cresceu comendo lixo e furtando o que podia, roubando dos porkidios sem ser visto, sobrevivendo nas sombras da cidade.",
+          "Era julgado pelos humanos por carregar sangue porkidio e rejeitado pelos porkidios por parecer humano demais. Desde cedo aprendeu: não havia lugar onde coubesse inteiro."
         ],
         "choices": [
           [
             "Pedir ajuda aos humanos",
-            "Confiar que alguém vai acolher uma criança faminta.",
-            "Esse não é o caminho do livro. No cânone, os humanos rejeitavam Ino pelo focinho, e ele aprendeu a se virar sozinho, comendo lixo e furtando. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Confiar em quem o julga.",
+            "Esse não é o caminho do livro. No cânone, sobreviver nas sombras — furtar, comer lixo, não ser visto. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
             "Viver entre os porkidios",
-            "Procurar o povo do outro lado do DNA dele.",
-            "Esse não é o caminho do livro. No cânone, os porkidios rejeitavam Ino por parecer humano demais. Não havia povo esperando por ele. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Confiar em quem o rejeita.",
+            "Esse não é o caminho do livro. No cânone, sobreviver nas sombras — furtar, comer lixo, não ser visto. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Furtar para sobreviver",
-            "Comer lixo, furtar comida e continuar vivo sozinho.",
-            "Ino furtou, comeu lixo e sobreviveu. A infância dele foi fome, rejeição dupla e uma mente que acordou cedo demais."
+            "Sobreviver nas sombras",
+            "Furtar, comer lixo, não ser visto.",
+            "Era julgado pelos humanos por carregar sangue porkidio e rejeitado pelos porkidios por parecer humano demais. Desde cedo aprendeu: não havia lugar onde coubesse inteiro."
           ]
         ],
         "correct": 2
       },
       {
-        "tag": "RIWONDA · AOS 14 ANOS",
-        "kicker": "A NOITE EM QUE O CÉU SE ABRIU",
+        "tag": "PRÓLOGO · RIWONDA",
+        "kicker": "O CÉU SE ABRIU",
         "heading": "O céu se abriu",
-        "objective": "Atravessar o caos",
-        "objectiveCopy": "A noite em que o céu se abriu transforma a cidade. Ino precisa encontrar uma rota segura em meio à destruição.",
-        "home": "Ruas de Riwonda",
-        "group": "Sozinho",
-        "condition": "Sobrevivente · a noite em que o céu se abriu",
+        "objective": "O céu se abriu",
+        "objectiveCopy": "Aos 14 anos, Ino já sabia que jamais seria aceito. Foi então que o céu se abriu para o horror: luzes verdes e azuis rasgaram a noite, explosões ecoaram, toxinas se espalharam e esp",
+        "home": "Riwonda",
+        "group": "Jornada de Ino",
+        "condition": "0–14 anos · Riwonda",
         "art": "scene-smoke",
-        "prompt": "O que Ino deve fazer para sobreviver ao início da destruição?",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "Quando Ino completou 14 anos, já sabia que jamais seria aceito. Foi então que o céu se abriu para o horror.",
-          "Luzes verdes e azuis rasgaram a noite. Explosões ecoaram entre prédios, e a natureza se despedaçou. Toxinas se espalharam, espécies se transformaram em aberrantes híbridos, e alimentos pulsavam como se tivessem veias.",
-          "Folhas se moviam sozinhas, e criaturas surgiam das sombras dos becos esquecidos. O mundo conhecido deixava de existir diante de seus olhos."
+          "Aos 14 anos, Ino já sabia que jamais seria aceito. Foi então que o céu se abriu para o horror: luzes verdes e azuis rasgaram a noite, explosões ecoaram, toxinas se espalharam e espécies viraram híbridos aberrantes.",
+          "Em meio ao caos, ele sentiu algo impossível de ignorar — como se o próprio céu estivesse observando. Um peso silencioso, uma presença invisível gravada na mente: nada naquele mundo seria igual outra vez."
         ],
         "choices": [
           [
-            "Acompanhar as luzes no céu",
-            "Parar para observar o que está acontecendo acima da cidade.",
-            "Esse não é o caminho do livro. No cânone, ino corre até encontrar abrigo. Quando tenta recuperar o fôlego, percebe uma sensação estranha: como se algo, muito acima dele, estivesse observando. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Sentir o céu observando",
+            "A presença invisível marca Ino para sempre.",
+            "Em meio ao caos, ele sentiu algo impossível de ignorar — como se o próprio céu estivesse observando. Um peso silencioso, uma presença invisível gravada na mente: nada naquele mundo seria igual outra vez."
           ],
           [
-            "Investigar as criaturas nos becos",
-            "Aproximar-se das criaturas para entender o que está acontecendo.",
-            "Esse não é o caminho do livro. No cânone, ino corre até encontrar abrigo. Quando tenta recuperar o fôlego, percebe uma sensação estranha: como se algo, muito acima dele, estivesse observando. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Ignorar o céu",
+            "Tratar como só mais uma explosão.",
+            "Esse não é o caminho do livro. No cânone, sentir o céu observando — a presença invisível marca Ino para sempre. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Procurar abrigo e uma rota de fuga",
-            "Sair da área aberta e buscar proteção entre as estruturas da cidade.",
-            "Ino corre até encontrar abrigo. Quando tenta recuperar o fôlego, percebe uma sensação estranha: como se algo, muito acima dele, estivesse observando."
+            "Fugir de Riwonda",
+            "Deixar a cidade naquela noite.",
+            "Esse não é o caminho do livro. No cânone, sentir o céu observando — a presença invisível marca Ino para sempre. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
-        "correct": 2
-      },
-      {
-        "tag": "RIWONDA · SOB O CÉU",
-        "kicker": "OS OLHOS DO CÉU",
-        "heading": "Algo observa",
-        "objective": "Reagir à presença",
-        "objectiveCopy": "Uma presença invisível parece observar Ino. Ela não se revela nem intervém.",
-        "home": "Ruas de Riwonda",
-        "group": "Sozinho",
-        "condition": "Sobrevivente · marcado pela sensação",
-        "art": "scene-smoke",
-        "prompt": "Como Ino deve reagir à sensação de estar sendo observado?",
-        "text": [
-          "Em meio ao caos, Ino sentiu algo impossível de ignorar, como se o próprio céu estivesse observando. Um peso silencioso, uma presença invisível que gravou em sua mente a certeza de que nada naquele mundo seria igual outra vez.",
-          "Mesmo em meio à destruição, Ino soube que não pertencia a lugar algum: nem aos humanos, nem aos porkidios, nem sequer ao mundo que queimava ao seu redor.",
-          "A sensação permaneceu gravada em sua mente, como se os olhos do céu tivessem marcado cada pensamento, prontos para voltar a observá-lo anos depois."
-        ],
-        "choices": [
-          [
-            "Tentar localizar a presença",
-            "Ino procura uma forma de alcançar aquilo que parece observá-lo.",
-            "Esse não é o caminho do livro. No cânone, ino segue em frente, alerta. A presença não se revela, mas fica gravada em sua memória — anos depois, os olhos do céu voltariam. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
-          ],
-          [
-            "Manter-se alerta e continuar",
-            "Ino reconhece o perigo, mas não tenta enfrentar algo que não compreende.",
-            "Ino segue em frente, alerta. A presença não se revela, mas fica gravada em sua memória — anos depois, os olhos do céu voltariam."
-          ],
-          [
-            "Ignorar a sensação",
-            "Ino decide agir como se nada estivesse acontecendo.",
-            "Esse não é o caminho do livro. No cânone, ino segue em frente, alerta. A presença não se revela, mas fica gravada em sua memória — anos depois, os olhos do céu voltariam. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
-          ]
-        ],
-        "correct": 1
+        "correct": 0
       }
     ]
   },
@@ -157,112 +152,211 @@ window.CAMPAIGN = [
     "label": "CAPÍTULO 1",
     "title": "CONVOCADO AO ERRO",
     "age": "16 anos",
-    "place": "Riwonda · ano R2000",
+    "place": "Riwonda",
     "scenes": [
       {
-        "tag": "RIWONDA · ANO R2000",
-        "kicker": "MAIORIDADE",
+        "tag": "CAPÍTULO 1 · RIWONDA",
+        "kicker": "UM ROSTO MAIS HUMANO",
         "heading": "Um rosto mais humano",
-        "objective": "Recomeçar a vida",
-        "objectiveCopy": "Aos 16, maior de idade em Riwonda, Ino opera o nariz e decide se mudar.",
+        "objective": "Um rosto mais humano",
+        "objectiveCopy": "Após a segunda guerra alienígena, Ino atingiu a maioridade em Riwonda: dezesseis anos, no ano R2000. Decidiu passar por cirurgia para deixar o nariz mais humano.",
         "home": "Riwonda",
-        "group": "Sozinho",
-        "condition": "Em transição · tentando passar por humano",
-        "art": "scene-fog",
-        "prompt": "Como Ino encara o próprio reflexo depois da cirurgia?",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Riwonda",
+        "art": "bridge-scene",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "A guerra ficou para trás, mas não as marcas dela. Aos 16 anos, Ino alcançou a maioridade em Riwonda — e tomou uma decisão que carregava havia tempos.",
-          "Ele operou o nariz, tentando deixar o rosto mais humano. Não era vaidade: era a tentativa de caber em algum lugar, nem que fosse pela aparência.",
-          "Com o rosto ainda em recuperação, Ino decidiu se mudar. Recomeçar em outro canto da cidade, longe dos olhares que já o conheciam."
+          "Após a segunda guerra alienígena, Ino atingiu a maioridade em Riwonda: dezesseis anos, no ano R2000. Decidiu passar por cirurgia para deixar o nariz mais humano.",
+          "Desejando pertencer a algo, resolveu se mudar."
         ],
         "choices": [
           [
-            "Evitar espelhos",
-            "Não olhar para o rosto novo por enquanto.",
-            "Esse não é o caminho do livro. No cânone, ino concentra-se no plano de se mudar. O recomeço é a única direção que ele tem. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Esconder o focinho para sempre",
+            "Nunca sair de casa.",
+            "Esse não é o caminho do livro. No cânone, operar o nariz e se mudar — tentar pertencer a algum lugar. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Testar o rosto na rua",
-            "Observar se as pessoas reagem diferente.",
-            "Esse não é o caminho do livro. No cânone, ino concentra-se no plano de se mudar. O recomeço é a única direção que ele tem. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Operar o nariz e se mudar",
+            "Tentar pertencer a algum lugar.",
+            "Desejando pertencer a algo, resolveu se mudar."
           ],
           [
-            "Focar na mudança",
-            "Pensar só no próximo passo: sair dali.",
-            "Ino concentra-se no plano de se mudar. O recomeço é a única direção que ele tem."
+            "Aceitar ser anomalia",
+            "Não mudar nada.",
+            "Esse não é o caminho do livro. No cânone, operar o nariz e se mudar — tentar pertencer a algum lugar. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
-        "correct": 2
+        "correct": 1
       },
       {
-        "tag": "RIWONDA · CONVOCAÇÃO",
-        "kicker": "A PROPOSTA DE CYBERGRAD",
+        "tag": "CAPÍTULO 1 · RIWONDA",
+        "kicker": "LUTAR CONTRA A PRÓPRIA CIDADE",
         "heading": "Lutar contra a própria cidade",
-        "objective": "Decidir sobre a convocação",
-        "objectiveCopy": "Cybergrad oferece cargo de capitão em troca de lutar contra Riwonda.",
+        "objective": "Lutar contra a própria cidade",
+        "objectiveCopy": "Algum tempo depois, recebeu a convocação de um combatente de Cybergrad: lutar ao lado do exército rival contra a própria cidade. Em troca, cargo de capitão e salário vantajoso.",
         "home": "Riwonda",
-        "group": "Sozinho",
-        "condition": "Pressionado · sob observação",
-        "art": "scene-smoke",
-        "prompt": "Como Ino recebe a proposta de Cybergrad?",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Riwonda",
+        "art": "scene-river",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "A convocação chegou sem pedir licença: Cybergrad, o poder rival, queria Ino do seu lado — lutando contra a própria cidade.",
-          "Em troca, ofereciam o que Riwonda nunca lhe deu: cargo, salário, um lugar. Capitão, diziam. Como se um título apagasse uma vida inteira de rejeição.",
-          "Ino recusou. Mas, ao fazê-lo, sentiu de novo aquela sensação antiga: algo, em algum lugar acima, observando a escolha."
+          "Algum tempo depois, recebeu a convocação de um combatente de Cybergrad: lutar ao lado do exército rival contra a própria cidade. Em troca, cargo de capitão e salário vantajoso.",
+          "Ino recusou. O medo de como Riwonda se transformara apertava o peito, e algo sussurrava que aceitar seria errado. Recusar, porém, não o protegeria: algo continuava observando sua trajetória, causando calafrios na espinha."
         ],
         "choices": [
           [
-            "Recusar em silêncio",
-            "Não dar a Cybergrad nem a satisfação de uma explicação.",
-            "A recusa fica registrada sem palavras. Ino não lutará contra a própria cidade."
+            "Recusar a convocação",
+            "Não lutar contra a própria cidade.",
+            "Ino recusou. O medo de como Riwonda se transformara apertava o peito, e algo sussurrava que aceitar seria errado. Recusar, porém, não o protegeria: algo continuava observando sua trajetória, causando calafrios na espinha."
           ],
           [
-            "Perguntar por que ele",
-            "Querer saber por que escolheram justamente um híbrido rejeitado.",
-            "Esse não é o caminho do livro. No cânone, a recusa fica registrada sem palavras. Ino não lutará contra a própria cidade. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Pedir mais tempo",
+            "Adiar a decisão.",
+            "Esse não é o caminho do livro. No cânone, recusar a convocação — não lutar contra a própria cidade. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Pensar no cargo por um instante",
-            "Imaginar, por um segundo, ter um lugar e um salário.",
-            "Esse não é o caminho do livro. No cânone, a recusa fica registrada sem palavras. Ino não lutará contra a própria cidade. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "ACEITAR",
+            "placeholder trigger",
+            "Esse não é o caminho do livro. No cânone, recusar a convocação — não lutar contra a própria cidade. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 0
       },
       {
-        "tag": "SHOPPING PLANT CENTER",
-        "kicker": "O PREÇO DA FOME",
-        "heading": "Uma fruta pelo preço de uma casa",
-        "objective": "Procurar emprego",
-        "objectiveCopy": "No centro da cidade, Ino descobre o quanto a comida ficou impossível.",
-        "home": "Centro de Riwonda",
-        "group": "Sozinho",
-        "condition": "Faminto · sem trabalho",
-        "art": "scene-fog",
-        "prompt": "O que Ino faz diante da vitrine impossível?",
+        "tag": "CAPÍTULO 1 · RIWONDA",
+        "kicker": "O CENTRO DE RIWONDA",
+        "heading": "O centro de Riwonda",
+        "objective": "O centro de Riwonda",
+        "objectiveCopy": "Ino precisava de emprego. Foi ao centro: animais modificados que voavam, rastejavam e até falavam, ajudando na mobilidade; prédios orgânicos como árvores gigantes; pássaros mutante",
+        "home": "Riwonda",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Riwonda",
+        "art": "scene-smoke",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "Ino foi ao centro procurar emprego no Shopping Plant Center, tentando construir a vida nova com as próprias mãos.",
-          "Lá, viu o tamanho do abismo: uma única fruta mutante custava o equivalente a uma casa. Depois da guerra, comer virou luxo — e ele nunca teve nem o básico.",
-          "Foi então, na porta, que uma sombra imensa surgiu. Grande como três Inos. O dia ainda não tinha terminado de piorar — ou de mudar."
+          "Ino precisava de emprego. Foi ao centro: animais modificados que voavam, rastejavam e até falavam, ajudando na mobilidade; prédios orgânicos como árvores gigantes; pássaros mutantes mestiços, herança de uma explosão esquecida no centro de pesquisas.",
+          "No Shopping Plant Center vendiam defesa, alimentação e magia — mas os preços não eram para o povo pobre. Na infância e adolescência, Ino roubara para sobreviver, por necessidade."
         ],
         "choices": [
           [
-            "Contar o que tem no bolso",
-            "Medir a distância entre ele e aquela fruta.",
-            "Esse não é o caminho do livro. No cânone, ino mantém o foco no trabalho que veio buscar. É nesse momento que a sombra surge na porta. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Roubar comida",
+            "Voltar ao que fazia criança.",
+            "Esse não é o caminho do livro. No cânone, procurar emprego no shopping — entrar e pedir trabalho. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Procurar o gerente",
-            "Insistir na vaga de emprego, mesmo assim.",
-            "Ino mantém o foco no trabalho que veio buscar. É nesse momento que a sombra surge na porta."
+            "Voltar pra ponte",
+            "Desistir por hoje.",
+            "Esse não é o caminho do livro. No cânone, procurar emprego no shopping — entrar e pedir trabalho. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Olhar para a sombra",
-            "Encarar o que quer que tenha aparecido.",
-            "Esse não é o caminho do livro. No cânone, ino mantém o foco no trabalho que veio buscar. É nesse momento que a sombra surge na porta. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Procurar emprego no shopping",
+            "Entrar e pedir trabalho.",
+            "No Shopping Plant Center vendiam defesa, alimentação e magia — mas os preços não eram para o povo pobre. Na infância e adolescência, Ino roubara para sobreviver, por necessidade."
+          ]
+        ],
+        "correct": 2
+      },
+      {
+        "tag": "CAPÍTULO 1 · RIWONDA",
+        "kicker": "UMA FRUTA PELO PREÇO DE UMA CASA",
+        "heading": "Uma fruta pelo preço de uma casa",
+        "objective": "Uma fruta pelo preço de uma casa",
+        "objectiveCopy": "Numa loja de frutas mutantes, Ino se assustou: uma fruta custava o equivalente a uma casa inteira. Depois da guerra, quase toda a comida ficou radioativa; escassez e corrupção fize",
+        "home": "Riwonda",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Riwonda",
+        "art": "scene-broken",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Numa loja de frutas mutantes, Ino se assustou: uma fruta custava o equivalente a uma casa inteira. Depois da guerra, quase toda a comida ficou radioativa; escassez e corrupção fizeram os preços dispararem. Curiosamente, moradia continuava barata.",
+          "Ele esperou horas pelo gerente. Então uma sombra imensa se projetou na porta: grande como três Inos empilhados, espessura de tronco antigo."
+        ],
+        "choices": [
+          [
+            "Esperar o gerente",
+            "Aguentar horas pela chance de emprego.",
+            "Ele esperou horas pelo gerente. Então uma sombra imensa se projetou na porta: grande como três Inos empilhados, espessura de tronco antigo."
+          ],
+          [
+            "Comprar a fruta",
+            "Pagar o preço de uma casa.",
+            "Esse não é o caminho do livro. No cânone, esperar o gerente — aguentar horas pela chance de emprego. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Sair sem falar com ninguém",
+            "Ir embora antes do gerente.",
+            "Esse não é o caminho do livro. No cânone, esperar o gerente — aguentar horas pela chance de emprego. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 0
+      },
+      {
+        "tag": "CAPÍTULO 1 · RIWONDA",
+        "kicker": "CRIATURA IMUNDA",
+        "heading": "Criatura imunda",
+        "objective": "Criatura imunda",
+        "objectiveCopy": "O gerente surgiu: largo e alto demais, passos que faziam o chão vibrar, olhos pequenos avaliando Ino sem curiosidade. Chamou-o de criatura imunda e disse que ele sequer podia ser c",
+        "home": "Riwonda",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Riwonda",
+        "art": "scene-fog",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "O gerente surgiu: largo e alto demais, passos que faziam o chão vibrar, olhos pequenos avaliando Ino sem curiosidade. Chamou-o de criatura imunda e disse que ele sequer podia ser chamado de humano.",
+          "Ino conteve a raiva e se ajoelhou, cabeça no chão, oferecendo-se como servo por algumas moedas. O gerente mandou sair — sua aparência assustaria os clientes — e seguranças de patente baixa, com lanças e escudos, ordenaram: por bem ou por mal."
+        ],
+        "choices": [
+          [
+            "Rebater o gerente",
+            "Responder à altura.",
+            "Esse não é o caminho do livro. No cânone, ajoelhar e implorar — oferecer-se como servo por moedas. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Ajoelhar e implorar",
+            "Oferecer-se como servo por moedas.",
+            "Ino conteve a raiva e se ajoelhou, cabeça no chão, oferecendo-se como servo por algumas moedas. O gerente mandou sair — sua aparência assustaria os clientes — e seguranças de patente baixa, com lanças e escudos, ordenaram: por bem ou por mal."
+          ],
+          [
+            "Atacar os seguranças",
+            "Lutar contra lanças e escudos.",
+            "Esse não é o caminho do livro. No cânone, ajoelhar e implorar — oferecer-se como servo por moedas. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 1
+      },
+      {
+        "tag": "CAPÍTULO 1 · RIWONDA",
+        "kicker": "A PONTE É O LAR",
+        "heading": "A ponte é o lar",
+        "objective": "A ponte é o lar",
+        "objectiveCopy": "Ino caminhou até a Ponte das Luzes, caminho que os pés conheciam melhor que a mente. Para os outros era travessia; para ele, permanência — o único lugar que não o julgava. Ali dorm",
+        "home": "Riwonda",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Riwonda",
+        "art": "bridge-scene",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Ino caminhou até a Ponte das Luzes, caminho que os pés conheciam melhor que a mente. Para os outros era travessia; para ele, permanência — o único lugar que não o julgava. Ali dormia, brincava entre pilares e escondia o pouco alimento que conseguia.",
+          "Fazia cinco dias que não comia. O aniversário de dezessete se aproximava. Olhando o buraco no centro da ponte, imaginava consertá-la, ter trabalho, comida, amigos, um nome. Ao cair no sono, sonhava ser feliz. Quando acordasse, a ponte ainda estaria ali. O mundo, não."
+        ],
+        "choices": [
+          [
+            "Dormir na ponte e sonhar",
+            "Trabalho, comida, amigos, um nome.",
+            "Fazia cinco dias que não comia. O aniversário de dezessete se aproximava. Olhando o buraco no centro da ponte, imaginava consertá-la, ter trabalho, comida, amigos, um nome. Ao cair no sono, sonhava ser feliz. Quando acordasse, a ponte ainda estaria ali. O mundo, não."
+          ],
+          [
+            "Dormir na rua do centro",
+            "Perto das vitrines cheias.",
+            "Esse não é o caminho do livro. No cânone, dormir na ponte e sonhar — trabalho, comida, amigos, um nome. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Voltar ao shopping à noite",
+            "Tentar de novo com o gerente.",
+            "Esse não é o caminho do livro. No cânone, dormir na ponte e sonhar — trabalho, comida, amigos, um nome. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 0
       }
     ]
   },
@@ -271,112 +365,179 @@ window.CAMPAIGN = [
     "label": "CAPÍTULO 2",
     "title": "ONDE O PÃO CAIU",
     "age": "16 anos",
-    "place": "Ponte · Riwonda",
+    "place": "Ponte das Luzes",
     "scenes": [
       {
-        "tag": "PONTE DAS LUZES · RIWONDA",
-        "kicker": "O ABRIGO DE INO",
+        "tag": "CAPÍTULO 2 · PONTE DAS LUZES",
+        "kicker": "O DIA AMANHECEU",
         "heading": "O dia amanheceu",
-        "objective": "A ponte está em perigo",
-        "objectiveCopy": "A discussão entre os irmãos ameaça o único abrigo de Ino.",
+        "objective": "O dia amanheceu",
+        "objectiveCopy": "Acima da ponte, a madeira estremeceu. Ino acordou assustado: duas figuras lutavam por um pedaço de pão, cascos contra a madeira, sangue azul-escuro pintando a ponte.",
         "home": "Ponte das Luzes",
-        "group": "Sozinho",
-        "condition": "Faminto · sem moradia",
-        "art": "bridge-scene",
-        "prompt": "Como Ino acompanha o conflito?",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Ponte das Luzes",
+        "art": "scene-river",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "O dia amanheceu e a madeira da ponte estremeceu sob cascos pesados. Ino acordou assustado: dois porkidios lutavam por um pedaço de pão.",
-          "O maior era Trakam; o menor, Sairon — de nariz parecido com o de Ino. O sangue azul-escuro dos dois já manchava as tábuas.",
-          "A briga cresceu, e uma palavra ecoou na mente de Ino como um sino: irmão. Ele nunca tivera alguém a quem chamar assim. Sairon, menor e desafiador, não recuava: \"Não é dois. Ou divide, ou eu tomo.\""
+          "Acima da ponte, a madeira estremeceu. Ino acordou assustado: duas figuras lutavam por um pedaço de pão, cascos contra a madeira, sangue azul-escuro pintando a ponte.",
+          "Eram porkideos: porcos que aprenderam a andar, falar e pensar como homens. O maior, de presas curvas amareladas; o menor, de nariz parecido com o de Ino."
         ],
         "choices": [
           [
-            "Manter-se imóvel",
-            "Observar sem interferir, como aconteceu.",
-            "Ino permanece imóvel. A briga continua e a madeira começa a ceder."
+            "Observar os dois porkideos",
+            "Entender quem são antes de agir.",
+            "Eram porkideos: porcos que aprenderam a andar, falar e pensar como homens. O maior, de presas curvas amareladas; o menor, de nariz parecido com o de Ino."
           ],
           [
-            "Observar os irmãos",
-            "Tentar entender o vínculo entre os dois.",
-            "Esse não é o caminho do livro. No cânone, ino permanece imóvel. A briga continua e a madeira começa a ceder. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Pegar o pão e correr",
+            "Aproveitar a briga.",
+            "Esse não é o caminho do livro. No cânone, observar os dois porkideos — entender quem são antes de agir. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Prestar atenção no pão",
-            "A fome dos dois desperta a própria fome.",
-            "Esse não é o caminho do livro. No cânone, ino permanece imóvel. A briga continua e a madeira começa a ceder. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Fugir da ponte",
+            "Não se meter.",
+            "Esse não é o caminho do livro. No cânone, observar os dois porkideos — entender quem são antes de agir. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 0
       },
       {
-        "tag": "PONTE DESTRUÍDA · RIO",
-        "kicker": "O ÚNICO LAR",
-        "heading": "A madeira cedeu",
-        "objective": "Sairon está prestes a cair",
-        "objectiveCopy": "A ponte se rompeu com o empurrão de Trakam.",
-        "home": "Ponte destruída",
-        "group": "Sozinho",
-        "condition": "Faminto · abrigo destruído",
-        "art": "scene-broken",
-        "prompt": "O que mais chama a atenção de Ino?",
+        "tag": "CAPÍTULO 2 · PONTE DAS LUZES",
+        "kicker": "FORÇA NÃO É TUDO",
+        "heading": "Força não é tudo",
+        "objective": "Força não é tudo",
+        "objectiveCopy": "— Eu avisei, Sairon. Eu peguei primeiro. — Mentira, Trakam. Você só é maior. Não é mais rápido.",
+        "home": "Ponte das Luzes",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Ponte das Luzes",
+        "art": "scene-smoke",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "Com um empurrão brusco, Trakam lançou o irmão para trás — e a ponte, o único lar de Ino, quebrou.",
-          "Sairon caiu em direção à água junto com o pão. No último instante, Trakam segurou o braço dele e hesitou — a memória da mãe atravessando a raiva: força não é tudo. Pediu perdão pelo impulso.",
-          "Ino assistia à cena com uma dor estranha no peito: o abrigo dele desabava, mas, diante dele, dois irmãos se seguravam um ao outro."
+          "— Eu avisei, Sairon. Eu peguei primeiro. — Mentira, Trakam. Você só é maior. Não é mais rápido.",
+          "— Eu sou o mais velho. — E daí? Mamãe disse que força não é tudo. — Mamãe também disse que a gente não pode passar fome.",
+          "Trakam percebeu Ino: — Não se aproxime, estranho. O pão é meu. Se der mais um passo, te faço virar patê."
         ],
         "choices": [
           [
-            "Olhar para Sairon",
-            "Acompanhar o esforço de Trakam para segurar o irmão.",
-            "Esse não é o caminho do livro. No cânone, trakam reconhece o erro e Sairon o perdoa. Ino guarda aquilo. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Avançar mesmo assim",
+            "Testar a ameaça.",
+            "Esse não é o caminho do livro. No cânone, permanecer imóvel — não dar o passo que Trakam proibiu. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Olhar para a ponte",
-            "A perda do abrigo pesa mais que tudo.",
-            "Esse não é o caminho do livro. No cânone, trakam reconhece o erro e Sairon o perdoa. Ino guarda aquilo. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Permanecer imóvel",
+            "Não dar o passo que Trakam proibiu.",
+            "Trakam percebeu Ino: — Não se aproxime, estranho. O pão é meu. Se der mais um passo, te faço virar patê."
           ],
           [
-            "Ouvir o pedido de perdão",
-            "Prestar atenção no vínculo entre os irmãos.",
-            "Trakam reconhece o erro e Sairon o perdoa. Ino guarda aquilo."
+            "Gritar com os dois",
+            "Mandar pararem.",
+            "Esse não é o caminho do livro. No cânone, permanecer imóvel — não dar o passo que Trakam proibiu. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 1
+      },
+      {
+        "tag": "CAPÍTULO 2 · PONTE DAS LUZES",
+        "kicker": "A MADEIRA CEDEU",
+        "heading": "A madeira cedeu",
+        "objective": "A madeira cedeu",
+        "objectiveCopy": "— Você é grande, Trakam... mas não é dois. Ou divide, ou eu tomo. Sairon avançou, o soco atingiu o estômago do irmão e a briga se espalhou pela ponte.",
+        "home": "Ponte das Luzes",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Ponte das Luzes",
+        "art": "scene-broken",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "— Você é grande, Trakam... mas não é dois. Ou divide, ou eu tomo. Sairon avançou, o soco atingiu o estômago do irmão e a briga se espalhou pela ponte.",
+          "— Não se mete! Isso é entre eu e meu irmão! A palavra ecoou na mente de Ino: meu irmão. Então a madeira cedeu: com um empurrão brusco, Trakam lançou Sairon para trás. A ponte quebrou."
+        ],
+        "choices": [
+          [
+            "FICAR",
+            "placeholder trigger",
+            "Esse não é o caminho do livro. No cânone, ficar e ver a ponte quebrar — o lar de Ino ruindo diante dele. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Pular no rio",
+            "Sair dali nadando.",
+            "Esse não é o caminho do livro. No cânone, ficar e ver a ponte quebrar — o lar de Ino ruindo diante dele. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Ficar e ver a ponte quebrar",
+            "O lar de Ino ruindo diante dele.",
+            "— Não se mete! Isso é entre eu e meu irmão! A palavra ecoou na mente de Ino: meu irmão. Então a madeira cedeu: com um empurrão brusco, Trakam lançou Sairon para trás. A ponte quebrou."
           ]
         ],
         "correct": 2
       },
       {
-        "tag": "MARGEM DO RIO · PONTE",
-        "kicker": "TRÊS CONTRA A FOME",
-        "heading": "Não estamos sozinhos",
-        "objective": "Encontrar comida juntos",
-        "objectiveCopy": "Sem pão e sem abrigo, a cooperação é a única saída imediata.",
-        "home": "Ponte destruída",
-        "group": "Trio em formação",
-        "condition": "Faminto · sem abrigo",
-        "art": "scene-river",
-        "prompt": "Como Ino se abre para os irmãos?",
+        "tag": "CAPÍTULO 2 · PONTE DAS LUZES",
+        "kicker": "TRÊS É MELHOR QUE DOIS",
+        "heading": "Três é melhor que dois",
+        "objective": "Três é melhor que dois",
+        "objectiveCopy": "Sairon caiu na água junto com o pão. No último instante, Trakam segurou o braço do irmão e pediu perdão: não foi assim que a mãe os ensinou. — Eu te perdoo... por pegar meu pão.",
+        "home": "Ponte das Luzes",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Ponte das Luzes",
+        "art": "scene-fog",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "A bolsa de Ino estava vazia. Nenhuma sobra, nenhum pedaço guardado — só a fome que os três dividiam sem saber.",
-          "Ino contou que também tinha fome e que morava naquela ponte. Os irmãos entenderam, então, o que a briga deles tinha destruído.",
-          "Sem pão, sem abrigo e sem solução, nasceu ali uma amizade improvável: procurariam comida juntos, sem líder, em cooperação mútua."
+          "Sairon caiu na água junto com o pão. No último instante, Trakam segurou o braço do irmão e pediu perdão: não foi assim que a mãe os ensinou. — Eu te perdoo... por pegar meu pão.",
+          "Ino olhou a bolsa vazia: — Eu... também tenho fome. — Então por que está olhando? — Porque eu morava aqui. Os três ficaram ali, sem pão, sem abrigo, sem solução. Não eram monstros: eram crianças assustadas.",
+          "— Três é melhor que dois — fungou Trakam. — Podemos procurar comida juntos — assentiu Sairon. Ali nasceu uma amizade. Decidiram que não haveria líder: cooperação mútua."
         ],
         "choices": [
           [
-            "Ir embora sozinho",
-            "Deixar os irmãos e seguir sem ninguém.",
-            "Esse não é o caminho do livro. No cânone, Ino contou que também tinha fome e que morava naquela ponte — e os três decidiram procurar comida juntos. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Formar o trio",
+            "Sem líder, cooperação mútua.",
+            "— Três é melhor que dois — fungou Trakam. — Podemos procurar comida juntos — assentiu Sairon. Ali nasceu uma amizade. Decidiram que não haveria líder: cooperação mútua."
           ],
           [
             "Exigir ser o líder",
-            "Só ajudar se os irmãos obedecerem a ele.",
-            "Esse não é o caminho do livro. No cânone, não houve líder: os três fecharam em cooperação mútua, sem ninguém mandando em ninguém. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Mandar nos irmãos.",
+            "Esse não é o caminho do livro. No cânone, formar o trio — sem líder, cooperação mútua. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Aceitar procurar comida juntos",
-            "Considerar não enfrentar tudo sozinho.",
-            "Os três concordam em cooperar, sem escolher um líder."
+            "Ir embora sozinho",
+            "Recusar a companhia.",
+            "Esse não é o caminho do livro. No cânone, formar o trio — sem líder, cooperação mútua. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
-        "correct": 2
+        "correct": 0
+      },
+      {
+        "tag": "CAPÍTULO 2 · PONTE DAS LUZES",
+        "kicker": "A SILHUETA DO OUTRO LADO",
+        "heading": "A silhueta do outro lado",
+        "objective": "A silhueta do outro lado",
+        "objectiveCopy": "Buscando comida, viram no horizonte, do outro lado do rio, uma silhueta entre a névoa. Forte cheiro de enxofre, céu mais escuro, vento de repente congelante.",
+        "home": "Ponte das Luzes",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Ponte das Luzes",
+        "art": "bridge-scene",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Buscando comida, viram no horizonte, do outro lado do rio, uma silhueta entre a névoa. Forte cheiro de enxofre, céu mais escuro, vento de repente congelante.",
+          "— A gente vai procurar comida lá — decidiu Trakam por todos. — Desde quando você é o líder? — provocou Ino. — Perdi a votação pra líder? — retrucou Sairon. — Olhem pra mim. Sou o maior, o mais forte e o único capaz de salvar vocês quando algo der errado."
+        ],
+        "choices": [
+          [
+            "Ficar na ponte quebrada",
+            "Esperar a comida aparecer.",
+            "Esse não é o caminho do livro. No cânone, seguir para a silhueta — atravessar atrás de comida, juntos. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Seguir para a silhueta",
+            "Atravessar atrás de comida, juntos.",
+            "— A gente vai procurar comida lá — decidiu Trakam por todos. — Desde quando você é o líder? — provocou Ino. — Perdi a votação pra líder? — retrucou Sairon. — Olhem pra mim. Sou o maior, o mais forte e o único capaz de salvar vocês quando algo der errado."
+          ],
+          [
+            "Voltar ao centro de Riwonda",
+            "Tentar o shopping de novo.",
+            "Esse não é o caminho do livro. No cânone, seguir para a silhueta — atravessar atrás de comida, juntos. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 1
       }
     ]
   },
@@ -388,109 +549,174 @@ window.CAMPAIGN = [
     "place": "Rogharum",
     "scenes": [
       {
-        "tag": "ALÉM DA PONTE",
-        "kicker": "O DOMO INVISÍVEL",
+        "tag": "CAPÍTULO 3 · ROGHARUM",
+        "kicker": "A PAISAGEM SOME",
         "heading": "A paisagem some",
-        "objective": "Entender onde estão",
-        "objectiveCopy": "Ao atravessar, as ruínas desaparecem e surge uma floresta impossível.",
+        "objective": "A paisagem some",
+        "objectiveCopy": "Ao atravessarem a ponte, a paisagem mudou abruptamente: a estrutura desapareceu como se jamais tivesse existido. À frente, só uma floresta imensa, sem ruínas nem marcas humanas — a",
         "home": "Rogharum",
-        "group": "Trio unido",
-        "condition": "Desorientado · sem abrigo",
-        "art": "scene-fog",
-        "prompt": "Como Ino reage à floresta que não deveria existir?",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Rogharum",
+        "art": "scene-smoke",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "Ao atravessarem a ponte, a paisagem simplesmente sumiu. Nada de ruínas, nada de marcas humanas: só uma floresta fechada sob um domo invisível.",
-          "Era Rogharum — um território onde o tempo, o clima e a própria realidade não obedeciam às regras que Ino conhecia.",
-          "Os três se olharam sem entender. A fome continuava, o abrigo tinha ficado para trás, e agora nem o mundo era confiável."
+          "Ao atravessarem a ponte, a paisagem mudou abruptamente: a estrutura desapareceu como se jamais tivesse existido. À frente, só uma floresta imensa, sem ruínas nem marcas humanas — apenas uma trilha estreita demais para parecer natural.",
+          "O clima esfriou de forma antinatural. Então começou a chover. Não água: cubos de gelo densos, angulares, duros como pedra, rasgando a pele ao tocar."
         ],
         "choices": [
           [
-            "Testar o domo",
-            "Tocar a barreira invisível para confirmar que ela existe.",
-            "Esse não é o caminho do livro. No cânone, os três permanecem juntos diante do desconhecido, como decidiram. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Continuar pela trilha",
+            "Mesmo sem conhecer o ambiente.",
+            "O clima esfriou de forma antinatural. Então começou a chover. Não água: cubos de gelo densos, angulares, duros como pedra, rasgando a pele ao tocar."
           ],
           [
-            "Observar a floresta",
-            "Procurar sinais de gente ou de comida.",
-            "Esse não é o caminho do livro. No cânone, os três permanecem juntos diante do desconhecido, como decidiram. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Voltar pela ponte",
+            "Procurar a estrutura que sumiu.",
+            "Esse não é o caminho do livro. No cânone, continuar pela trilha — mesmo sem conhecer o ambiente. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Manter o trio junto",
-            "Não deixar ninguém se afastar.",
-            "Os três permanecem juntos diante do desconhecido, como decidiram."
-          ]
-        ],
-        "correct": 2
-      },
-      {
-        "tag": "ROGHARUM · NÉVOA",
-        "kicker": "CHUVA DE GELO",
-        "heading": "Cubos duros como pedra",
-        "objective": "Sobreviver ao clima",
-        "objectiveCopy": "Chove gelo, a névoa traz alucinações e o tempo não obedece.",
-        "home": "Rogharum",
-        "group": "Trio unido",
-        "condition": "Exposto · faminto",
-        "art": "scene-fog",
-        "prompt": "Como Ino atravessa a chuva de gelo e a névoa?",
-        "text": [
-          "A chuva que caiu sobre Rogharum não era de água: eram cubos de gelo duros como pedra, batendo na terra e nos corpos.",
-          "A névoa trazia alucinações, e o tempo parecia escorrer em ritmos diferentes para cada um. Nada ali podia ser medido com as réguas de Riwonda.",
-          "Sobreviver passou a ser o único plano: sair do gelo, não confiar no que os olhos mostravam e continuar juntos."
-        ],
-        "choices": [
-          [
-            "Cobrir a cabeça e correr",
-            "Buscar qualquer cobertura contra o gelo.",
-            "Ino se protege como pode. A chuva de cubos continua sendo a regra do lugar."
-          ],
-          [
-            "Desconfiar das visões",
-            "Tratar tudo que a névoa mostra como mentira.",
-            "Esse não é o caminho do livro. No cânone, ino se protege como pode. A chuva de cubos continua sendo a regra do lugar. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
-          ],
-          [
-            "Seguir o som dos irmãos",
-            "Usar as vozes de Trakam e Sairon como bússola.",
-            "Esse não é o caminho do livro. No cânone, ino se protege como pode. A chuva de cubos continua sendo a regra do lugar. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Esperar a chuva passar parado",
+            "Ficar exposto aos cubos.",
+            "Esse não é o caminho do livro. No cânone, continuar pela trilha — mesmo sem conhecer o ambiente. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 0
       },
       {
-        "tag": "ROGHARUM · ABRIGOS",
-        "kicker": "FORÇA, INTELIGÊNCIA E INSTINTO",
-        "heading": "Três abrigos, três fracassos",
-        "objective": "Construir um abrigo",
-        "objectiveCopy": "Cada um tenta do seu jeito — e os três falham.",
+        "tag": "CAPÍTULO 3 · ROGHARUM",
+        "kicker": "ALUCINAÇÕES",
+        "heading": "Alucinações",
+        "objective": "Alucinações",
+        "objectiveCopy": "A radiação no ar tornava a névoa espessa e instável: sombras onde não havia nada, rostos entre as árvores, sons sem origem. Alucinações.",
         "home": "Rogharum",
-        "group": "Trio unido",
-        "condition": "Faminto · sem abrigo",
-        "art": "scene-river",
-        "prompt": "Qual tentativa Ino acompanha de perto?",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Rogharum",
+        "art": "scene-broken",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "Sem abrigo, cada um tentou resolver do seu jeito: Trakam pela força, Ino pela inteligência, Sairon pelo instinto.",
-          "Os três abrigos falharam, cada um à sua maneira — como se Rogharum fizesse questão de recusar qualquer lógica trazida de fora.",
-          "No fim, restou o humor seco de quem já perdeu tudo: estavam vivos, juntos e sem teto. Era o que havia."
+          "A radiação no ar tornava a névoa espessa e instável: sombras onde não havia nada, rostos entre as árvores, sons sem origem. Alucinações.",
+          "— E se a estrutura nunca tivesse existido? E se fosse apenas um reflexo criado pela própria névoa? Talvez ali o tempo não obedecesse às mesmas regras, como um domo invisível isolando o território da realidade. Aquela área era importante: talvez o início de tudo, ou o momento em que tudo se quebrou."
         ],
         "choices": [
           [
-            "Acompanhar a força de Trakam",
-            "Ver o abrigo bruto do porkidio maior.",
-            "Esse não é o caminho do livro. No cânone, a inteligência também falhou ali. Rogharum não negocia com lógica. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Acreditar em cada rosto",
+            "Seguir as sombras da névoa.",
+            "Esse não é o caminho do livro. No cânone, questionar a realidade do lugar — tempo e clima fora das regras. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Defender o próprio plano",
-            "Acreditar que o cálculo de Ino resolveria.",
-            "A inteligência também falhou ali. Rogharum não negocia com lógica."
+            "Separar-se dos irmãos",
+            "Explorar sozinho.",
+            "Esse não é o caminho do livro. No cânone, questionar a realidade do lugar — tempo e clima fora das regras. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Observar o instinto de Sairon",
-            "Ver o menor se virar do jeito dele.",
-            "Esse não é o caminho do livro. No cânone, a inteligência também falhou ali. Rogharum não negocia com lógica. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Questionar a realidade do lugar",
+            "Tempo e clima fora das regras.",
+            "— E se a estrutura nunca tivesse existido? E se fosse apenas um reflexo criado pela própria névoa? Talvez ali o tempo não obedecesse às mesmas regras, como um domo invisível isolando o território da realidade. Aquela área era importante: talvez o início de tudo, ou o momento em que tudo se quebrou."
+          ]
+        ],
+        "correct": 2
+      },
+      {
+        "tag": "CAPÍTULO 3 · ROGHARUM",
+        "kicker": "TRÊS ABRIGOS, TRÊS FRACASSOS",
+        "heading": "Três abrigos, três fracassos",
+        "objective": "Três abrigos, três fracassos",
+        "objectiveCopy": "O frio ficou insuportável e os três precisavam agir. Trakam cavou com as mãos até sangrar nas rochas — sem teto. Ino moldou paredes de gravetos, barro, vinhas e lama — os cubos des",
+        "home": "Rogharum",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Rogharum",
+        "art": "scene-fog",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "O frio ficou insuportável e os três precisavam agir. Trakam cavou com as mãos até sangrar nas rochas — sem teto. Ino moldou paredes de gravetos, barro, vinhas e lama — os cubos despedaçaram tudo.",
+          "Sairon empilhou troncos e pedras com precisão de castor e subiu orgulhoso: — Meu abrigo não quebrou! — Tá... mas cadê o abrigo? Ino riu: ele esqueceu que precisava caber dentro."
+        ],
+        "choices": [
+          [
+            "Cada um tenta seu abrigo",
+            "Força, inteligência e instinto — todos falham.",
+            "Sairon empilhou troncos e pedras com precisão de castor e subiu orgulhoso: — Meu abrigo não quebrou! — Tá... mas cadê o abrigo? Ino riu: ele esqueceu que precisava caber dentro."
+          ],
+          [
+            "Um abrigo só, planejado",
+            "Juntar os três métodos.",
+            "Esse não é o caminho do livro. No cânone, cada um tenta seu abrigo — força, inteligência e instinto — todos falham. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Não fazer abrigo",
+            "Aguentar o gelo no corpo.",
+            "Esse não é o caminho do livro. No cânone, cada um tenta seu abrigo — força, inteligência e instinto — todos falham. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 0
+      },
+      {
+        "tag": "CAPÍTULO 3 · ROGHARUM",
+        "kicker": "O RAIO E A ÁRVORE",
+        "heading": "O raio e a árvore",
+        "objective": "O raio e a árvore",
+        "objectiveCopy": "Algo se moveu entre as árvores. O céu escureceu, um estalo cortou o silêncio e um raio rasgou as nuvens, atingindo uma árvore antiga ao lado da ponte. O tronco rachou e tombou sobr",
+        "home": "Rogharum",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Rogharum",
+        "art": "bridge-scene",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Algo se moveu entre as árvores. O céu escureceu, um estalo cortou o silêncio e um raio rasgou as nuvens, atingindo uma árvore antiga ao lado da ponte. O tronco rachou e tombou sobre a trilha.",
+          "No mesmo instante, a chuva de gelo cessou por completo e a sensação de serem observados desapareceu. Mas o tronco era largo, espesso e pesado demais: o retorno havia sido encerrado."
+        ],
+        "choices": [
+          [
+            "Escalar o tronco",
+            "Tentar passar por cima.",
+            "Esse não é o caminho do livro. No cânone, aceitar que não há volta — o tronco fecha o caminho de retorno. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Aceitar que não há volta",
+            "O tronco fecha o caminho de retorno.",
+            "No mesmo instante, a chuva de gelo cessou por completo e a sensação de serem observados desapareceu. Mas o tronco era largo, espesso e pesado demais: o retorno havia sido encerrado."
+          ],
+          [
+            "Mover o tronco juntos",
+            "Empurrar até abrir passagem.",
+            "Esse não é o caminho do livro. No cânone, aceitar que não há volta — o tronco fecha o caminho de retorno. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 1
+      },
+      {
+        "tag": "CAPÍTULO 3 · ROGHARUM",
+        "kicker": "A PLACA",
+        "heading": "A placa",
+        "objective": "A placa",
+        "objectiveCopy": "À frente, a trilha se dividia em três caminhos: esquerda, direita e um acesso central interditado, com uma placa antiga, coberta de musgo, inclinada como esquecida pelo tempo.",
+        "home": "Rogharum",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Rogharum",
+        "art": "scene-river",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "À frente, a trilha se dividia em três caminhos: esquerda, direita e um acesso central interditado, com uma placa antiga, coberta de musgo, inclinada como esquecida pelo tempo.",
+          "Os símbolos eram rígidos, fragmentados, como rachaduras na madeira. Nenhum dos três conseguiu discernir. Ino limpou o musgo com a manga: os símbolos formavam uma única linha central, como título, assinatura ou aviso. Ele não sabia como — mas soube ler."
+        ],
+        "choices": [
+          [
+            "Limpar o musgo e ler",
+            "Ino sabe ler o que ninguém lê.",
+            "Os símbolos eram rígidos, fragmentados, como rachaduras na madeira. Nenhum dos três conseguiu discernir. Ino limpou o musgo com a manga: os símbolos formavam uma única linha central, como título, assinatura ou aviso. Ele não sabia como — mas soube ler."
+          ],
+          [
+            "Ignorar a placa",
+            "Seguir sem olhar.",
+            "Esse não é o caminho do livro. No cânone, limpar o musgo e ler — ino sabe ler o que ninguém lê. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Quebrar a placa",
+            "Destruir o aviso.",
+            "Esse não é o caminho do livro. No cânone, limpar o musgo e ler — ino sabe ler o que ninguém lê. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 0
       }
     ]
   },
@@ -502,109 +728,140 @@ window.CAMPAIGN = [
     "place": "Rogharum",
     "scenes": [
       {
-        "tag": "ROGHARUM · SEPARAÇÃO",
-        "kicker": "SOZINHO NA FLORESTA",
+        "tag": "CAPÍTULO 4 · ROGHARUM",
+        "kicker": "O GRUPO SE SEPARA",
         "heading": "O grupo se separa",
-        "objective": "Encontrar o caminho",
-        "objectiveCopy": "Separado dos irmãos, Ino avança por um caminho que não é só floresta.",
+        "objective": "O grupo se separa",
+        "objectiveCopy": "Os três começaram a se afastar. Ino caminhou alguns metros à frente e o ar mudou: as árvores pareciam observá-lo. Pela primeira vez desde que entrou ali, teve certeza: Rogharum não",
         "home": "Rogharum",
-        "group": "Sozinho",
-        "condition": "Separado do trio",
-        "art": "scene-fog",
-        "prompt": "Como Ino lida com a separação?",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Rogharum",
+        "art": "scene-broken",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "Em algum ponto do caminho, o trio se separou. Ino seguiu sozinho pela floresta de Rogharum, onde cada trilha parecia levar a um lugar que não existia no mapa de ninguém.",
-          "A solidão, para ele, não era novidade — era a condição de sempre. Mas ali ela tinha outro peso: o lugar inteiro parecia prestar atenção.",
-          "Foi então que o mundo ao redor começou a se dobrar, e a floresta deu lugar a outra coisa."
+          "Os três começaram a se afastar. Ino caminhou alguns metros à frente e o ar mudou: as árvores pareciam observá-lo. Pela primeira vez desde que entrou ali, teve certeza: Rogharum não estava vazia.",
+          "Algo os observava como um grande olho invisível. O som do próprio pé parecia distante, como se não fosse dele. O vento cessou, o frio penetrava ossos, veias e pensamentos, e o silêncio pesava como mão invisível."
         ],
         "choices": [
           [
-            "Chamar pelos irmãos",
-            "Gritar os nomes de Trakam e Sairon na névoa.",
-            "Esse não é o caminho do livro. No cânone, o silêncio de Ino combina com o lugar. A realidade ao redor começa a se dobrar. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Voltar correndo aos irmãos",
+            "Não ficar sozinho ali.",
+            "Esse não é o caminho do livro. No cânone, continuar andando — mesmo sob o olhar invisível. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Seguir em silêncio",
-            "Avançar sem fazer barulho, como sempre fez.",
-            "O silêncio de Ino combina com o lugar. A realidade ao redor começa a se dobrar."
+            "Continuar andando",
+            "Mesmo sob o olhar invisível.",
+            "Algo os observava como um grande olho invisível. O som do próprio pé parecia distante, como se não fosse dele. O vento cessou, o frio penetrava ossos, veias e pensamentos, e o silêncio pesava como mão invisível."
           ],
           [
-            "Marcar o caminho",
-            "Tentar não se perder ainda mais.",
-            "Esse não é o caminho do livro. No cânone, o silêncio de Ino combina com o lugar. A realidade ao redor começa a se dobrar. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Gritar para o vazio",
+            "Exigir que apareça.",
+            "Esse não é o caminho do livro. No cânone, continuar andando — mesmo sob o olhar invisível. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 1
       },
       {
-        "tag": "O VAZIO",
-        "kicker": "A ESPIRAL",
+        "tag": "CAPÍTULO 4 · ROGHARUM",
+        "kicker": "UM OLHO SEM PUPILA",
         "heading": "Um Olho sem pupila",
-        "objective": "Encarar a visão",
-        "objectiveCopy": "Uma espiral no vazio reflete Ino como ele poderia ser.",
-        "home": "O vazio",
-        "group": "Sozinho",
-        "condition": "Em transe · observado",
-        "art": "scene-smoke",
-        "prompt": "O que Ino faz diante do Olho?",
+        "objective": "Um Olho sem pupila",
+        "objectiveCopy": "A visão se abriu: a realidade se curvou, o ar girou e uma espiral se abriu no vazio. No centro, um Olho sem pupila — onde deveria haver profundidade, havia reflexo. E no reflexo es",
+        "home": "Rogharum",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Rogharum",
+        "art": "scene-fog",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "No vazio, uma espiral girava devagar — e no centro dela, um Olho sem pupila. Não olhava para Ino: refletia Ino, como ele poderia ser.",
-          "Era a sensação da noite da guerra, agora com forma. Algo acima do mundo acompanhava aquele ponto frágil, dividido entre duas naturezas.",
-          "Ino não tinha para onde fugir de um reflexo. Só restava encarar o que o Olho mostrava."
+          "A visão se abriu: a realidade se curvou, o ar girou e uma espiral se abriu no vazio. No centro, um Olho sem pupila — onde deveria haver profundidade, havia reflexo. E no reflexo estava Ino, não como ele era, mas como poderia ser.",
+          "Não era olhar curioso: era olhar que media. Flores aos pés pareciam montanhas; árvores colossais viravam gravetos que cabiam entre dois dedos."
         ],
         "choices": [
           [
-            "Encarar o reflexo",
-            "Olhar para o Ino que poderia ser.",
-            "O reflexo não acusa nem consola. Ele apenas mostra — e Ino guarda a imagem."
+            "Encarar o Olho",
+            "Ver o reflexo do que poderia ser.",
+            "Não era olhar curioso: era olhar que media. Flores aos pés pareciam montanhas; árvores colossais viravam gravetos que cabiam entre dois dedos."
           ],
           [
-            "Procurar a pupila",
-            "Tentar entender para onde o Olho olha.",
-            "Esse não é o caminho do livro. No cânone, o reflexo não acusa nem consola. Ele apenas mostra — e Ino guarda a imagem. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Fechar os olhos",
+            "Recusar a visão.",
+            "Esse não é o caminho do livro. No cânone, encarar o Olho — ver o reflexo do que poderia ser. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Esperar a visão passar",
-            "Não reagir, só atravessar.",
-            "Esse não é o caminho do livro. No cânone, o reflexo não acusa nem consola. Ele apenas mostra — e Ino guarda a imagem. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Atacar a espiral",
+            "Tentar destruir o Olho.",
+            "Esse não é o caminho do livro. No cânone, encarar o Olho — ver o reflexo do que poderia ser. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 0
       },
       {
-        "tag": "AO REDOR DO OLHO",
-        "kicker": "TRÊS TRIÂNGULOS",
+        "tag": "CAPÍTULO 4 · ROGHARUM",
+        "kicker": "OS FUNDAMENTOS",
         "heading": "Os Fundamentos",
-        "objective": "Compreender os pilares",
-        "objectiveCopy": "Três triângulos flutuam: um expande, um absorve, um mede o peso.",
-        "home": "O vazio",
-        "group": "Sozinho",
-        "condition": "Em transe · aprendendo",
-        "art": "scene-fog",
-        "prompt": "Em qual triângulo Ino fixa a atenção?",
+        "objective": "Os Fundamentos",
+        "objectiveCopy": "Ao redor do Olho flutuavam três triângulos em harmonia: um de luz cálida, quase dourada, serena e expansiva; outro ardendo em tons densos, como sombra que aprendeu a brilhar; o ter",
+        "home": "Rogharum",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Rogharum",
+        "art": "bridge-scene",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "Ao redor do Olho flutuavam três triângulos. Um expandia, outro absorvia, e o terceiro media o peso entre os dois.",
-          "Não eram forças em guerra, como Ino poderia imaginar. Eram pilares — fundamentos que sustentavam o mundo em equilíbrio.",
-          "A visão terminou deixando uma certeza estranha: o mundo tinha estrutura, e Ino, de algum modo, fazia parte da conta."
+          "Ao redor do Olho flutuavam três triângulos em harmonia: um de luz cálida, quase dourada, serena e expansiva; outro ardendo em tons densos, como sombra que aprendeu a brilhar; o terceiro não reluzia mais nem menos — equilibrava.",
+          "Não eram símbolos, eram fundamentos: um expandia, um absorvia, o terceiro media o peso entre os dois. Não lutavam. Sustentavam a escala do mundo, sempre observando, sem intervir."
         ],
         "choices": [
           [
-            "O que expande",
-            "Acompanhar a força que cresce e empurra.",
-            "Esse não é o caminho do livro. No cânone, é ele que decide quem carrega o peso. Ino entende que o equilíbrio nunca pede permissão. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Escolher um triângulo",
+            "Tomar partido na harmonia.",
+            "Esse não é o caminho do livro. No cânone, compreender os três — expandir, absorver, equilibrar. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "O que absorve",
-            "Observar a força que recolhe e contém.",
-            "Esse não é o caminho do livro. No cânone, é ele que decide quem carrega o peso. Ino entende que o equilíbrio nunca pede permissão. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Negar o que vê",
+            "Chamar de alucinação e sair.",
+            "Esse não é o caminho do livro. No cânone, compreender os três — expandir, absorver, equilibrar. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "O que mede o peso",
-            "Fixar no triângulo que equilibra os dois.",
-            "É ele que decide quem carrega o peso. Ino entende que o equilíbrio nunca pede permissão."
+            "Compreender os três",
+            "Expandir, absorver, equilibrar.",
+            "Não eram símbolos, eram fundamentos: um expandia, um absorvia, o terceiro media o peso entre os dois. Não lutavam. Sustentavam a escala do mundo, sempre observando, sem intervir."
           ]
         ],
         "correct": 2
+      },
+      {
+        "tag": "CAPÍTULO 4 · ROGHARUM",
+        "kicker": "SEM PESO",
+        "heading": "Sem peso",
+        "objective": "Sem peso",
+        "objectiveCopy": "O triângulo obscuro começou a se expandir, absorvendo luz, espaço e proporção. O do equilíbrio perdeu intensidade. E Ino não foi erguido: ele deixou de ter peso. O mundo desceu, e ",
+        "home": "Rogharum",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Rogharum",
+        "art": "scene-river",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "O triângulo obscuro começou a se expandir, absorvendo luz, espaço e proporção. O do equilíbrio perdeu intensidade. E Ino não foi erguido: ele deixou de ter peso. O mundo desceu, e ele estava a metros do chão, sem força segurando — havia ausência, um ajuste.",
+          "Choque mental, náusea, dor de cabeça profunda. Tudo quebrou, o mundo voltou — mas a dor ficou, pequena e latente. A gravidade retornou de uma vez e Ino despencou entre as pedras, mãos trêmulas cravadas na poeira, vozes dos irmãos vindo de muito longe."
+        ],
+        "choices": [
+          [
+            "Despencar de volta",
+            "A gravidade retorna de uma vez.",
+            "Choque mental, náusea, dor de cabeça profunda. Tudo quebrou, o mundo voltou — mas a dor ficou, pequena e latente. A gravidade retornou de uma vez e Ino despencou entre as pedras, mãos trêmulas cravadas na poeira, vozes dos irmãos vindo de muito longe."
+          ],
+          [
+            "Flutuar para longe",
+            "Não voltar ao chão.",
+            "Esse não é o caminho do livro. No cânone, despencar de volta — a gravidade retorna de uma vez. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Controlar a queda",
+            "Pousar como herói.",
+            "Esse não é o caminho do livro. No cânone, despencar de volta — a gravidade retorna de uma vez. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 0
       }
     ]
   },
@@ -613,112 +870,143 @@ window.CAMPAIGN = [
     "label": "CAPÍTULO 5",
     "title": "A DESORDEM",
     "age": "16 anos",
-    "place": "Rogharum",
+    "place": "Rogharum · caminho central",
     "scenes": [
       {
-        "tag": "ROGHARUM · CAMINHO CENTRAL",
-        "kicker": "TRAKAM SOZINHO",
+        "tag": "CAPÍTULO 5 · ROGHARUM · CAMINHO CENTRAL",
+        "kicker": "UMA MOCHILA DE VINHAS",
         "heading": "Uma mochila de vinhas",
-        "objective": "Preparar-se para o pior",
-        "objectiveCopy": "Trakam prepara uma mochila de vinhas caso Ino perca o controle.",
-        "home": "Rogharum",
-        "group": "Trakam sozinho",
-        "condition": "Preocupado com Ino",
+        "objective": "Uma mochila de vinhas",
+        "objectiveCopy": "Trakam seguia pelo caminho central até parar: precisava de recursos. Se Ino perdesse o controle, alguém teria que contê-lo. Arrancou vinhas grossas e entrelaçou com firmeza, moldan",
+        "home": "Rogharum · caminho central",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Rogharum · caminho central",
         "art": "scene-fog",
-        "prompt": "Como acompanhar a preparação de Trakam?",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "Enquanto Ino enfrentava a visão, Trakam seguia sozinho pelo caminho central de Rogharum.",
-          "Ele preparou uma mochila de vinhas — não para si, mas para o caso de Ino perder o controle. Era o jeito dele de cuidar: com as mãos, antes do problema.",
-          "A floresta, porém, tinha outros planos para aquele caminho. Algo se aproximava entre as árvores."
+          "Trakam seguia pelo caminho central até parar: precisava de recursos. Se Ino perdesse o controle, alguém teria que contê-lo. Arrancou vinhas grossas e entrelaçou com firmeza, moldando uma mochila improvisada.",
+          "O trabalho era mecânico, controlado. Melhor focar nas mãos do que pensar no que poderia dar errado. Então o som ecoou: não natural, agoniante, vibrando por dentro como cordas tensionadas."
         ],
         "choices": [
           [
-            "Valorizar o cuidado",
-            "Reconhecer o gesto de Trakam por Ino.",
-            "A mochila de vinhas fica pronta. Trakam cuida do seu jeito: se preparando."
+            "Seguir sem parar",
+            "Não perder tempo com recursos.",
+            "Esse não é o caminho do livro. No cânone, fazer a mochila de vinhas — preparar-se para conter Ino. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Estranhar a solidão dele",
-            "Notar que o mais forte também está sozinho.",
-            "Esse não é o caminho do livro. No cânone, a mochila de vinhas fica pronta. Trakam cuida do seu jeito: se preparando. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Fazer a mochila de vinhas",
+            "Preparar-se para conter Ino.",
+            "O trabalho era mecânico, controlado. Melhor focar nas mãos do que pensar no que poderia dar errado. Então o som ecoou: não natural, agoniante, vibrando por dentro como cordas tensionadas."
           ],
           [
-            "Prestar atenção nos sons",
-            "Ouvir o que se aproxima entre as árvores.",
-            "Esse não é o caminho do livro. No cânone, a mochila de vinhas fica pronta. Trakam cuida do seu jeito: se preparando. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Voltar aos outros",
+            "Não andar sozinho.",
+            "Esse não é o caminho do livro. No cânone, fazer a mochila de vinhas — preparar-se para conter Ino. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 1
+      },
+      {
+        "tag": "CAPÍTULO 5 · ROGHARUM · CAMINHO CENTRAL",
+        "kicker": "A CRIATURA SEM PELE",
+        "heading": "A criatura sem pele",
+        "objective": "A criatura sem pele",
+        "objectiveCopy": "Um vulto saiu das sombras como erro inserido na realidade: sem pele, corpo sob camada translúcida como vidro úmido, veias grossas pulsando, gotas caindo a cada passo. Duas pernas, ",
+        "home": "Rogharum · caminho central",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Rogharum · caminho central",
+        "art": "bridge-scene",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Um vulto saiu das sombras como erro inserido na realidade: sem pele, corpo sob camada translúcida como vidro úmido, veias grossas pulsando, gotas caindo a cada passo. Duas pernas, três braços, dedos como tentáculos curtos.",
+          "A cabeça era grande demais. As bocas se abriam em camadas de mandíbulas, engrenagens de carne. Costelas emergiam das costas como armadura. E olhos espalhados pelo corpo, todos fixos nele. Não havia curiosidade nem raiva: havia reconhecimento."
+        ],
+        "choices": [
+          [
+            "Encarar a criatura",
+            "Olhos por todo o corpo, fixos em Trakam.",
+            "A cabeça era grande demais. As bocas se abriam em camadas de mandíbulas, engrenagens de carne. Costelas emergiam das costas como armadura. E olhos espalhados pelo corpo, todos fixos nele. Não havia curiosidade nem raiva: havia reconhecimento."
+          ],
+          [
+            "Atacar primeiro",
+            "Avançar antes que ela avance.",
+            "Esse não é o caminho do livro. No cânone, encarar a criatura — olhos por todo o corpo, fixos em Trakam. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Fingir-se de morto",
+            "Cair e não se mexer.",
+            "Esse não é o caminho do livro. No cânone, encarar a criatura — olhos por todo o corpo, fixos em Trakam. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 0
       },
       {
-        "tag": "ROGHARUM · FLORESTA",
-        "kicker": "O ERRO NA REALIDADE",
-        "heading": "A criatura sem pele",
-        "objective": "Enfrentar o impossível",
-        "objectiveCopy": "Surge uma criatura que não deveria existir em mundo nenhum.",
-        "home": "Rogharum",
-        "group": "Trakam sozinho",
-        "condition": "Em perigo",
-        "art": "scene-smoke",
-        "prompt": "Como Trakam reage à criatura?",
+        "tag": "CAPÍTULO 5 · ROGHARUM · CAMINHO CENTRAL",
+        "kicker": "PRESENÇA, NÃO PERSEGUIÇÃO",
+        "heading": "Presença, não perseguição",
+        "objective": "Presença, não perseguição",
+        "objectiveCopy": "O mundo distorceu: árvores alongadas como sombras, chão ondulando, coração alto demais. Trakam piscou e a criatura estava mais perto, sem se mover — como se a distância fosse escol",
+        "home": "Rogharum · caminho central",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Rogharum · caminho central",
+        "art": "scene-river",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "A criatura não tinha pele: uma camada translúcida cobria o corpo, com três braços, bocas em camadas e costelas para fora, como uma armadura de ossos.",
-          "Olhos se espalhavam pelo corpo inteiro. Não era um animal de Rogharum — era um erro inserido na realidade, algo que o mundo não tinha decidido aceitar.",
-          "Diante daquilo, força e instinto pareciam ferramentas pequenas demais."
+          "O mundo distorceu: árvores alongadas como sombras, chão ondulando, coração alto demais. Trakam piscou e a criatura estava mais perto, sem se mover — como se a distância fosse escolha dela.",
+          "Ele correu, galhos rasgando a pele. Olhou para trás: ela estava à mesma distância, constante, absoluta, como se estivesse presa a ele — ou ele a ela. Os olhos agora estavam nas árvores, no chão, no céu. Não era perseguição: era presença."
         ],
         "choices": [
           [
-            "Encarar os olhos",
-            "Sustentar o olhar da criatura.",
-            "Esse não é o caminho do livro. No cânone, o recuo não resolve: a criatura continua ali, errada, existindo. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Parar e conversar",
+            "Perguntar o que ela quer.",
+            "Esse não é o caminho do livro. No cânone, correr — fugir da certeza, não dela. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Proteger a mochila",
-            "Não perder o que preparou para Ino.",
-            "Esse não é o caminho do livro. No cânone, o recuo não resolve: a criatura continua ali, errada, existindo. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Subir numa árvore",
+            "Buscar altura.",
+            "Esse não é o caminho do livro. No cânone, correr — fugir da certeza, não dela. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Recuar devagar",
-            "Não provocar o que não se entende.",
-            "O recuo não resolve: a criatura continua ali, errada, existindo."
+            "Correr",
+            "Fugir da certeza, não dela.",
+            "Ele correu, galhos rasgando a pele. Olhou para trás: ela estava à mesma distância, constante, absoluta, como se estivesse presa a ele — ou ele a ela. Os olhos agora estavam nas árvores, no chão, no céu. Não era perseguição: era presença."
           ]
         ],
         "correct": 2
       },
       {
-        "tag": "ROGHARUM · DESORDEM",
-        "kicker": "O QUE NÃO DEVERIA EXISTIR",
-        "heading": "A realidade falha",
-        "objective": "Sobreviver ao encontro",
-        "objectiveCopy": "A criatura é um erro — e erros, em Rogharum, têm consequência.",
-        "home": "Rogharum",
-        "group": "Trio separado",
-        "condition": "Em perigo · desorientado",
+        "tag": "CAPÍTULO 5 · ROGHARUM · CAMINHO CENTRAL",
+        "kicker": "SILÊNCIO",
+        "heading": "Silêncio",
+        "objective": "Silêncio",
+        "objectiveCopy": "O ar ficou irrespirável. Trakam tropeçou, tentou se levantar, o coração bateu forte demais e uma dor aguda atravessou o peito.",
+        "home": "Rogharum · caminho central",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Rogharum · caminho central",
         "art": "scene-smoke",
-        "prompt": "O que fica desse encontro?",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "A desordem tinha nome e forma: aquilo não pertencia ao mundo, e o mundo parecia saber disso.",
-          "Para Trakam, ficou a certeza de que Rogharum não era só uma floresta estranha — era um lugar onde a realidade falhava e deixava vazar coisas.",
-          "O trio seguia separado, cada um diante da própria versão do impossível."
+          "O ar ficou irrespirável. Trakam tropeçou, tentou se levantar, o coração bateu forte demais e uma dor aguda atravessou o peito.",
+          "Tum— Silêncio. O corpo caiu inerte contra a terra."
         ],
         "choices": [
           [
-            "Guardar a imagem",
-            "Não esquecer o que a criatura era.",
-            "Esse não é o caminho do livro. No cânone, trakam continua. A desordem fica para trás, mas não resolvida. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Cair inerte",
+            "O coração para; o corpo cai.",
+            "Tum— Silêncio. O corpo caiu inerte contra a terra."
           ],
           [
-            "Pensar em Ino e Sairon",
-            "Temer pelo que os outros estão enfrentando.",
-            "Esse não é o caminho do livro. No cânone, trakam continua. A desordem fica para trás, mas não resolvida. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Levantar e lutar",
+            "Vencer a criatura no braço.",
+            "Esse não é o caminho do livro. No cânone, cair inerte — o coração para; o corpo cai. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Seguir em frente",
-            "Não parar diante do erro.",
-            "Trakam continua. A desordem fica para trás, mas não resolvida."
+            "Pedir socorro gritando",
+            "Chamar Ino e Sairon.",
+            "Esse não é o caminho do livro. No cânone, cair inerte — o coração para; o corpo cai. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
-        "correct": 2
+        "correct": 0
       }
     ]
   },
@@ -730,109 +1018,174 @@ window.CAMPAIGN = [
     "place": "Rogharum",
     "scenes": [
       {
-        "tag": "ROGHARUM · FLORESTA",
-        "kicker": "A MÃO COLOSSAL",
+        "tag": "CAPÍTULO 6 · ROGHARUM",
+        "kicker": "O ZEFLYN",
         "heading": "O Zeflyn",
-        "objective": "Escapar do colosso",
-        "objectiveCopy": "Sairon é apanhado pela mão de uma criatura de pele rochosa.",
+        "objective": "O Zeflyn",
+        "objectiveCopy": "Sairon avançava com cautela quando a neblina começou a ser sugada por algo invisível. Um estrondo profundo, o chão tremendo — e ele viu: um Zeflyn colossal, cada passo um terremoto",
         "home": "Rogharum",
-        "group": "Sairon sozinho",
-        "condition": "Capturado · em perigo",
-        "art": "scene-smoke",
-        "prompt": "Como Sairon reage nas mãos do Zeflyn?",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Rogharum",
+        "art": "bridge-scene",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "A mão que apanhou Sairon era colossal: pele rochosa, veias azuladas correndo como rios sob a pedra. O Zeflyn o segurava como quem segura um brinquedo.",
-          "Sairon, o menor dos três, o mais rápido, não tinha para onde correr dentro daquela mão. A força do irmão e a inteligência de Ino estavam longe.",
-          "Foi então que uma figura apareceu entre as árvores — alguém que ninguém conhecia, vindo em socorro."
+          "Sairon avançava com cautela quando a neblina começou a ser sugada por algo invisível. Um estrondo profundo, o chão tremendo — e ele viu: um Zeflyn colossal, cada passo um terremoto contido.",
+          "Antes que reagisse, tudo escureceu: estava suspenso na mão da criatura, dedos grossos como pilares, veias azuladas sob pele quase rochosa. Se aquela mão se fechasse, seria o fim."
         ],
         "choices": [
           [
-            "Se debater",
-            "Tentar escapar da mão do colosso.",
-            "A mão rochosa não cede. Sairon continua preso quando o mascarado surge."
+            "Pular da mão",
+            "Arriscar a queda.",
+            "Esse não é o caminho do livro. No cânone, ficar na mão do Zeflyn — equilibrar-se na palma viva. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Gritar por Trakam",
-            "Chamar o irmão, mesmo longe.",
-            "Esse não é o caminho do livro. No cânone, a mão rochosa não cede. Sairon continua preso quando o mascarado surge. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Ficar na mão do Zeflyn",
+            "Equilibrar-se na palma viva.",
+            "Antes que reagisse, tudo escureceu: estava suspenso na mão da criatura, dedos grossos como pilares, veias azuladas sob pele quase rochosa. Se aquela mão se fechasse, seria o fim."
           ],
           [
-            "Observar a criatura",
-            "Procurar um ponto fraco no Zeflyn.",
-            "Esse não é o caminho do livro. No cânone, a mão rochosa não cede. Sairon continua preso quando o mascarado surge. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Morder um dedo",
+            "Atacar o colosso.",
+            "Esse não é o caminho do livro. No cânone, ficar na mão do Zeflyn — equilibrar-se na palma viva. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 1
+      },
+      {
+        "tag": "CAPÍTULO 6 · ROGHARUM",
+        "kicker": "MÁSCARA PÁLIDA DE PRESAS",
+        "heading": "Máscara pálida de presas",
+        "objective": "Máscara pálida de presas",
+        "objectiveCopy": "Lâminas cortaram o ar. Uma figura de moletom colegial e máscara pálida de presas e expressão triste, pele escura e viscosa como petróleo, com um orbe flutuando ao redor: metade org",
+        "home": "Rogharum",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Rogharum",
+        "art": "scene-river",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Lâminas cortaram o ar. Uma figura de moletom colegial e máscara pálida de presas e expressão triste, pele escura e viscosa como petróleo, com um orbe flutuando ao redor: metade orgânico, metade mecânico, rachado e antigo.",
+          "— Solte-o, ou sofrerá as consequências. Minha missão é clara. E, se necessário, você vai morrer. As lâminas, contra a pele rochosa, eram como cócegas. O Zeflyn golpeou o ar e lançou o mascarado como inseto — mas o orbe ativou uma defesa, e ele não se feriu."
+        ],
+        "choices": [
+          [
+            "O mascarado enfrenta o Zeflyn",
+            "Missão clara: soltar Sairon.",
+            "— Solte-o, ou sofrerá as consequências. Minha missão é clara. E, se necessário, você vai morrer. As lâminas, contra a pele rochosa, eram como cócegas. O Zeflyn golpeou o ar e lançou o mascarado como inseto — mas o orbe ativou uma defesa, e ele não se feriu."
+          ],
+          [
+            "O mascarado foge",
+            "Abandonar Sairon na mão.",
+            "Esse não é o caminho do livro. No cânone, o mascarado enfrenta o Zeflyn — missão clara: soltar Sairon. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Sairon se solta sozinho",
+            "Escapar sem ajuda.",
+            "Esse não é o caminho do livro. No cânone, o mascarado enfrenta o Zeflyn — missão clara: soltar Sairon. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 0
       },
       {
-        "tag": "ROGHARUM · FLORESTA",
-        "kicker": "O MASCARADO",
-        "heading": "Máscara pálida de presas",
-        "objective": "Receber ajuda de um estranho",
-        "objectiveCopy": "Um mascarado de moletom colegial tenta salvar Sairon.",
+        "tag": "CAPÍTULO 6 · ROGHARUM",
+        "kicker": "O PRIMEIRO FERIMENTO",
+        "heading": "O primeiro ferimento",
+        "objective": "O primeiro ferimento",
+        "objectiveCopy": "Aura verde e azul envolveu o mascarado, que alterou a trajetória no meio da queda e subiu em linha reta. As adagas brilharam verde neon e azul neon, alimentadas pelo orbe que se qu",
         "home": "Rogharum",
-        "group": "Sairon e o mascarado",
-        "condition": "Em perigo · resgate improvável",
-        "art": "scene-fog",
-        "prompt": "O que Sairon nota no mascarado?",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Rogharum",
+        "art": "scene-smoke",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "O mascarado usava moletom colegial e uma máscara pálida, de presas e expressão triste. A pele era escura e viscosa, e ao redor dele flutuava um orbe rachado — metade orgânico, metade mecânico.",
-          "Ele veio salvar Sairon, sem se apresentar, sem explicar quem era ou por que estava ali.",
-          "Suas lâminas cortaram o ar contra o Zeflyn — e não fizeram nada. A pele rochosa do colosso nem registrou os golpes."
+          "Aura verde e azul envolveu o mascarado, que alterou a trajetória no meio da queda e subiu em linha reta. As adagas brilharam verde neon e azul neon, alimentadas pelo orbe que se quebrava.",
+          "Ele atingiu um olho do Zeflyn: sangue verde neon jorrou. Pela primeira vez, o Zeflyn sangrava — ninguém jamais o havia ferido. No movimento brusco, esqueceu Sairon e o lançou para longe."
         ],
         "choices": [
           [
-            "Olhar a máscara",
-            "Fixar na expressão triste e nas presas.",
-            "Esse não é o caminho do livro. No cânone, as lâminas não ferem o Zeflyn. A força do mascarado não basta. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Mirar no coração",
+            "Tentar matar o colosso.",
+            "Esse não é o caminho do livro. No cânone, ferir o olho do Zeflyn — sairon é lançado para longe. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Olhar o orbe rachado",
-            "Acompanhar o objeto metade vivo, metade máquina.",
-            "Esse não é o caminho do livro. No cânone, as lâminas não ferem o Zeflyn. A força do mascarado não basta. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Recuar com Sairon",
+            "Salvar e fugir juntos.",
+            "Esse não é o caminho do livro. No cânone, ferir o olho do Zeflyn — sairon é lançado para longe. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Olhar as lâminas",
-            "Esperar que os cortes funcionem.",
-            "As lâminas não ferem o Zeflyn. A força do mascarado não basta."
+            "Ferir o olho do Zeflyn",
+            "Sairon é lançado para longe.",
+            "Ele atingiu um olho do Zeflyn: sangue verde neon jorrou. Pela primeira vez, o Zeflyn sangrava — ninguém jamais o havia ferido. No movimento brusco, esqueceu Sairon e o lançou para longe."
           ]
         ],
         "correct": 2
       },
       {
-        "tag": "ROGHARUM · FLORESTA",
-        "kicker": "A AURA",
-        "heading": "Arremessado longe",
-        "objective": "Sobreviver à queda",
-        "objectiveCopy": "O Zeflyn arremessa o mascarado; o orbe ativa uma defesa.",
+        "tag": "CAPÍTULO 6 · ROGHARUM",
+        "kicker": "UMA VIDA POR UMA VIDA",
+        "heading": "Uma vida por uma vida",
+        "objective": "Uma vida por uma vida",
+        "objectiveCopy": "O Zeflyn arrancou uma árvore como arma. A máscara do mascarado mudou para um sorriso: — Nada que fizer vai me parar. Então percebeu que Sairon havia desaparecido.",
         "home": "Rogharum",
-        "group": "Sairon e o mascarado",
-        "condition": "Em perigo · aura ativa",
-        "art": "scene-smoke",
-        "prompt": "Como acompanhar o desfecho do resgate?",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Rogharum",
+        "art": "scene-broken",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "O Zeflyn arremessou o mascarado longe, como quem se livra de um inseto. O resgate tinha falhado em segundos.",
-          "Mas o orbe rachado reagiu: uma defesa se ativou e envolveu o mascarado numa aura verde e azul, amortecendo o que seria o fim.",
-          "Sairon continuava nas mãos do colosso, e o estranho que tentou salvá-lo desaparecia da cena sem nome e sem explicação."
+          "O Zeflyn arrancou uma árvore como arma. A máscara do mascarado mudou para um sorriso: — Nada que fizer vai me parar. Então percebeu que Sairon havia desaparecido.",
+          "— Criatura imunda... o que você fez com ele? Sua sentença é a morte. Uma vida por uma vida. A aura falhou, o corpo despencou pesando toneladas, e antes do solo o orbe explodiu como mecanismo: ele desapareceu, e os estilhaços perfuraram o Zeflyn."
         ],
         "choices": [
           [
-            "Acompanhar a aura",
-            "Ver o orbe proteger o mascarado.",
-            "A aura verde e azul envolve o mascarado. Ele sobrevive — mas Sairon, não foi salvo."
+            "Sentenciar e desaparecer",
+            "O orbe explode; o mascarado some.",
+            "— Criatura imunda... o que você fez com ele? Sua sentença é a morte. Uma vida por uma vida. A aura falhou, o corpo despencou pesando toneladas, e antes do solo o orbe explodiu como mecanismo: ele desapareceu, e os estilhaços perfuraram o Zeflyn."
           ],
           [
-            "Olhar para Sairon",
-            "Não perder o menor de vista.",
-            "Esse não é o caminho do livro. No cânone, a aura verde e azul envolve o mascarado. Ele sobrevive — mas Sairon, não foi salvo. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Procurar Sairon na floresta",
+            "Descer e buscar o garoto.",
+            "Esse não é o caminho do livro. No cânone, sentenciar e desaparecer — o orbe explode; o mascarado some. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Guardar o mistério",
-            "Registrar o mascarado para depois.",
-            "Esse não é o caminho do livro. No cânone, a aura verde e azul envolve o mascarado. Ele sobrevive — mas Sairon, não foi salvo. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Matar o Zeflyn",
+            "Terminar o serviço.",
+            "Esse não é o caminho do livro. No cânone, sentenciar e desaparecer — o orbe explode; o mascarado some. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 0
+      },
+      {
+        "tag": "CAPÍTULO 6 · ROGHARUM",
+        "kicker": "EQUILÍBRIO ROMPIDO",
+        "heading": "Equilíbrio rompido",
+        "objective": "Equilíbrio rompido",
+        "objectiveCopy": "Algo havia mudado: o equilíbrio fora rompido e a gravidade ficou imprevisível, capaz de puxar toneladas ou fazer flutuar como pena. Pedras colidiam contra o chão como machados cont",
+        "home": "Rogharum",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Rogharum",
+        "art": "scene-fog",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Algo havia mudado: o equilíbrio fora rompido e a gravidade ficou imprevisível, capaz de puxar toneladas ou fazer flutuar como pena. Pedras colidiam contra o chão como machados contra troncos.",
+          "Enquanto isso, Ino lutava contra a correnteza, crânio latejando, cachoeira se aproximando, grito engolido pela água. E então ele parou. No ar. Flutuando diante da queda d'água."
+        ],
+        "choices": [
+          [
+            "Cair na cachoeira",
+            "Ser levado pela correnteza.",
+            "Esse não é o caminho do livro. No cânone, parar no ar — flutuar diante da cachoeira. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Parar no ar",
+            "Flutuar diante da cachoeira.",
+            "Enquanto isso, Ino lutava contra a correnteza, crânio latejando, cachoeira se aproximando, grito engolido pela água. E então ele parou. No ar. Flutuando diante da queda d'água."
+          ],
+          [
+            "Nadar contra a corrente",
+            "Voltar rio acima.",
+            "Esse não é o caminho do livro. No cânone, parar no ar — flutuar diante da cachoeira. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 1
       }
     ]
   },
@@ -844,109 +1197,207 @@ window.CAMPAIGN = [
     "place": "Neve · Ponte das Luzes",
     "scenes": [
       {
-        "tag": "LUGAR NEVADO",
-        "kicker": "MEMÓRIA APAGADA",
+        "tag": "CAPÍTULO 7 · NEVE · PONTE DAS LUZES",
+        "kicker": "SÓ INSTINTO E FOME",
         "heading": "Só instinto e fome",
-        "objective": "Sobreviver sem lembrar",
-        "objectiveCopy": "Sairon acorda na neve, longe de Rogharum, sem memória.",
-        "home": "Neve",
-        "group": "Sairon sozinho",
-        "condition": "Sem memória · faminto",
-        "art": "scene-fog",
-        "prompt": "Como Sairon sobrevive sem lembrar de nada?",
+        "objective": "Só instinto e fome",
+        "objectiveCopy": "Sairon caiu num local nevado, distante de Rogharum: galhos rasgaram a pele, sangue azul-escuro manchando o branco, frio penetrando ossos, veias e pensamentos. A mente estava em bra",
+        "home": "Neve · Ponte das Luzes",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Neve · Ponte das Luzes",
+        "art": "scene-river",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "Sairon caiu num lugar nevado, longe de Rogharum, com a memória apagada. Não sabia quem era, de onde vinha, nem por que estava ali.",
-          "Restaram o instinto e a fome. Quando um coelho cruzou seu caminho, ele o comeu com os dentes, como um animal qualquer daquela neve.",
-          "O irmão mais novo de Trakam, o que desafiava todos, agora era só um corpo tentando continuar vivo."
+          "Sairon caiu num local nevado, distante de Rogharum: galhos rasgaram a pele, sangue azul-escuro manchando o branco, frio penetrando ossos, veias e pensamentos. A mente estava em branco — memórias de Ino e do passado apagadas. Era só instinto e sobrevivência.",
+          "Avistou um coelho rápido, adaptado à neve. Ao abocanhá-lo, dentes caíram na força da mordida; meio banguelo, quebrou o animal e se alimentou. Pensamentos lógicos eram supérfluos: apenas a fome guiava."
         ],
         "choices": [
           [
-            "Seguir o instinto",
-            "Deixar o corpo decidir.",
-            "O instinto mantém Sairon vivo na neve, sem nome e sem passado."
+            "Comer o coelho na neve",
+            "Sobrevivência instintiva, sem memória.",
+            "Avistou um coelho rápido, adaptado à neve. Ao abocanhá-lo, dentes caíram na força da mordida; meio banguelo, quebrou o animal e se alimentou. Pensamentos lógicos eram supérfluos: apenas a fome guiava."
           ],
           [
-            "Esperar alguém aparecer",
-            "Ficar parado na neve esperando resgate.",
-            "Esse não é o caminho do livro. No cânone, Sairon seguiu o instinto e a fome: comeu o coelho com os dentes e continuou vivo sozinho. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Procurar Ino",
+            "Lembrar do amigo e voltar.",
+            "Esse não é o caminho do livro. No cânone, comer o coelho na neve — sobrevivência instintiva, sem memória. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Voltar para Rogharum",
-            "Tentar refazer o caminho de volta sem memória.",
-            "Esse não é o caminho do livro. No cânone, Sairon não tinha memória nem caminho de volta — só instinto, fome e neve. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Esperar resgate",
+            "Ficar parado na neve.",
+            "Esse não é o caminho do livro. No cânone, comer o coelho na neve — sobrevivência instintiva, sem memória. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 0
       },
       {
-        "tag": "SOBRE UMA PEDRA",
-        "kicker": "MENTE LIMPA",
+        "tag": "CAPÍTULO 7 · NEVE · PONTE DAS LUZES",
+        "kicker": "A PLACA QUE SE MOVE",
         "heading": "A placa que se move",
-        "objective": "Entender onde acordou",
-        "objectiveCopy": "Ino acorda com a mente limpada e não consegue ler uma placa.",
-        "home": "Ponte das Luzes",
-        "group": "Sozinho",
-        "condition": "Mente limpada · desorientado",
-        "art": "scene-fog",
-        "prompt": "O que Ino faz diante da placa ilegível?",
+        "objective": "A placa que se move",
+        "objectiveCopy": "Ino despertou sobre uma pedra, como se algo tivesse limpado sua mente e levado pedaços dela. Avistou a placa — dessa vez não conseguia ler: as letras se movimentavam e os números e",
+        "home": "Neve · Ponte das Luzes",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Neve · Ponte das Luzes",
+        "art": "scene-smoke",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "Ino acordou sobre uma pedra, com a mente estranhamente limpada — como se alguém tivesse varrido os pensamentos dele.",
-          "Diante dele, uma placa com letras que se moviam e números formando um código. Ele, que sempre leu o mundo com facilidade, não conseguia decifrar nem as letras nem o código.",
-          "Então veio um toque viscoso e gélido, e o terror tomou conta: algo o tocava sem se mostrar."
+          "Ino despertou sobre uma pedra, como se algo tivesse limpado sua mente e levado pedaços dela. Avistou a placa — dessa vez não conseguia ler: as letras se movimentavam e os números escondiam um código estranho.",
+          "— Eu voltei no tempo? Ele decidiu seguir pelo caminho central em busca de Trakam, a rota mais perigosa. A fome não o atormentava: a mente sofrera um reset, restando instinto de busca e curiosidade. O mundo parecia normal demais, cada passo ensaiado, e ainda assim algo estava errado."
         ],
         "choices": [
           [
-            "Forçar a leitura",
-            "Insistir nas letras que se movem.",
-            "Esse não é o caminho do livro. No cânone, o toque gélido some, mas o medo fica — e com ele, uma lembrança antiga. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Seguir pela esquerda",
+            "A rota segura.",
+            "Esse não é o caminho do livro. No cânone, seguir pelo caminho central — a rota mais perigosa, atrás de Trakam. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Recuar do toque",
-            "Afastar-se do que o tocou.",
-            "O toque gélido some, mas o medo fica — e com ele, uma lembrança antiga."
+            "Ficar na pedra",
+            "Esperar a memória voltar.",
+            "Esse não é o caminho do livro. No cânone, seguir pelo caminho central — a rota mais perigosa, atrás de Trakam. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Procurar os irmãos",
-            "Chamar por Trakam e Sairon.",
-            "Esse não é o caminho do livro. No cânone, o toque gélido some, mas o medo fica — e com ele, uma lembrança antiga. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Seguir pelo caminho central",
+            "A rota mais perigosa, atrás de Trakam.",
+            "— Eu voltei no tempo? Ele decidiu seguir pelo caminho central em busca de Trakam, a rota mais perigosa. A fome não o atormentava: a mente sofrera um reset, restando instinto de busca e curiosidade. O mundo parecia normal demais, cada passo ensaiado, e ainda assim algo estava errado."
+          ]
+        ],
+        "correct": 2
+      },
+      {
+        "tag": "CAPÍTULO 7 · NEVE · PONTE DAS LUZES",
+        "kicker": "O TOQUE VISCOSO",
+        "heading": "O toque viscoso",
+        "objective": "O toque viscoso",
+        "objectiveCopy": "Uma luz intensa piscou diante dele. Então algo o tocou: viscoso, gélido e gosmento, agonia em cada nervo. O maior terror não era a criatura — ele nem a via — mas a impossibilidade ",
+        "home": "Neve · Ponte das Luzes",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Neve · Ponte das Luzes",
+        "art": "scene-broken",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Uma luz intensa piscou diante dele. Então algo o tocou: viscoso, gélido e gosmento, agonia em cada nervo. O maior terror não era a criatura — ele nem a via — mas a impossibilidade de escapar.",
+          "E ainda assim lembrou de algo bom: um irmão de consideração, Tilt, criança mais velha e vulnerável que Ino tentara proteger. Noites brincando com sombras sem poder se aproximar, a dor de vê-lo voltar sem um braço, o berço caindo quando Ino, bebê, deu o primeiro passo para alcançá-lo."
+        ],
+        "choices": [
+          [
+            "Esquecer Tilt de vez",
+            "Apagar o irmão de consideração.",
+            "Esse não é o caminho do livro. No cânone, lembrar de Tilt criança — a memória boa no meio do terror. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Lembrar de Tilt criança",
+            "A memória boa no meio do terror.",
+            "E ainda assim lembrou de algo bom: um irmão de consideração, Tilt, criança mais velha e vulnerável que Ino tentara proteger. Noites brincando com sombras sem poder se aproximar, a dor de vê-lo voltar sem um braço, o berço caindo quando Ino, bebê, deu o primeiro passo para alcançá-lo."
+          ],
+          [
+            "Lutar contra o toque",
+            "Arrancar a criatura de si.",
+            "Esse não é o caminho do livro. No cânone, lembrar de Tilt criança — a memória boa no meio do terror. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 1
       },
       {
-        "tag": "MARGEM DO RIO",
-        "kicker": "O REFLEXO",
+        "tag": "CAPÍTULO 7 · NEVE · PONTE DAS LUZES",
+        "kicker": "TILT, MAIS VELHO",
         "heading": "Tilt, mais velho",
-        "objective": "Enfrentar a lembrança",
-        "objectiveCopy": "Uma luz o leva ao rio, onde o reflexo mostra Tilt marcado.",
-        "home": "Margem do rio",
-        "group": "Sozinho",
-        "condition": "Assombrado pela memória",
-        "art": "scene-river",
-        "prompt": "Como Ino encara o reflexo no rio?",
+        "objective": "Tilt, mais velho",
+        "objectiveCopy": "Uma luz branca atravessou a realidade e Ino se viu teletransportado às margens de um rio. No reflexo, não viu só a si mesmo: Tilt estava lá, mais velho, marcado pelos experimentos.",
+        "home": "Neve · Ponte das Luzes",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Neve · Ponte das Luzes",
+        "art": "scene-fog",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "O terror trouxe de volta uma memória de infância: Tilt, o irmão de consideração que Ino tentou proteger — e que voltou um dia sem um braço.",
-          "Uma luz branca o teletransportou à margem de um rio. Na água, o reflexo não era o dele: era Tilt, mais velho, marcado por experimentos.",
-          "O passado de Ino, que ele carregava em silêncio, acabara de olhar de volta para ele."
+          "Uma luz branca atravessou a realidade e Ino se viu teletransportado às margens de um rio. No reflexo, não viu só a si mesmo: Tilt estava lá, mais velho, marcado pelos experimentos. Ino passou a mão na cabeça: não havia cabelo.",
+          "O reflexo escureceu e Tilt emergiu da água, vinhas negras no rosto, pele queimada e apodrecendo, lábios como costurados: — Irmão... por que... demorou... tanto? Os cientistas destruíram minha vida. Você fugiu, mas eu fui levado a Cybergrad como cobaia. Tudo que sobrou foi minha alma... e agora vou atrás de você, IN-0."
         ],
         "choices": [
           [
-            "Olhar o reflexo de frente",
-            "Não desviar os olhos de Tilt.",
-            "Esse não é o caminho do livro. No cânone, a memória de Tilt criança pesa. Ino não conseguiu protegê-lo então. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Ouvir Tilt emergir do rio",
+            "A alma dele veio cobrar Ino.",
+            "O reflexo escureceu e Tilt emergiu da água, vinhas negras no rosto, pele queimada e apodrecendo, lábios como costurados: — Irmão... por que... demorou... tanto? Os cientistas destruíram minha vida. Você fugiu, mas eu fui levado a Cybergrad como cobaia. Tudo que sobrou foi minha alma... e agora vou atrás de você, IN-0."
           ],
           [
-            "Lembrar da infância",
-            "Voltar ao tempo em que tentou protegê-lo.",
-            "A memória de Tilt criança pesa. Ino não conseguiu protegê-lo então."
+            "Mergulhar atrás dele",
+            "Entrar na água escura.",
+            "Esse não é o caminho do livro. No cânone, ouvir Tilt emergir do rio — a alma dele veio cobrar Ino. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Perguntar o que fizeram com ele",
-            "Querer respostas do reflexo.",
-            "Esse não é o caminho do livro. No cânone, a memória de Tilt criança pesa. Ino não conseguiu protegê-lo então. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Negar que é Tilt",
+            "Chamar de alucinação e sair.",
+            "Esse não é o caminho do livro. No cânone, ouvir Tilt emergir do rio — a alma dele veio cobrar Ino. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
-        "correct": 1
+        "correct": 0
+      },
+      {
+        "tag": "CAPÍTULO 7 · NEVE · PONTE DAS LUZES",
+        "kicker": "A BOLHA DA PONTE",
+        "heading": "A bolha da ponte",
+        "objective": "A bolha da ponte",
+        "objectiveCopy": "O poder recém-despertado de Ino se manifestara involuntariamente: o fragmento maligno, tomando forma com cada memória, recriou Tilt diante dele. Mas o fragmento bondoso o levara à ",
+        "home": "Neve · Ponte das Luzes",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Neve · Ponte das Luzes",
+        "art": "bridge-scene",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "O poder recém-despertado de Ino se manifestara involuntariamente: o fragmento maligno, tomando forma com cada memória, recriou Tilt diante dele. Mas o fragmento bondoso o levara à Ponte das Luzes, onde tudo se reconstruía sob a vontade dos sonhos dele.",
+          "Uma bolha protetora se formou, a ponte inteira, o domo como cerca elétrica. Tilt desistiu de quebrá-la: — Eu volto. E, quando eu voltar, vou buscar sua alma, Ino. Até o pilar do equilíbrio pode se desequilibrar. Então a bolha explodiu, Ino bateu a cabeça na ponte e apagou."
+        ],
+        "choices": [
+          [
+            "Sair da bolha",
+            "Enfrentar Tilt ali mesmo.",
+            "Esse não é o caminho do livro. No cânone, ser protegido pela bolha — o fragmento bondoso guarda Ino. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Entregar a alma",
+            "Aceitar a cobrança.",
+            "Esse não é o caminho do livro. No cânone, ser protegido pela bolha — o fragmento bondoso guarda Ino. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Ser protegido pela bolha",
+            "O fragmento bondoso guarda Ino.",
+            "Uma bolha protetora se formou, a ponte inteira, o domo como cerca elétrica. Tilt desistiu de quebrá-la: — Eu volto. E, quando eu voltar, vou buscar sua alma, Ino. Até o pilar do equilíbrio pode se desequilibrar. Então a bolha explodiu, Ino bateu a cabeça na ponte e apagou."
+          ]
+        ],
+        "correct": 2
+      },
+      {
+        "tag": "CAPÍTULO 7 · NEVE · PONTE DAS LUZES",
+        "kicker": "DIAS DE ESTUDO",
+        "heading": "Dias de estudo",
+        "objective": "Dias de estudo",
+        "objectiveCopy": "O rio permanecia opaco e escuro. Ino decidiu não agir de forma impulsiva: passou dias estudando, refletindo, treinando o corpo e a mente em busca de entendimento.",
+        "home": "Neve · Ponte das Luzes",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Neve · Ponte das Luzes",
+        "art": "scene-river",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "O rio permanecia opaco e escuro. Ino decidiu não agir de forma impulsiva: passou dias estudando, refletindo, treinando o corpo e a mente em busca de entendimento."
+        ],
+        "choices": [
+          [
+            "Estudar e treinar na ponte",
+            "Dias de reflexão antes de agir.",
+            "O rio permanecia opaco e escuro. Ino decidiu não agir de forma impulsiva: passou dias estudando, refletindo, treinando o corpo e a mente em busca de entendimento."
+          ],
+          [
+            "Partir impulsivamente",
+            "Sair sem entender nada.",
+            "Esse não é o caminho do livro. No cânone, estudar e treinar na ponte — dias de reflexão antes de agir. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Abandonar a ponte",
+            "Nunca mais voltar ali.",
+            "Esse não é o caminho do livro. No cânone, estudar e treinar na ponte — dias de reflexão antes de agir. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 0
       }
     ]
   },
@@ -955,109 +1406,175 @@ window.CAMPAIGN = [
     "label": "CAPÍTULO 8",
     "title": "A NEVE AZUL",
     "age": "16 anos",
-    "place": "Neve",
+    "place": "Neve azul",
     "scenes": [
       {
-        "tag": "NEVE",
-        "kicker": "O FRIO POR DENTRO",
+        "tag": "CAPÍTULO 8 · NEVE AZUL",
+        "kicker": "SUSSURROS NO VENTO",
         "heading": "Sussurros no vento",
-        "objective": "Atravessar a neve",
-        "objectiveCopy": "Sairon sente o frio viver dentro dele e ouve sussurros.",
-        "home": "Neve",
-        "group": "Sairon sozinho",
-        "condition": "Sem memória · congelando",
-        "art": "scene-fog",
-        "prompt": "Como Sairon atravessa a neve?",
-        "text": [
-          "Na neve, Sairon sentia o frio viver dentro dele — não era só o clima, era algo que tinha entrado e ficado.",
-          "O vento trazia sussurros que ele não entendia, vozes sem dono atravessando as árvores. Sem memória, tudo era ameaça ou mistério.",
-          "Ele seguia andando porque parar, naquele lugar, era o mesmo que desistir."
-        ],
-        "choices": [
-          [
-            "Ouvir os sussurros",
-            "Tentar entender o que o vento diz.",
-            "Os sussurros não se explicam. Sairon continua andando na neve."
-          ],
-          [
-            "Ignorar o vento",
-            "Focar só em continuar vivo.",
-            "Esse não é o caminho do livro. No cânone, os sussurros não se explicam. Sairon continua andando na neve. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
-          ],
-          [
-            "Procurar abrigo",
-            "Buscar qualquer proteção entre as árvores.",
-            "Esse não é o caminho do livro. No cânone, os sussurros não se explicam. Sairon continua andando na neve. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
-          ]
-        ],
-        "correct": 0
-      },
-      {
-        "tag": "NEVE · ÁRVORES",
-        "kicker": "BANG",
-        "heading": "Tiros na neve",
-        "objective": "Fugir do que não entende",
-        "objectiveCopy": "Tiros ecoam e Sairon foge sem saber o que é uma arma.",
-        "home": "Neve",
-        "group": "Sairon sozinho",
-        "condition": "Sob tiros · apavorado",
+        "objective": "Sussurros no vento",
+        "objectiveCopy": "Enquanto Ino se refugiava na Ponte das Luzes, Sairon sentia a neve queimar mãos e braços, respiração virando vapor azulado. O frio vivia dentro dele, nos ossos e nos pensamentos, c",
+        "home": "Neve azul",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Neve azul",
         "art": "scene-smoke",
-        "prompt": "Como Sairon foge dos tiros?",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "BANG. O som rasgou a neve e Sairon correu sem entender o que era aquilo — ele não sabia o que era uma arma, só que o ar de repente matava.",
-          "Os tiros ecoavam entre as árvores, e cada estampido empurrava o corpo dele para longe, no puro instinto.",
-          "Sem memória, sem nome, sem irmão por perto: só um alvo correndo na neve."
+          "Enquanto Ino se refugiava na Ponte das Luzes, Sairon sentia a neve queimar mãos e braços, respiração virando vapor azulado. O frio vivia dentro dele, nos ossos e nos pensamentos, como se a realidade quisesse expulsá-lo.",
+          "Achou abrigo entre pedras de gelo, mas um som distante, quase sussurro no vento, dizia que ele não estava sozinho. A presença que caçava Ino percebera sua ausência e procurava novo alvo: um fio silencioso arrastava o perigo para Sairon."
         ],
         "choices": [
           [
-            "Correr em zigue-zague",
-            "Não dar um alvo fácil.",
-            "Sairon corre como pode. Os tiros continuam ecoando atrás dele."
+            "Gritar por ajuda",
+            "Revelar a posição.",
+            "Esse não é o caminho do livro. No cânone, esconder-se entre as pedras — instinto diz: não está sozinho. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Se esconder nas árvores",
-            "Usar os troncos como escudo.",
-            "Esse não é o caminho do livro. No cânone, sairon corre como pode. Os tiros continuam ecoando atrás dele. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Esconder-se entre as pedras",
+            "Instinto diz: não está sozinho.",
+            "Achou abrigo entre pedras de gelo, mas um som distante, quase sussurro no vento, dizia que ele não estava sozinho. A presença que caçava Ino percebera sua ausência e procurava novo alvo: um fio silencioso arrastava o perigo para Sairon."
           ],
           [
-            "Gritar",
-            "Chamar por alguém, qualquer um.",
-            "Esse não é o caminho do livro. No cânone, sairon corre como pode. Os tiros continuam ecoando atrás dele. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Voltar a Rogharum",
+            "Refazer o caminho.",
+            "Esse não é o caminho do livro. No cânone, esconder-se entre as pedras — instinto diz: não está sozinho. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 1
+      },
+      {
+        "tag": "CAPÍTULO 8 · NEVE AZUL",
+        "kicker": "TIROS NA NEVE",
+        "heading": "Tiros na neve",
+        "objective": "Tiros na neve",
+        "objectiveCopy": "BANG! O estampido reverberou entre as árvores e Sairon se encolheu. Mais tiros, mais próximos, estilhaços de neve voando. Ele se jogou para o lado, pedra raspando a costela, escapa",
+        "home": "Neve azul",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Neve azul",
+        "art": "scene-broken",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "BANG! O estampido reverberou entre as árvores e Sairon se encolheu. Mais tiros, mais próximos, estilhaços de neve voando. Ele se jogou para o lado, pedra raspando a costela, escapando por pouco.",
+          "O medo falou mais alto: fugir. A mente esquecera até a existência de armas, como se aquele perigo pertencesse a outro mundo."
+        ],
+        "choices": [
+          [
+            "Fugir dos tiros",
+            "Instinto puro: movimente-se ou morra.",
+            "O medo falou mais alto: fugir. A mente esquecera até a existência de armas, como se aquele perigo pertencesse a outro mundo."
+          ],
+          [
+            "Enfrentar o atirador",
+            "Avançar contra os disparos.",
+            "Esse não é o caminho do livro. No cânone, fugir dos tiros — instinto puro: movimente-se ou morra. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Ficar imóvel na neve",
+            "Esperar passar.",
+            "Esse não é o caminho do livro. No cânone, fugir dos tiros — instinto puro: movimente-se ou morra. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 0
       },
       {
-        "tag": "NEVE AZUL",
-        "kicker": "SANGUE NA NEVE",
+        "tag": "CAPÍTULO 8 · NEVE AZUL",
+        "kicker": "ATINGIDO NO PEITO",
         "heading": "Atingido no peito",
-        "objective": "Sobreviver ao tiro",
-        "objectiveCopy": "O sangue azul mancha a neve; uma silhueta surge entre as árvores.",
-        "home": "Neve",
-        "group": "Sairon sozinho",
-        "condition": "Baleado · sangrando",
+        "objective": "Atingido no peito",
+        "objectiveCopy": "BANG! O disparo cortou o silêncio e arrancou um gemido de Sairon. Ele se jogou para o lado, mas ao olhar o peito viu o horror: sangue quente escorrendo, pintando a neve de azul.",
+        "home": "Neve azul",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Neve azul",
         "art": "scene-fog",
-        "prompt": "O que Sairon vê antes de cair?",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "O tiro acertou o peito de Sairon. O sangue azul — o sangue dos porkidios — manchou a neve branca ao redor dele.",
-          "Ele caiu sem entender o que tinha acontecido, sem lembrar de quem era, longe de Trakam e de Ino.",
-          "Entre as árvores, então, surgiu uma silhueta com brilho azul e som metálico, aproximando-se do corpo caído."
+          "BANG! O disparo cortou o silêncio e arrancou um gemido de Sairon. Ele se jogou para o lado, mas ao olhar o peito viu o horror: sangue quente escorrendo, pintando a neve de azul.",
+          "O mundo perdeu forma. Restava o instinto: correr, escapar, viver. Entre neve e visão turva, uma silhueta surgia, som metálico e brilho azul cortando a noite."
         ],
         "choices": [
           [
-            "Olhar a silhueta",
-            "Fixar no brilho azul entre as árvores.",
-            "A silhueta metálica se aproxima. Quem ou o que é, o capítulo não diz."
+            "Continuar correndo ferido",
+            "Sangue azul sobre a neve.",
+            "O mundo perdeu forma. Restava o instinto: correr, escapar, viver. Entre neve e visão turva, uma silhueta surgia, som metálico e brilho azul cortando a noite."
           ],
           [
-            "Olhar o próprio sangue",
-            "Ver o azul manchar a neve.",
-            "Esse não é o caminho do livro. No cânone, a silhueta metálica se aproxima. Quem ou o que é, o capítulo não diz. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "TRIGGER",
+            "placeholder",
+            "Esse não é o caminho do livro. No cânone, continuar correndo ferido — sangue azul sobre a neve. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Levantar e correr",
-            "Ignorar o tiro e fugir pela neve.",
-            "Esse não é o caminho do livro. No cânone, Sairon caiu atingido, sem entender o que aconteceu, enquanto a silhueta de brilho azul se aproximava. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Parar e se render",
+            "Entregar-se ao caçador.",
+            "Esse não é o caminho do livro. No cânone, continuar correndo ferido — sangue azul sobre a neve. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 0
+      },
+      {
+        "tag": "CAPÍTULO 8 · NEVE AZUL",
+        "kicker": "O CAÇADOR",
+        "heading": "O caçador",
+        "objective": "O caçador",
+        "objectiveCopy": "A figura se aproximava com precisão quase inumana: presas corroídas, focinho, corpo robusto de javali enorme que se movia como humano, jaleco branco e cinza com placas pulsando luz",
+        "home": "Neve azul",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Neve azul",
+        "art": "bridge-scene",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "A figura se aproximava com precisão quase inumana: presas corroídas, focinho, corpo robusto de javali enorme que se movia como humano, jaleco branco e cinza com placas pulsando luz azul, óculos rachados e um olho vermelho injetado de sangue. Cinto de frascos e arma futurista de tubos azuis e mira verde.",
+          "Sairon escorregou por uma descida, rolou entre pedras e neve e tentou se arrastar para longe, sangue tingindo a neve de azul-escuro. Um brilho vermelho atravessou a névoa: a criatura o havia encontrado."
+        ],
+        "choices": [
+          [
+            "Atacar o caçador",
+            "Pular no javali de jaleco.",
+            "Esse não é o caminho do livro. No cânone, arrastar-se para longe — corpo exausto contra o medo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Pedir piedade",
+            "Falar com a figura.",
+            "Esse não é o caminho do livro. No cânone, arrastar-se para longe — corpo exausto contra o medo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Arrastar-se para longe",
+            "Corpo exausto contra o medo.",
+            "Sairon escorregou por uma descida, rolou entre pedras e neve e tentou se arrastar para longe, sangue tingindo a neve de azul-escuro. Um brilho vermelho atravessou a névoa: a criatura o havia encontrado."
+          ]
+        ],
+        "correct": 2
+      },
+      {
+        "tag": "CAPÍTULO 8 · NEVE AZUL",
+        "kicker": "ME PERDOA, IRMÃOZINHO",
+        "heading": "Me perdoa, irmãozinho",
+        "objective": "Me perdoa, irmãozinho",
+        "objectiveCopy": "— Sairon?!... Não... isso não tá acontecendo... A voz cortava a névoa da consciência dele, familiar e estranha, tentando estancar o sangramento. A pele perdeu a cor, o coração sile",
+        "home": "Neve azul",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Neve azul",
+        "art": "scene-river",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "— Sairon?!... Não... isso não tá acontecendo... A voz cortava a névoa da consciência dele, familiar e estranha, tentando estancar o sangramento. A pele perdeu a cor, o coração silenciou, a respiração cessou.",
+          "— Não faz isso comigo, Sairon... Eu te amo, meu irmãozinho. Eu não queria que fosse assim. Me perdoa... Eu nunca quis te machucar. Não consegui encontrar Ino... e ainda acabei te matando. Se separar naquele dia foi a nossa pior escolha.",
+          "Trakam segurava o irmão nos braços, soluçando, tentando em vão estancar o sangue. Enquanto isso, em Riwonda, Ino permanecia na Ponte das Luzes cercado de livros antigos sobre Cybergrad, descobrindo que muitas mentiras encobertas não eram mentiras — e isso tornava tudo pior."
+        ],
+        "choices": [
+          [
+            "Trakam chora sobre o irmão",
+            "Culpa, neve azul e sangue.",
+            "Trakam segurava o irmão nos braços, soluçando, tentando em vão estancar o sangue. Enquanto isso, em Riwonda, Ino permanecia na Ponte das Luzes cercado de livros antigos sobre Cybergrad, descobrindo que muitas mentiras encobertas não eram mentiras — e isso tornava tudo pior."
+          ],
+          [
+            "Trakam foge da cena",
+            "Não olhar para o corpo.",
+            "Esse não é o caminho do livro. No cânone, trakam chora sobre o irmão — culpa, neve azul e sangue. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Ino abandona os livros",
+            "Parar de estudar Cybergrad.",
+            "Esse não é o caminho do livro. No cânone, trakam chora sobre o irmão — culpa, neve azul e sangue. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 0
@@ -1072,106 +1589,137 @@ window.CAMPAIGN = [
     "place": "Ponte das Luzes",
     "scenes": [
       {
-        "tag": "PONTE DAS LUZES",
-        "kicker": "O LIVRO VELHO",
+        "tag": "CAPÍTULO 9 · PONTE DAS LUZES",
+        "kicker": "UM PERGAMINHO ESCONDIDO",
         "heading": "Um pergaminho escondido",
-        "objective": "Descobrir o que o livro guarda",
-        "objectiveCopy": "Num livro velho, Ino encontra um pergaminho escondido.",
+        "objective": "Um pergaminho escondido",
+        "objectiveCopy": "Ino passou os dedos entre páginas frágeis, rasgadas e manchadas. Entre diagramas antigos e relatos apagados, algo dobrado chamou atenção: um pedaço de pergaminho escondido entre as",
         "home": "Ponte das Luzes",
-        "group": "Sozinho",
-        "condition": "Curioso · em alerta",
-        "art": "bridge-scene",
-        "prompt": "Como Ino examina o pergaminho?",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Ponte das Luzes",
+        "art": "scene-broken",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "Na Ponte das Luzes, Ino encontrou num livro velho algo que não devia estar ali: um pergaminho escondido entre as páginas.",
-          "Ao abri-lo, viu que não era um texto comum — era um mapa, desenhado com o cuidado de quem planeja manter pessoas presas.",
-          "Torres de vigia, celas, trilhos subterrâneos. Um mapa de cativeiro, completo, detalhado, real."
+          "Ino passou os dedos entre páginas frágeis, rasgadas e manchadas. Entre diagramas antigos e relatos apagados, algo dobrado chamou atenção: um pedaço de pergaminho escondido entre as páginas.",
+          "Torres de vigia. Celas de confinamento. Trilhos subterrâneos. Nomes escritos às pressas. Um mapa. Um mapa de cativeiro."
         ],
         "choices": [
           [
-            "Estudar cada detalhe",
-            "Memorizar torres, celas e trilhos.",
-            "Ino grava o mapa na mente acelerada dele. Aquilo é um sistema, não um improviso."
+            "Fechar o livro",
+            "Não ver o que está escondido.",
+            "Esse não é o caminho do livro. No cânone, puxar o pergaminho do livro — o mapa de cativeiro de Cybergrad. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Procurar uma assinatura",
-            "Descobrir quem desenhou aquilo.",
-            "Esse não é o caminho do livro. No cânone, ino grava o mapa na mente acelerada dele. Aquilo é um sistema, não um improviso. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Puxar o pergaminho do livro",
+            "O mapa de cativeiro de Cybergrad.",
+            "Torres de vigia. Celas de confinamento. Trilhos subterrâneos. Nomes escritos às pressas. Um mapa. Um mapa de cativeiro."
           ],
           [
-            "Devolver o pergaminho ao livro",
-            "Fechar o livro e fingir que não viu nada.",
-            "Esse não é o caminho do livro. No cânone, Ino estudou o mapa de cativeiro e guardou o pergaminho como prova do que Cybergrad fazia. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
-          ]
-        ],
-        "correct": 0
-      },
-      {
-        "tag": "PONTE DAS LUZES",
-        "kicker": "O FEIXE",
-        "heading": "Luz que irrompe",
-        "objective": "Controlar o que despertou",
-        "objectiveCopy": "Um feixe de luz irrompe de Ino diante do mapa.",
-        "home": "Ponte das Luzes",
-        "group": "Sozinho",
-        "condition": "Poder despertando",
-        "art": "scene-smoke",
-        "prompt": "Como Ino reage ao feixe de luz?",
-        "text": [
-          "Diante do mapa, algo em Ino respondeu: um feixe de luz irrompeu dele, sem aviso e sem controle.",
-          "Era a primeira manifestação clara de um poder que vinha crescendo em silêncio desde a guerra — e que o céu, talvez, já conhecesse.",
-          "Ino olhou para as próprias mãos sem entender o que tinha acontecido, nem quanto aquilo custaria."
-        ],
-        "choices": [
-          [
-            "Olhar as mãos",
-            "Procurar a origem do feixe.",
-            "Esse não é o caminho do livro. No cânone, o mapa continua ali, e a conclusão sobre Cybergrad fica ainda mais pesada. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
-          ],
-          [
-            "Olhar o mapa de novo",
-            "Ligar o feixe ao que descobriu.",
-            "O mapa continua ali, e a conclusão sobre Cybergrad fica ainda mais pesada."
-          ],
-          [
-            "Esconder o que houve",
-            "Não deixar ninguém saber do feixe.",
-            "Esse não é o caminho do livro. No cânone, o mapa continua ali, e a conclusão sobre Cybergrad fica ainda mais pesada. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Queimar o pergaminho",
+            "Destruir a prova.",
+            "Esse não é o caminho do livro. No cânone, puxar o pergaminho do livro — o mapa de cativeiro de Cybergrad. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 1
       },
       {
-        "tag": "PONTE DAS LUZES",
-        "kicker": "A CONCLUSÃO",
-        "heading": "Cybergrad aprisiona",
-        "objective": "Decidir o que fazer com a verdade",
-        "objectiveCopy": "O mapa prova: Cybergrad aprisiona pessoas de Riwonda como sistema.",
+        "tag": "CAPÍTULO 9 · PONTE DAS LUZES",
+        "kicker": "LUZ QUE IRROMPE",
+        "heading": "Luz que irrompe",
+        "objective": "Luz que irrompe",
+        "objectiveCopy": "Algo dentro de Ino reagiu como impulso: um feixe de luz irrompeu dele, cortando o ar e atravessando os céus como rasgo na realidade. A ponte vibrou, as páginas se agitaram.",
         "home": "Ponte das Luzes",
-        "group": "Sozinho",
-        "condition": "Endurecido pela descoberta",
-        "art": "bridge-scene",
-        "prompt": "O que Ino faz com essa verdade?",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Ponte das Luzes",
+        "art": "scene-fog",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "A conclusão endureceu Ino: Cybergrad não apenas governava — aprisionava pessoas de Riwonda como sistema, com torres, celas e trilhos. E isso ainda acontecia.",
-          "A mesma Cybergrad que o convocara para lutar contra a própria cidade mantinha os seus em cativeiro. A recusa dele, agora, tinha um peso novo.",
-          "Ino guardou o mapa. Aquela verdade, um dia, precisaria ser usada."
+          "Algo dentro de Ino reagiu como impulso: um feixe de luz irrompeu dele, cortando o ar e atravessando os céus como rasgo na realidade. A ponte vibrou, as páginas se agitaram.",
+          "— Então... no fim... o que diziam sobre Cybergrad ser um lugar ruim... era verdade. Aquilo não era apenas poder: era uma resposta."
         ],
         "choices": [
           [
-            "Guardar o mapa como prova",
-            "Proteger o pergaminho a qualquer custo.",
-            "O mapa fica com Ino. É a prova do que Cybergrad faz — e um dia será necessário."
+            "O feixe de luz irrompe",
+            "Poder como resposta à verdade.",
+            "— Então... no fim... o que diziam sobre Cybergrad ser um lugar ruim... era verdade. Aquilo não era apenas poder: era uma resposta."
           ],
           [
-            "Pensar nos presos",
-            "Imaginar quem está nas celas do mapa.",
-            "Esse não é o caminho do livro. No cânone, o mapa fica com Ino. É a prova do que Cybergrad faz — e um dia será necessário. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Conter a luz",
+            "Segurar o poder dentro.",
+            "Esse não é o caminho do livro. No cânone, o feixe de luz irrompe — poder como resposta à verdade. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Lembrar da convocação",
-            "Rever a proposta que recusou.",
-            "Esse não é o caminho do livro. No cânone, o mapa fica com Ino. É a prova do que Cybergrad faz — e um dia será necessário. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "TRIGGER",
+            "placeholder",
+            "Esse não é o caminho do livro. No cânone, o feixe de luz irrompe — poder como resposta à verdade. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 0
+      },
+      {
+        "tag": "CAPÍTULO 9 · PONTE DAS LUZES",
+        "kicker": "CYBERGRAD APRISIONA",
+        "heading": "Cybergrad aprisiona",
+        "objective": "Cybergrad aprisiona",
+        "objectiveCopy": "Cybergrad não apenas governava: aprisionava pessoas de Riwonda. Não como punição, não como justiça — como sistema. E aquilo não era passado: ainda acontecia.",
+        "home": "Ponte das Luzes",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Ponte das Luzes",
+        "art": "bridge-scene",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Cybergrad não apenas governava: aprisionava pessoas de Riwonda. Não como punição, não como justiça — como sistema. E aquilo não era passado: ainda acontecia.",
+          "Perder Trakam e Sairon fora o ponto de ruptura; a dor virou propósito. Ino fechou o mapa com direção nos olhos: não buscava mais respostas, buscava confronto — entender Cybergrad por completo e ajudar aquele povo que, de alguma forma, já era seu. A ponte já não era refúgio: era o começo da jornada."
+        ],
+        "choices": [
+          [
+            "Esquecer o mapa",
+            "Voltar à vida de antes.",
+            "Esse não é o caminho do livro. No cânone, escolher o confronto — justiça pelo povo de Riwonda. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Entregar o mapa a Cybergrad",
+            "Colaborar com o sistema.",
+            "Esse não é o caminho do livro. No cânone, escolher o confronto — justiça pelo povo de Riwonda. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Escolher o confronto",
+            "Justiça pelo povo de Riwonda.",
+            "Perder Trakam e Sairon fora o ponto de ruptura; a dor virou propósito. Ino fechou o mapa com direção nos olhos: não buscava mais respostas, buscava confronto — entender Cybergrad por completo e ajudar aquele povo que, de alguma forma, já era seu. A ponte já não era refúgio: era o começo da jornada."
+          ]
+        ],
+        "correct": 2
+      },
+      {
+        "tag": "CAPÍTULO 9 · PONTE DAS LUZES",
+        "kicker": "PASSOS METÁLICOS",
+        "heading": "Passos metálicos",
+        "objective": "Passos metálicos",
+        "objectiveCopy": "Um som metálico quebrou o silêncio: passos lentos, precisos, como se cada movimento já estivesse decidido. Das sombras emergiu o focinho alongado, o corpo robusto, o jaleco branco ",
+        "home": "Ponte das Luzes",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Ponte das Luzes",
+        "art": "scene-river",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Um som metálico quebrou o silêncio: passos lentos, precisos, como se cada movimento já estivesse decidido. Das sombras emergiu o focinho alongado, o corpo robusto, o jaleco branco e cinza com placas de luz azul, os óculos rachados e o olho vermelho analisando.",
+          "— Ino... Eu... eu falhei... A pulsação já não existe há horas... E eu não consegui largar ele naquela neve gelada..."
+        ],
+        "choices": [
+          [
+            "Ouvir Trakam chegar",
+            "Ele carrega o irmão nas costas.",
+            "— Ino... Eu... eu falhei... A pulsação já não existe há horas... E eu não consegui largar ele naquela neve gelada..."
+          ],
+          [
+            "Fugir de Trakam",
+            "Não ouvir a notícia.",
+            "Esse não é o caminho do livro. No cânone, ouvir Trakam chegar — ele carrega o irmão nas costas. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Atacar a figura",
+            "Tratar como inimigo.",
+            "Esse não é o caminho do livro. No cânone, ouvir Trakam chegar — ele carrega o irmão nas costas. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 0
@@ -1186,109 +1734,175 @@ window.CAMPAIGN = [
     "place": "Ponte das Luzes",
     "scenes": [
       {
-        "tag": "PONTE DAS LUZES",
-        "kicker": "O REENCONTRO",
-        "heading": "Trakam em lágrimas",
-        "objective": "Receber o irmão de volta",
-        "objectiveCopy": "Trakam reencontra Ino carregando Sairon nas costas.",
+        "tag": "CAPÍTULO 10 · PONTE DAS LUZES",
+        "kicker": "O ABRAÇO",
+        "heading": "O abraço",
+        "objective": "O abraço",
+        "objectiveCopy": "Trakam parou, olhos vermelhos brilhando, soluço rasgando a garganta: — Ino... eu não consegui... não pude... Então avançou e o abraçou como quem tenta fundir dor e lembrança num in",
         "home": "Ponte das Luzes",
-        "group": "Ino e Trakam",
-        "condition": "De luto antecipado",
-        "art": "bridge-scene",
-        "prompt": "Como Ino recebe Trakam e Sairon?",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Ponte das Luzes",
+        "art": "scene-fog",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "Trakam reencontrou Ino em lágrimas, carregando Sairon nas costas. O maior dos três, o que resolvia tudo na força, chorava sem esconder.",
-          "Sairon estava ali, mas não estava: o corpo nas costas do irmão carregava o fim de uma história que começou com um pão disputado.",
-          "Ino se aproximou devagar, sem saber o que dizer diante daquela cena."
+          "Trakam parou, olhos vermelhos brilhando, soluço rasgando a garganta: — Ino... eu não consegui... não pude... Então avançou e o abraçou como quem tenta fundir dor e lembrança num instante.",
+          "Os joelhos dos dois afundaram na pedra fria. Choraram sem palavras, só respirações cortadas e soluços misturados ao vento gélido da ponte."
         ],
         "choices": [
           [
-            "Dar espaço a Trakam",
-            "Deixar o irmão tocar Sairon pela última vez.",
-            "Ino deu espaço. Foi ao Trakam tocar o irmão que Sairon se desfez em luz azul — cada partícula carregando lembranças."
+            "Afastar Trakam",
+            "Não tocar em quem falhou.",
+            "Esse não é o caminho do livro. No cânone, abraçar Trakam — chorar junto na pedra fria. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Perguntar o que houve",
-            "Querer saber como Sairon foi encontrado.",
-            "Esse não é o caminho do livro. No cânone, os dois baixam Sairon juntos. É ao tocar o irmão que tudo muda. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Abraçar Trakam",
+            "Chorar junto na pedra fria.",
+            "Os joelhos dos dois afundaram na pedra fria. Choraram sem palavras, só respirações cortadas e soluços misturados ao vento gélido da ponte."
           ],
           [
-            "Ficar em silêncio",
-            "Não dizer nada diante do choro de Trakam.",
-            "Esse não é o caminho do livro. No cânone, os dois baixam Sairon juntos. É ao tocar o irmão que tudo muda. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Perguntar pelo Bump",
+            "Cobrar antes de consolar.",
+            "Esse não é o caminho do livro. No cânone, abraçar Trakam — chorar junto na pedra fria. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
-        "correct": 0
+        "correct": 1
       },
       {
-        "tag": "PONTE DAS LUZES",
-        "kicker": "A TRANSFORMAÇÃO",
+        "tag": "CAPÍTULO 10 · PONTE DAS LUZES",
+        "kicker": "LUZ AZUL",
         "heading": "Luz azul",
-        "objective": "Testemunhar a despedida",
-        "objectiveCopy": "Ao ser tocado, Sairon se desfaz em luz azul: não morre, transforma-se.",
+        "objective": "Luz azul",
+        "objectiveCopy": "No meio do abraço, a mão de Ino tocou Sairon, ainda preso às costas de Trakam. O corpo começou a brilhar com luz azul etérea, bordas translúcidas, partículas escapando como pequena",
         "home": "Ponte das Luzes",
-        "group": "Ino e Trakam",
-        "condition": "De luto · diante do impossível",
-        "art": "scene-river",
-        "prompt": "Como Ino acompanha a transformação de Sairon?",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Ponte das Luzes",
+        "art": "bridge-scene",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "Ao tocar o irmão, Trakam viu Sairon se desfazer em luz azul. Não foi uma morte comum: foi uma transformação.",
-          "Cada partícula daquela luz carregava lembranças — risadas, provocações, o desafio de dividir ou tomar o pão. Sairon virava memória viva.",
-          "Ino e Trakam ficaram ali, banhados na luz do menor deles, entendendo que perder e permanecer podiam ser a mesma coisa."
+          "No meio do abraço, a mão de Ino tocou Sairon, ainda preso às costas de Trakam. O corpo começou a brilhar com luz azul etérea, bordas translúcidas, partículas escapando como pequenas constelações.",
+          "Sairon não se desfazia: se transformava. Cada centelha carregava risos, gritos e abraços, sussurrando que ainda estavam juntos, ainda existiam. As partículas subiram até desaparecer entre as estrelas. Ele se tornara luz — e a luz, como tudo que é verdadeiro, permanece."
         ],
         "choices": [
           [
-            "Estender a mão para a luz",
-            "Tentar tocar as partículas.",
-            "A luz atravessa os dedos de Ino, carregando lembranças de Sairon."
+            "Tocar Sairon e vê-lo virar luz",
+            "Ele se transforma, não se desfaz.",
+            "Sairon não se desfazia: se transformava. Cada centelha carregava risos, gritos e abraços, sussurrando que ainda estavam juntos, ainda existiam. As partículas subiram até desaparecer entre as estrelas. Ele se tornara luz — e a luz, como tudo que é verdadeiro, permanece."
           ],
           [
-            "Olhar para Trakam",
-            "Ver o irmão mais velho diante da luz.",
-            "Esse não é o caminho do livro. No cânone, a luz atravessa os dedos de Ino, carregando lembranças de Sairon. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Impedir a transformação",
+            "Segurar o corpo como estava.",
+            "Esse não é o caminho do livro. No cânone, tocar Sairon e vê-lo virar luz — ele se transforma, não se desfaz. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Guardar cada partícula na memória",
-            "Não deixar nenhuma lembrança escapar.",
-            "Esse não é o caminho do livro. No cânone, a luz atravessa os dedos de Ino, carregando lembranças de Sairon. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Enterrar o corpo na neve",
+            "Dar um túmulo comum.",
+            "Esse não é o caminho do livro. No cânone, tocar Sairon e vê-lo virar luz — ele se transforma, não se desfaz. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 0
       },
       {
-        "tag": "PONTE DAS LUZES · PEDRA",
-        "kicker": "O NOME GRAVADO",
+        "tag": "CAPÍTULO 10 · PONTE DAS LUZES",
+        "kicker": "S... SARION?",
         "heading": "S... Sarion?",
-        "objective": "Gravar o nome na pedra",
-        "objectiveCopy": "Os dois decidem gravar o nome de Sairon numa pedra da ponte.",
+        "objective": "S... Sarion?",
+        "objectiveCopy": "— Eu vou fazer você lembrar de mim e do meu irmão. Ele foi uma pessoa incrível. Ino estendeu a mão: — Vamos fazer algo por ele.",
         "home": "Ponte das Luzes",
-        "group": "Ino e Trakam",
-        "condition": "De luto · memorial",
-        "art": "scene-broken",
-        "prompt": "Como Ino grava o nome de Sairon?",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Ponte das Luzes",
+        "art": "scene-river",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "Os dois decidiram gravar o nome dele numa pedra da ponte, para que o lugar guardasse quem Sairon foi.",
-          "Mas, ao dizer o nome, Trakam hesitou: “S... Sarion?” — como se a memória já estivesse escorregando pelas mãos dele.",
-          "Ino gravou o nome errado na pedra. E nenhum dos dois percebeu, naquele momento, o tamanho do que isso significava."
+          "— Eu vou fazer você lembrar de mim e do meu irmão. Ele foi uma pessoa incrível. Ino estendeu a mão: — Vamos fazer algo por ele.",
+          "Aproximaram-se de uma pedra da ponte e Ino começou a escrever com uma pedra menor. — Como era o nome mesmo? Trakam hesitou: — S... Sarion? O erro estava escrito, e os olhos dele se encheram de lágrimas."
         ],
         "choices": [
           [
-            "Gravar como ouviu",
-            "Escrever o nome do jeito que Trakam disse.",
-            "O nome errado fica na pedra. A memória já cobra seu preço, mesmo ali."
+            "Não gravar nada",
+            "Deixar a ponte sem marca.",
+            "Esse não é o caminho do livro. No cânone, escrever o nome na pedra — ino grava; Trakam hesita no nome. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Hesitar sobre a grafia",
-            "Sentir que algo está errado no nome.",
-            "Esse não é o caminho do livro. No cânone, o nome errado fica na pedra. A memória já cobra seu preço, mesmo ali. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Gravar só um símbolo",
+            "Sem nome, sem memória.",
+            "Esse não é o caminho do livro. No cânone, escrever o nome na pedra — ino grava; Trakam hesita no nome. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Olhar para Trakam",
-            "Notar a falha na memória do irmão.",
-            "Esse não é o caminho do livro. No cânone, o nome errado fica na pedra. A memória já cobra seu preço, mesmo ali. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Escrever o nome na pedra",
+            "Ino grava; Trakam hesita no nome.",
+            "Aproximaram-se de uma pedra da ponte e Ino começou a escrever com uma pedra menor. — Como era o nome mesmo? Trakam hesitou: — S... Sarion? O erro estava escrito, e os olhos dele se encheram de lágrimas."
+          ]
+        ],
+        "correct": 2
+      },
+      {
+        "tag": "CAPÍTULO 10 · PONTE DAS LUZES",
+        "kicker": "O X E O NOME CERTO",
+        "heading": "O X e o nome certo",
+        "objective": "O X e o nome certo",
+        "objectiveCopy": "— Não... não é assim... é Sairon. — Desculpa... eu só queria que ele fosse lembrado. Trakam pediu a pedra e riscou o nome errado com força, transformando o erro num X, e escreveu S",
+        "home": "Ponte das Luzes",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Ponte das Luzes",
+        "art": "scene-smoke",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "— Não... não é assim... é Sairon. — Desculpa... eu só queria que ele fosse lembrado. Trakam pediu a pedra e riscou o nome errado com força, transformando o erro num X, e escreveu Sairon corretamente.",
+          "Naquele X havia mais que correção: lembrança viva, homenagem e luto. A ponte guardaria o nome errado e tudo que ele representava — e a promessa de que Sairon nunca seria esquecido."
+        ],
+        "choices": [
+          [
+            "Riscar o erro e gravar Sairon",
+            "O X vira homenagem e promessa.",
+            "Naquele X havia mais que correção: lembrança viva, homenagem e luto. A ponte guardaria o nome errado e tudo que ele representava — e a promessa de que Sairon nunca seria esquecido."
+          ],
+          [
+            "Apagar tudo da pedra",
+            "Começar do zero, sem erro.",
+            "Esse não é o caminho do livro. No cânone, riscar o erro e gravar Sairon — o X vira homenagem e promessa. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Deixar Sarion",
+            "Aceitar o nome errado.",
+            "Esse não é o caminho do livro. No cânone, riscar o erro e gravar Sairon — o X vira homenagem e promessa. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 0
+      },
+      {
+        "tag": "CAPÍTULO 10 · PONTE DAS LUZES",
+        "kicker": "VAMOS JUNTOS NESSA?",
+        "heading": "Vamos juntos nessa?",
+        "objective": "Vamos juntos nessa?",
+        "objectiveCopy": "Ino olhou o mapa fechado nas mãos: — Eu vi o que fizeram ao seu povo. As celas, os trilhos, os nomes escritos às pressas, como se cada vida fosse só um número. Isso não é justiça n",
+        "home": "Ponte das Luzes",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Ponte das Luzes",
+        "art": "scene-broken",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Ino olhou o mapa fechado nas mãos: — Eu vi o que fizeram ao seu povo. As celas, os trilhos, os nomes escritos às pressas, como se cada vida fosse só um número. Isso não é justiça nem punição: é um sistema que se alimenta de medo e sofrimento.",
+          "— Vamos juntos nessa? Eu vou entender cada torre, cada prisão, cada mentira, descobrir o que mantém Cybergrad de pé e derrubar isso. Por Sairon e pelos que seguem presos, esquecidos, invisíveis. Eles não vão continuar invisíveis.",
+          "Trakam respirou fundo: — Eu vou por você, Sairon. A ponte ficou para trás, a neblina seguindo-os, cada passo em direção à saída de Riwonda sendo um passo rumo à verdade e à justiça."
+        ],
+        "choices": [
+          [
+            "Ficar na ponte",
+            "Luto sem ação.",
+            "Esse não é o caminho do livro. No cânone, partir juntos contra Cybergrad — por Sairon e pelos invisíveis. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Partir juntos contra Cybergrad",
+            "Por Sairon e pelos invisíveis.",
+            "Trakam respirou fundo: — Eu vou por você, Sairon. A ponte ficou para trás, a neblina seguindo-os, cada passo em direção à saída de Riwonda sendo um passo rumo à verdade e à justiça."
+          ],
+          [
+            "Ir sozinho",
+            "Deixar Trakam para trás.",
+            "Esse não é o caminho do livro. No cânone, partir juntos contra Cybergrad — por Sairon e pelos invisíveis. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 1
       }
     ]
   },
@@ -1297,109 +1911,278 @@ window.CAMPAIGN = [
     "label": "CAPÍTULO 11",
     "title": "O CONFLITO DAS NATUREZAS - ARCO II",
     "age": "16 anos",
-    "place": "Caminho de Neval Walts",
+    "place": "Rogharum · Neval Walts",
     "scenes": [
       {
-        "tag": "A CAMINHO DE NEVAL WALTS",
-        "kicker": "O PASSADO DE TRAKAM",
-        "heading": "A criatura de sangue",
-        "objective": "Ouvir a história de Trakam",
-        "objectiveCopy": "Trakam conta como uma criatura de sangue o levou a Neval Walts.",
-        "home": "Estrada",
-        "group": "Ino e Trakam",
-        "condition": "Ouvindo · em travessia",
-        "art": "scene-fog",
-        "prompt": "Como Ino ouve o relato de Trakam?",
+        "tag": "CAPÍTULO 11 · ROGHARUM · NEVAL WALTS",
+        "kicker": "A ROTA POR NEVAL WALTS",
+        "heading": "A rota por Neval Walts",
+        "objective": "A rota por Neval Walts",
+        "objectiveCopy": "Horas de viagem depois, pelo mapa de Ino eles precisariam atravessar Rogharum de novo e passar por Neval Walts, a rota mais segura. Ino tremia, dentes batendo: a mente se recusava ",
+        "home": "Rogharum · Neval Walts",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Rogharum · Neval Walts",
+        "art": "bridge-scene",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "A caminho de Neval Walts, Trakam finalmente contou o próprio passado — coisa que ele não fazia com ninguém.",
-          "Uma criatura de sangue o tinha levado até lá. Lá, ele morreu. E morreu de novo. E de novo, como se a morte fosse uma porta giratória.",
-          "Um dos olhos de Trakam já não era mais dele. Ino ouvia sem interromper, entendendo que o irmão de Sairon carregava muito mais que culpa."
+          "Horas de viagem depois, pelo mapa de Ino eles precisariam atravessar Rogharum de novo e passar por Neval Walts, a rota mais segura. Ino tremia, dentes batendo: a mente se recusava a lembrar. Não era só um lugar — era uma ferida.",
+          "— Eu conheço Neval Walts como a palma da minha mão. Quando eu pensei que morreria, a criatura de sangue me levou até lá. E quando eu acordei, um dos meus olhos já não era mais meu."
         ],
         "choices": [
           [
-            "Ouvir sem interromper",
-            "Deixar Trakam contar no ritmo dele.",
-            "Trakam conta tudo. A confiança entre os dois muda de nível ali."
+            "Ouvir Trakam sobre Neval Walts",
+            "O olho que já não era dele.",
+            "— Eu conheço Neval Walts como a palma da minha mão. Quando eu pensei que morreria, a criatura de sangue me levou até lá. E quando eu acordei, um dos meus olhos já não era mais meu."
           ],
           [
-            "Perguntar do olho",
-            "Querer saber o que aconteceu com o olho dele.",
-            "Esse não é o caminho do livro. No cânone, trakam conta tudo. A confiança entre os dois muda de nível ali. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Desviar da rota",
+            "Evitar Neval Walts a qualquer custo.",
+            "Esse não é o caminho do livro. No cânone, ouvir Trakam sobre Neval Walts — o olho que já não era dele. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Perguntar das mortes",
-            "Entender como alguém morre várias vezes.",
-            "Esse não é o caminho do livro. No cânone, trakam conta tudo. A confiança entre os dois muda de nível ali. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Ir sozinho na frente",
+            "Não ouvir a história.",
+            "Esse não é o caminho do livro. No cânone, ouvir Trakam sobre Neval Walts — o olho que já não era dele. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 0
       },
       {
-        "tag": "NEVAL WALTS · MEMÓRIA",
-        "kicker": "NEVE QUE VIROU SANGUE",
-        "heading": "Enlouquecer e voltar",
-        "objective": "Acompanhar a memória dele",
-        "objectiveCopy": "A neve virou sangue e Trakam enlouqueceu naquele lugar.",
-        "home": "Neval Walts (memória)",
-        "group": "Ino e Trakam",
-        "condition": "Ouvindo · pesado",
-        "art": "scene-smoke",
-        "prompt": "O que mais pesa no relato de Trakam?",
+        "tag": "CAPÍTULO 11 · ROGHARUM · NEVAL WALTS",
+        "kicker": "MORRI, E MORRI DE NOVO",
+        "heading": "Morri, e morri de novo",
+        "objective": "Morri, e morri de novo",
+        "objectiveCopy": "— A criatura corria atrás de mim e cada toque era pior do que morrer. Eu morri. E depois morri de novo. E de novo. Ela manipulava minha visão até a neve virar sangue, tudo vermelho",
+        "home": "Rogharum · Neval Walts",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Rogharum · Neval Walts",
+        "art": "scene-river",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "Em Neval Walts, a neve virou sangue. O lugar que Sairon conheceria um dia, sem memória, já tinha quebrado Trakam muito antes.",
-          "Ele enlouqueceu ali — entre mortes repetidas e um olho que não era seu, a mente dele chegou ao limite.",
-          "Ouvir aquilo fez Ino entender o tamanho do que o porkidio maior escondia atrás da força. No meio do relato, Trakam murmurou algo sobre \"a mistura do frasco com o sangue\" — e não explicou. Ino guardou a frase estranha sem saber onde ela cabia."
+          "— A criatura corria atrás de mim e cada toque era pior do que morrer. Eu morri. E depois morri de novo. E de novo. Ela manipulava minha visão até a neve virar sangue, tudo vermelho. Eu comecei a enlouquecer. Aquela coisa se divertia: não importava para onde eu corria, ela já estava lá.",
+          "— Até que encontrei um centro de pesquisas. Eu ainda tinha minha mochila de vinhas, improvisei um estilingue e ataquei um dos olhos dela. Foi ali que eu me adaptei: parei de fugir."
         ],
         "choices": [
           [
-            "A neve de sangue",
-            "Fixar na imagem que quebrou Trakam.",
-            "Esse não é o caminho do livro. No cânone, o olho que não é dele continua ali, vendo o mundo com Trakam. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Não acreditar",
+            "Chamar de exagero.",
+            "Esse não é o caminho do livro. No cânone, ouvir como ele sobreviveu — estilingue, olho da criatura, adaptação. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "A loucura",
-            "Pensar no que é enlouquecer e voltar.",
-            "Esse não é o caminho do livro. No cânone, o olho que não é dele continua ali, vendo o mundo com Trakam. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Mudar de assunto",
+            "Falar do mapa.",
+            "Esse não é o caminho do livro. No cânone, ouvir como ele sobreviveu — estilingue, olho da criatura, adaptação. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "O olho trocado",
-            "Pensar no que um olho alheio vê.",
-            "O olho que não é dele continua ali, vendo o mundo com Trakam."
+            "Ouvir como ele sobreviveu",
+            "Estilingue, olho da criatura, adaptação.",
+            "— Até que encontrei um centro de pesquisas. Eu ainda tinha minha mochila de vinhas, improvisei um estilingue e ataquei um dos olhos dela. Foi ali que eu me adaptei: parei de fugir."
           ]
         ],
         "correct": 2
       },
       {
-        "tag": "NEVAL WALTS · MEMÓRIA",
-        "kicker": "O ESTILINGUE",
+        "tag": "CAPÍTULO 11 · ROGHARUM · NEVAL WALTS",
+        "kicker": "TOMAR O CENTRO DE PESQUISAS",
         "heading": "Tomar o centro de pesquisas",
-        "objective": "Ver como ele escapou",
-        "objectiveCopy": "Com a mochila de vinhas, Trakam atacou um olho da criatura e tomou o centro.",
-        "home": "Neval Walts (memória)",
-        "group": "Ino e Trakam",
-        "condition": "Ouvindo · admirado",
-        "art": "scene-broken",
-        "prompt": "Como Ino reage à virada de Trakam?",
+        "objective": "Tomar o centro de pesquisas",
+        "objectiveCopy": "— Quando eu acertei, a pele dela começou a corroer. Não era sangue normal, era algo mais escuro, mais errado. A mistura do frasco com o sangue exalava um odor terrível. Ela fugiu.",
+        "home": "Rogharum · Neval Walts",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Rogharum · Neval Walts",
+        "art": "scene-smoke",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "A virada veio do improviso: com vinhas — o mesmo improviso que ele repetiria anos depois, preparando uma mochila para proteger Ino — Trakam fez um estilingue.",
-          "Ele atacou um olho da criatura de sangue e, no caos, tomou o centro de pesquisas para si. O porkidio que só tinha força venceu pensando.",
-          "Ino ouviu aquilo e reconheceu: Trakam não era só músculo. Era um sobrevivente do mesmo tipo que ele."
+          "— Quando eu acertei, a pele dela começou a corroer. Não era sangue normal, era algo mais escuro, mais errado. A mistura do frasco com o sangue exalava um odor terrível. Ela fugiu.",
+          "— E eu tomei aquele lugar. Tudo que restou era meu. Eu não tive escolha... só sobrevivi. Seguiram-se minutos de dor e silêncio."
         ],
         "choices": [
           [
-            "Admirar o improviso",
-            "Reconhecer a inteligência de Trakam.",
-            "O estilingue de vinhas mudou o destino dele. Ino registra: força não é tudo."
+            "Cobrar detalhes",
+            "Perguntar de cada morte.",
+            "Esse não é o caminho do livro. No cânone, silêncio depois da confissão — só sobreviveu: nada mais a dizer. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Ligar à mochila de Rogharum",
-            "Achar que é a mesma mochila de vinhas do presente.",
-            "Esse não é o caminho do livro. No cânone, as vinhas eram um improviso antigo de Trakam, repetido anos depois na mochila preparada para proteger Ino — não o mesmo objeto. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Silêncio depois da confissão",
+            "Só sobreviveu: nada mais a dizer.",
+            "— E eu tomei aquele lugar. Tudo que restou era meu. Eu não tive escolha... só sobrevivi. Seguiram-se minutos de dor e silêncio."
           ],
           [
-            "Perguntar do centro de pesquisas",
-            "Querer saber o que ele fez com o lugar.",
-            "Esse não é o caminho do livro. No cânone, o estilingue de vinhas mudou o destino dele. Ino registra: força não é tudo. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Julgar Trakam",
+            "Culpar pelo que fez.",
+            "Esse não é o caminho do livro. No cânone, silêncio depois da confissão — só sobreviveu: nada mais a dizer. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 1
+      },
+      {
+        "tag": "CAPÍTULO 11 · ROGHARUM · NEVAL WALTS",
+        "kicker": "FRASCOS NA PEDRA",
+        "heading": "Frascos na pedra",
+        "objective": "Frascos na pedra",
+        "objectiveCopy": "Ino apontou: — Chegamos... Antes de terminar, Trakam já estava em movimento com dois frascos, um vermelho e outro azul. Saltou e lançou os dois no centro da formação rochosa.",
+        "home": "Rogharum · Neval Walts",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Rogharum · Neval Walts",
+        "art": "scene-broken",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Ino apontou: — Chegamos... Antes de terminar, Trakam já estava em movimento com dois frascos, um vermelho e outro azul. Saltou e lançou os dois no centro da formação rochosa.",
+          "A pedra escureceu, pulsou como se estivesse viva, a mistura escorrendo como veias cavadas à força, cheiro ácido, podre e quente. — Pedra não respira. A pedra cedeu, afundando em si mesma, som úmido e orgânico, como suspiro ou grito abafado. Restou uma abertura irregular e escura, corroída de dentro para fora.",
+          "— Se tem algo no caminho... eu tiro. E avançou sem esperar resposta."
+        ],
+        "choices": [
+          [
+            "Trakam corrói a pedra",
+            "Frascos vermelho e azul abrem caminho.",
+            "— Se tem algo no caminho... eu tiro. E avançou sem esperar resposta."
+          ],
+          [
+            "Contornar a formação",
+            "Procurar outra passagem.",
+            "Esse não é o caminho do livro. No cânone, trakam corrói a pedra — frascos vermelho e azul abrem caminho. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Ino joga os frascos",
+            "Trocar quem age.",
+            "Esse não é o caminho do livro. No cânone, trakam corrói a pedra — frascos vermelho e azul abrem caminho. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 0
+      },
+      {
+        "tag": "CAPÍTULO 11 · ROGHARUM · NEVAL WALTS",
+        "kicker": "RORGAHUM 10±4",
+        "heading": "Rorgahum 10±4",
+        "objective": "Rorgahum 10±4",
+        "objectiveCopy": "Minutos depois, a placa. — Você ainda consegue ler aquela placa? — Como você sabe que eu já li ela antes? — Eu e Sairon estávamos ao seu lado, Ino.",
+        "home": "Rogharum · Neval Walts",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Rogharum · Neval Walts",
+        "art": "scene-fog",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Minutos depois, a placa. — Você ainda consegue ler aquela placa? — Como você sabe que eu já li ela antes? — Eu e Sairon estávamos ao seu lado, Ino.",
+          "A escrita era diferente e os números haviam mudado: Rorgahum, 10±4. Não era assim que se escrevia. Vozes internas questionavam se Trakam era confiável. Ino mentiu que não conseguiu ler, levou a mão à testa com dor e disse lembrar de algo como 7-3. — Talvez seja um código secreto."
+        ],
+        "choices": [
+          [
+            "Contar tudo a Trakam",
+            "Mostrar a leitura inteira.",
+            "Esse não é o caminho do livro. No cânone, mentir sobre a placa — esconder que leu 10±4. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Arrancar a placa",
+            "Levar consigo.",
+            "Esse não é o caminho do livro. No cânone, mentir sobre a placa — esconder que leu 10±4. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Mentir sobre a placa",
+            "Esconder que leu 10±4.",
+            "A escrita era diferente e os números haviam mudado: Rorgahum, 10±4. Não era assim que se escrevia. Vozes internas questionavam se Trakam era confiável. Ino mentiu que não conseguiu ler, levou a mão à testa com dor e disse lembrar de algo como 7-3. — Talvez seja um código secreto."
+          ]
+        ],
+        "correct": 2
+      },
+      {
+        "tag": "CAPÍTULO 11 · ROGHARUM · NEVAL WALTS",
+        "kicker": "CORDA NA NEBLINA",
+        "heading": "Corda na neblina",
+        "objective": "Corda na neblina",
+        "objectiveCopy": "Seguiram pela direita, juntos. O dia passava rápido demais: dois dias como uma tarde de verão, cansaço constante e dor profunda. A neblina se dissipou e não havia mais horizonte.",
+        "home": "Rogharum · Neval Walts",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Rogharum · Neval Walts",
+        "art": "bridge-scene",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Seguiram pela direita, juntos. O dia passava rápido demais: dois dias como uma tarde de verão, cansaço constante e dor profunda. A neblina se dissipou e não havia mais horizonte.",
+          "Trakam fez uma corda improvisada com cipós para se manterem unidos. Ino agarrou com força, como única esperança: — Obrigado."
+        ],
+        "choices": [
+          [
+            "Segurar a corda de cipós",
+            "Unidos na neblina sem horizonte.",
+            "Trakam fez uma corda improvisada com cipós para se manterem unidos. Ino agarrou com força, como única esperança: — Obrigado."
+          ],
+          [
+            "Andar sem corda",
+            "Cada um por si.",
+            "Esse não é o caminho do livro. No cânone, segurar a corda de cipós — unidos na neblina sem horizonte. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Parar e acampar",
+            "Esperar a neblina passar.",
+            "Esse não é o caminho do livro. No cânone, segurar a corda de cipós — unidos na neblina sem horizonte. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 0
+      },
+      {
+        "tag": "CAPÍTULO 11 · ROGHARUM · NEVAL WALTS",
+        "kicker": "EU NÃO LEMBRO DE VOCÊ",
+        "heading": "Eu não lembro de você",
+        "objective": "Eu não lembro de você",
+        "objectiveCopy": "— Você já esteve aqui antes, não esteve? Trakam não respondeu. O som agudo voltou, mais fino e próximo. — Não importa, disse seco. Dor atravessou a cabeça de Ino e uma voz interna ",
+        "home": "Rogharum · Neval Walts",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Rogharum · Neval Walts",
+        "art": "scene-river",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "— Você já esteve aqui antes, não esteve? Trakam não respondeu. O som agudo voltou, mais fino e próximo. — Não importa, disse seco. Dor atravessou a cabeça de Ino e uma voz interna afirmou: ELE SABE.",
+          "— Você sabia da placa, sabia que eu já tinha visto, e eu não lembro. Isso não te incomoda? O que mais você não tá me dizendo? — Você não está bem. — Não muda de assunto! — Eu não escondi nada, Ino. — Sabia sim! O que aqueles números significam? — Eu não sei nada sobre a placa. Você foi o único que conseguiu ler.",
+          "— COMO ASSIM NÃO SABE? VOCÊ DISSE QUE ESTAVA COMIGO! Eu não lembro de coisas que eu vivi! Eu não lembro de você!"
+        ],
+        "choices": [
+          [
+            "Engolir a dúvida",
+            "Seguir calado.",
+            "Esse não é o caminho do livro. No cânone, confrontar Trakam — a memória que falta explode. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Confrontar Trakam",
+            "A memória que falta explode.",
+            "— COMO ASSIM NÃO SABE? VOCÊ DISSE QUE ESTAVA COMIGO! Eu não lembro de coisas que eu vivi! Eu não lembro de você!"
+          ],
+          [
+            "Soltar a corda e fugir",
+            "Correr na neblina.",
+            "Esse não é o caminho do livro. No cânone, confrontar Trakam — a memória que falta explode. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 1
+      },
+      {
+        "tag": "CAPÍTULO 11 · ROGHARUM · NEVAL WALTS",
+        "kicker": "VOCÊ VIU TAMBÉM?",
+        "heading": "Você viu também?",
+        "objective": "Você viu também?",
+        "objectiveCopy": "Ino soltou a corda: — Ou você tá escondendo coisa... ou você faz parte disso. A neblina e o som agudo pararam de repente. O olho de Trakam ardeu, vermelho como tocha corrosiva: — C",
+        "home": "Rogharum · Neval Walts",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Rogharum · Neval Walts",
+        "art": "scene-smoke",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Ino soltou a corda: — Ou você tá escondendo coisa... ou você faz parte disso. A neblina e o som agudo pararam de repente. O olho de Trakam ardeu, vermelho como tocha corrosiva: — Cuidado com o que você fala.",
+          "— Se eu te contar, você não vai continuar andando. Se eu quisesse te matar, você já teria parado de andar. — Me manter vivo? Ou me manter ignorante? A dor explodiu, a visão falhou por um segundo — e Ino viu Tilt parado no mesmo lugar, coberto de sangue, imóvel, encarando-o. Piscou: Trakam continuava ali. — Você viu também... não viu?"
+        ],
+        "choices": [
+          [
+            "Ver Tilt ensanguentado",
+            "Um segundo de visão; Trakam pergunta.",
+            "— Se eu te contar, você não vai continuar andando. Se eu quisesse te matar, você já teria parado de andar. — Me manter vivo? Ou me manter ignorante? A dor explodiu, a visão falhou por um segundo — e Ino viu Tilt parado no mesmo lugar, coberto de sangue, imóvel, encarando-o. Piscou: Trakam continuava ali. — Você viu também... não viu?"
+          ],
+          [
+            "Negar a visão",
+            "Dizer que não viu nada.",
+            "Esse não é o caminho do livro. No cânone, ver Tilt ensanguentado — um segundo de visão; Trakam pergunta. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Atacar Trakam",
+            "Tratar como inimigo.",
+            "Esse não é o caminho do livro. No cânone, ver Tilt ensanguentado — um segundo de visão; Trakam pergunta. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 0
@@ -1411,109 +2194,280 @@ window.CAMPAIGN = [
     "label": "CAPÍTULO 12",
     "title": "A RESPOSTA DOS CÉUS",
     "age": "16 anos",
-    "place": "Buraco · Rogharum",
+    "place": "Rogharum · o buraco",
     "scenes": [
       {
-        "tag": "SOB O CÉU",
-        "kicker": "A VOZ DE TODOS OS LADOS",
+        "tag": "CAPÍTULO 12 · ROGHARUM · O BURACO",
+        "kicker": "PILARES INSTÁVEIS",
         "heading": "Pilares instáveis",
-        "objective": "Ouvir a acusação dos céus",
-        "objectiveCopy": "Uma voz acusa: a quantidade de pilares está instável.",
-        "home": "Estrada",
-        "group": "Ino e Trakam",
-        "condition": "Acusados por algo maior",
+        "objective": "Pilares instáveis",
+        "objectiveCopy": "A neblina abriu como uma ferida e algo se moveu lá embaixo. Vozes de todos os lados comentavam que foi algum deles, que a quantidade de pilares está instável e que eles discutiam s",
+        "home": "Rogharum · o buraco",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Rogharum · o buraco",
+        "art": "scene-river",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "A neblina abriu como uma ferida e algo se moveu lá embaixo. Vozes de todos os lados comentavam que foi algum deles, que a quantidade de pilares está instável e que eles discutiam sobre a placa.",
+          "Ino sussurrou, voz falhando: — Trakam, eu vou assumir que fui eu. Trakam deu um passo à frente olhando a silhueta: — Não fomos nós. O som voltou como carne arrastada contra pedra, a neblina pulsou duas vezes e, ao abrir, havia muitos olhos observando. — Isso é o que sobra quando um sobrevivente tenta mentir para uma divindade."
+        ],
+        "choices": [
+          [
+            "Fugir da neblina",
+            "Correr dos olhos.",
+            "Esse não é o caminho do livro. No cânone, assumir a culpa diante das vozes — ino se oferece; Trakam nega. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Atacar a silhueta",
+            "Avançar contra o desconhecido.",
+            "Esse não é o caminho do livro. No cânone, assumir a culpa diante das vozes — ino se oferece; Trakam nega. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Assumir a culpa diante das vozes",
+            "Ino se oferece; Trakam nega.",
+            "Ino sussurrou, voz falhando: — Trakam, eu vou assumir que fui eu. Trakam deu um passo à frente olhando a silhueta: — Não fomos nós. O som voltou como carne arrastada contra pedra, a neblina pulsou duas vezes e, ao abrir, havia muitos olhos observando. — Isso é o que sobra quando um sobrevivente tenta mentir para uma divindade."
+          ]
+        ],
+        "correct": 2
+      },
+      {
+        "tag": "CAPÍTULO 12 · ROGHARUM · O BURACO",
+        "kicker": "O IDOSO FLUTUA",
+        "heading": "O idoso flutua",
+        "objective": "O idoso flutua",
+        "objectiveCopy": "O chão cedeu e os dois ficaram presos num buraco — mas o idoso não caiu: flutuava, com cheiro fermentado ao redor, e a neblina evitava tocá-lo.",
+        "home": "Rogharum · o buraco",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Rogharum · o buraco",
         "art": "scene-smoke",
-        "prompt": "Como Ino recebe a voz dos céus?",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "A voz veio de todos os lados ao mesmo tempo, sem boca e sem dono: a quantidade de pilares estava instável.",
-          "Discutiam também sobre uma placa — a mesma placa de letras móveis e código numérico que Ino não conseguira ler. E uma palavra atravessou a discussão sem explicação: \"bump\". Algo acima do mundo fazia contas, e Ino estava nelas.",
-          "Era a presença da noite da guerra, agora falando. E o que ela dizia não era consolo: era acusação."
+          "O chão cedeu e os dois ficaram presos num buraco — mas o idoso não caiu: flutuava, com cheiro fermentado ao redor, e a neblina evitava tocá-lo.",
+          "Dentro do buraco, Ino sussurrou que o idoso não era normal. Trakam olhou para cima: — E para que ele precisa de bump? O ar distorceu como se tivesse ouvido, e a neblina recuou do idoso instintivamente. Os olhos dele não tinham brilho nem cor definida — mas pareciam ver demais."
         ],
         "choices": [
           [
-            "Ouvir cada palavra",
-            "Não perder nada do que a voz diz.",
-            "Pilares instáveis, uma placa em discussão. Ino guarda cada termo."
+            "Observar o idoso flutuando",
+            "A neblina evita tocá-lo.",
+            "Dentro do buraco, Ino sussurrou que o idoso não era normal. Trakam olhou para cima: — E para que ele precisa de bump? O ar distorceu como se tivesse ouvido, e a neblina recuou do idoso instintivamente. Os olhos dele não tinham brilho nem cor definida — mas pareciam ver demais."
           ],
           [
-            "Procurar a origem",
-            "Olhar para o céu em busca da voz.",
-            "Esse não é o caminho do livro. No cânone, pilares instáveis, uma placa em discussão. Ino guarda cada termo. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Escalar o buraco",
+            "Sair sem falar com ele.",
+            "Esse não é o caminho do livro. No cânone, observar o idoso flutuando — a neblina evita tocá-lo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Pensar na placa",
-            "Ligar a voz à placa ilegível.",
-            "Esse não é o caminho do livro. No cânone, pilares instáveis, uma placa em discussão. Ino guarda cada termo. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Jogar pedra no idoso",
+            "Testar se é real.",
+            "Esse não é o caminho do livro. No cânone, observar o idoso flutuando — a neblina evita tocá-lo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 0
       },
       {
-        "tag": "O CHÃO CEDE",
-        "kicker": "A QUEDA",
-        "heading": "Um buraco sob os dois",
-        "objective": "Sobreviver à queda",
-        "objectiveCopy": "O chão cede e Ino e Trakam caem num buraco.",
-        "home": "Buraco",
-        "group": "Ino e Trakam",
-        "condition": "Caindo · em perigo",
+        "tag": "CAPÍTULO 12 · ROGHARUM · O BURACO",
+        "kicker": "TRÊS OPÇÕES, LUCKY",
+        "heading": "Três opções, Lucky",
+        "objective": "Três opções, Lucky",
+        "objectiveCopy": "O mundo silenciou por dentro e Ino se sentiu acima, nos céus, onde a neblina não escondia nada. Uma voz clara e direta o chamou de Lucky e apresentou três opções: eliminar um dos p",
+        "home": "Rogharum · o buraco",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Rogharum · o buraco",
         "art": "scene-broken",
-        "prompt": "Como Ino cai?",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "O chão simplesmente cedeu sob os dois, e Ino e Trakam caíram num buraco que não estava ali um segundo antes.",
-          "A realidade, mais uma vez, mostrava que podia ser editada por quem quer que estivesse do outro lado.",
-          "Na queda, Ino teve tempo de pensar que o mundo estava ficando cada vez menos sólido ao redor dele."
+          "O mundo silenciou por dentro e Ino se sentiu acima, nos céus, onde a neblina não escondia nada. Uma voz clara e direta o chamou de Lucky e apresentou três opções: eliminar um dos pilares malignos; fazer o pilar do equilíbrio gerar um pilar benigno; ou matar o pilar do equilíbrio e substituí-lo.",
+          "Na terceira, a voz hesitou e o céu tremeu. E um detalhe errado: a divindade não olhava para o mundo, olhava para ele. — Você já fez isso antes."
         ],
         "choices": [
           [
-            "Agarrar-se a Trakam",
-            "Não cair sozinho.",
-            "Os dois caem juntos. O buraco recebe os dois sem pressa."
+            "Escolher na hora",
+            "Decidir sem entender.",
+            "Esse não é o caminho do livro. No cânone, ouvir as três opções — eliminar, criar ou substituir. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Olhar para cima",
-            "Ver o céu se afastar.",
-            "Esse não é o caminho do livro. No cânone, os dois caem juntos. O buraco recebe os dois sem pressa. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Ouvir as três opções",
+            "Eliminar, criar ou substituir.",
+            "Na terceira, a voz hesitou e o céu tremeu. E um detalhe errado: a divindade não olhava para o mundo, olhava para ele. — Você já fez isso antes."
           ],
           [
-            "Preparar o corpo",
-            "Tentar cair sem se quebrar.",
-            "Esse não é o caminho do livro. No cânone, os dois caem juntos. O buraco recebe os dois sem pressa. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Recusar ouvir",
+            "Tapar os ouvidos nos céus.",
+            "Esse não é o caminho do livro. No cânone, ouvir as três opções — eliminar, criar ou substituir. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 1
+      },
+      {
+        "tag": "CAPÍTULO 12 · ROGHARUM · O BURACO",
+        "kicker": "ELIMINAR, CRIAR, SUBSTITUIR",
+        "heading": "Eliminar, criar, substituir",
+        "objective": "Eliminar, criar, substituir",
+        "objectiveCopy": "O som voltou brutal e Ino respirou como quem se afogava. O idoso desceu alguns centímetros sem esforço: — Você vai fingir até quando? Todos os olhos desapareceram de uma vez, como ",
+        "home": "Rogharum · o buraco",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Rogharum · o buraco",
+        "art": "scene-fog",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "O som voltou brutal e Ino respirou como quem se afogava. O idoso desceu alguns centímetros sem esforço: — Você vai fingir até quando? Todos os olhos desapareceram de uma vez, como dispensados.",
+          "— Três opções... Vocês sempre param na primeira. É tão difícil se equilibrar? Eliminar. Criar. Substituir. Cada palavra pesada demais para existir. Trakam perguntou o que ele sabia sobre os pilares; o idoso, sem olhar para ele: — Eu estava lá."
+        ],
+        "choices": [
+          [
+            "Ouvir o idoso repetir as opções",
+            "Ele estava lá, desde o começo.",
+            "— Três opções... Vocês sempre param na primeira. É tão difícil se equilibrar? Eliminar. Criar. Substituir. Cada palavra pesada demais para existir. Trakam perguntou o que ele sabia sobre os pilares; o idoso, sem olhar para ele: — Eu estava lá."
+          ],
+          [
+            "Interromper o idoso",
+            "Não deixar terminar.",
+            "Esse não é o caminho do livro. No cânone, ouvir o idoso repetir as opções — ele estava lá, desde o começo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Aceitar a primeira opção",
+            "Eliminar, como sempre param.",
+            "Esse não é o caminho do livro. No cânone, ouvir o idoso repetir as opções — ele estava lá, desde o começo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 0
       },
       {
-        "tag": "ACIMA DO BURACO",
-        "kicker": "O IDOSO FLUTUANTE",
-        "heading": "Cheiro fermentado",
-        "objective": "Encarar quem flutua",
-        "objectiveCopy": "Um idoso flutua sobre eles, com olhos que veem demais.",
-        "home": "Buraco",
-        "group": "Ino, Trakam e o idoso",
-        "condition": "Diante de algo antigo",
-        "art": "scene-fog",
-        "prompt": "O que Ino nota primeiro no idoso?",
+        "tag": "CAPÍTULO 12 · ROGHARUM · O BURACO",
+        "kicker": "QUANDO A REALIDADE FALHA",
+        "heading": "Quando a realidade falha",
+        "objective": "Quando a realidade falha",
+        "objectiveCopy": "Ino deu um passo à frente: — O que você é? O idoso sorriu com a sensação: não existe dentro da realidade, existe quando ela falha. A neblina ao redor deixou de existir, algo mais p",
+        "home": "Rogharum · o buraco",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Rogharum · o buraco",
+        "art": "bridge-scene",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "Acima do buraco, um idoso flutuava. Tinha cheiro fermentado, daqueles que até a neblina evita, e olhos sem brilho e sem cor definida.",
-          "Eram olhos que viam demais — como se enxergassem não só os dois caídos, mas tudo o que eles poderiam ser.",
-          "Ino entendeu, sem ninguém dizer, que aquele velho não era um velho. E que a conversa que vinha não seria uma conversa comum."
+          "Ino deu um passo à frente: — O que você é? O idoso sorriu com a sensação: não existe dentro da realidade, existe quando ela falha. A neblina ao redor deixou de existir, algo mais profundo que o chão tremeu. Ino entendeu: não era prisão, era contenção.",
+          "— Senhor, eu não vou participar disso. — Você não tem escolha. Ou participa das escolhas, ou sua existência estará comprometida."
         ],
         "choices": [
           [
-            "Os olhos sem cor",
-            "Fixar no olhar que vê demais.",
-            "Os olhos do idoso não têm brilho nem cor — mas veem tudo."
+            "Aceitar participar",
+            "Obedecer ao idoso.",
+            "Esse não é o caminho do livro. No cânone, recusar participar — mesmo sob ameaça à existência. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "O cheiro fermentado",
-            "Notar o que a neblina evita.",
-            "Esse não é o caminho do livro. No cânone, os olhos do idoso não têm brilho nem cor — mas veem tudo. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Perguntar o preço",
+            "Negociar a participação.",
+            "Esse não é o caminho do livro. No cânone, recusar participar — mesmo sob ameaça à existência. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "O fato de flutuar",
-            "Aceitar o impossível diante dele.",
-            "Esse não é o caminho do livro. No cânone, os olhos do idoso não têm brilho nem cor — mas veem tudo. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Recusar participar",
+            "Mesmo sob ameaça à existência.",
+            "— Senhor, eu não vou participar disso. — Você não tem escolha. Ou participa das escolhas, ou sua existência estará comprometida."
+          ]
+        ],
+        "correct": 2
+      },
+      {
+        "tag": "CAPÍTULO 12 · ROGHARUM · O BURACO",
+        "kicker": "TRAKAM CONTRA O IDOSO",
+        "heading": "Trakam contra o idoso",
+        "objective": "Trakam contra o idoso",
+        "objectiveCopy": "Trakam deu murros no chão, indignado: o que fizeram para merecer isso, ele mesmo fora caçado em loop. — Escolhas não são sentenças, são continuidade. Você nunca fez parte.",
+        "home": "Rogharum · o buraco",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Rogharum · o buraco",
+        "art": "scene-river",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Trakam deu murros no chão, indignado: o que fizeram para merecer isso, ele mesmo fora caçado em loop. — Escolhas não são sentenças, são continuidade. Você nunca fez parte.",
+          "— Você acha que eu não sou capaz de conseguir um pouco de bump? Não deveria julgar quem sobreviveu ao pior. — Se for sozinho, certamente morrerá. Trakam pulou para acertá-lo e atravessou o idoso: a matéria dele era imprevisível. — Bump nunca foi o problema. Não se intrometa, ou te apago da existência agora mesmo.",
+          "— Eu já devia ter morrido faz tempo e ainda tô aqui. Se eu não faço diferença, então me apaga. — Eu não apago. Eu corrijo. Se Sairon tivesse sobrevivido, você só teria adiado a morte dele. Fui eu quem escolheu isso. Você não tem o direito de existir.",
+          "Trakam avançou com uma pedra e atingiu a cabeça do idoso: som de bomba, impacto rasgando o ar. — Aprenda a se controlar. É o último aviso. O ar ao redor de Trakam endureceu e ele ficou suspenso, imóvel, como se o espaço decidisse que ele não podia mais cair."
+        ],
+        "choices": [
+          [
+            "Trakam enfrenta o idoso",
+            "Pedra na cabeça; suspenso no ar.",
+            "Trakam avançou com uma pedra e atingiu a cabeça do idoso: som de bomba, impacto rasgando o ar. — Aprenda a se controlar. É o último aviso. O ar ao redor de Trakam endureceu e ele ficou suspenso, imóvel, como se o espaço decidisse que ele não podia mais cair."
+          ],
+          [
+            "Trakam se ajoelha",
+            "Pedir perdão ao idoso.",
+            "Esse não é o caminho do livro. No cânone, trakam enfrenta o idoso — pedra na cabeça; suspenso no ar. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Trakam foge",
+            "Deixar Ino sozinho.",
+            "Esse não é o caminho do livro. No cânone, trakam enfrenta o idoso — pedra na cabeça; suspenso no ar. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 0
+      },
+      {
+        "tag": "CAPÍTULO 12 · ROGHARUM · O BURACO",
+        "kicker": "EU CRIEI UM ERRO",
+        "heading": "Eu criei um erro",
+        "objective": "Eu criei um erro",
+        "objectiveCopy": "Ino se lembrou: a visão dos três elementos era o nascimento do novo pilar do equilíbrio. Aproximou-se firme: — Fui eu. O pilar... fui eu que criei.",
+        "home": "Rogharum · o buraco",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Rogharum · o buraco",
+        "art": "scene-smoke",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Ino se lembrou: a visão dos três elementos era o nascimento do novo pilar do equilíbrio. Aproximou-se firme: — Fui eu. O pilar... fui eu que criei.",
+          "— Você quer saber as consequências da sua criação ou vai continuar fingindo que ainda é humano? — Eu já escolhi isso antes, não foi? — Escolhas não acabam quando são feitas: continuam nas consequências. Você não criou um pilar, criou um erro. Tilt não deveria existir mais: ele morreu há muito tempo.",
+          "Ino viu um espaço vazio, sem forma nem tempo, algo pulsando instável no centro: o equilíbrio sem estrutura. — Você quebrou o equilíbrio quando criou outro pilar maligno. Você colocou isso no mundo: o pilar do chaos."
+        ],
+        "choices": [
+          [
+            "Negar a criação",
+            "Dizer que não foi ele.",
+            "Esse não é o caminho do livro. No cânone, assumir a criação do pilar do chaos — tilt é o erro que Ino criou. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Assumir a criação do pilar do chaos",
+            "Tilt é o erro que Ino criou.",
+            "Ino viu um espaço vazio, sem forma nem tempo, algo pulsando instável no centro: o equilíbrio sem estrutura. — Você quebrou o equilíbrio quando criou outro pilar maligno. Você colocou isso no mundo: o pilar do chaos."
+          ],
+          [
+            "Culpar Trakam",
+            "Empurrar a culpa.",
+            "Esse não é o caminho do livro. No cânone, assumir a criação do pilar do chaos — tilt é o erro que Ino criou. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 1
+      },
+      {
+        "tag": "CAPÍTULO 12 · ROGHARUM · O BURACO",
+        "kicker": "CONTAGEM FINAL",
+        "heading": "Contagem final",
+        "objective": "Contagem final",
+        "objectiveCopy": "Trakam forçou o corpo, o espaço estalou como vidro: — Então conserta! Você disse que pode apagar qualquer coisa! O idoso olhou para ele pela primeira vez: — Posso. Mas o erro não e",
+        "home": "Rogharum · o buraco",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Rogharum · o buraco",
+        "art": "scene-broken",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Trakam forçou o corpo, o espaço estalou como vidro: — Então conserta! Você disse que pode apagar qualquer coisa! O idoso olhou para ele pela primeira vez: — Posso. Mas o erro não está no mundo: está na origem.",
+          "— Você quer que eu me apague? — Eu quero ver se você entende o que criou. Trakam caiu, respirou pesado e pediu baixo: — Não escuta ele. A gente dá um jeito.",
+          "O idoso repetiu as três opções como contagem: Eliminar — fissura obscura no céu. Criar — algo incandescente nascendo dentro dela. Substituir — dor extrema no peito de Ino, como se sua existência nunca tivesse sido permitida. E, pela primeira vez, isso pareceu um erro."
+        ],
+        "choices": [
+          [
+            "Ouvir a contagem",
+            "Eliminar, criar, substituir — dor no peito.",
+            "O idoso repetiu as três opções como contagem: Eliminar — fissura obscura no céu. Criar — algo incandescente nascendo dentro dela. Substituir — dor extrema no peito de Ino, como se sua existência nunca tivesse sido permitida. E, pela primeira vez, isso pareceu um erro."
+          ],
+          [
+            "Escolher substituir",
+            "Aceitar se apagar.",
+            "Esse não é o caminho do livro. No cânone, ouvir a contagem — eliminar, criar, substituir — dor no peito. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Fugir do buraco",
+            "Escapar da contagem.",
+            "Esse não é o caminho do livro. No cânone, ouvir a contagem — eliminar, criar, substituir — dor no peito. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 0
@@ -1525,112 +2479,281 @@ window.CAMPAIGN = [
     "label": "CAPÍTULO 13",
     "title": "ONDE ERRAR É INEVITÁVEL",
     "age": "16 anos",
-    "place": "Diante do idoso",
+    "place": "Submundo",
     "scenes": [
       {
-        "tag": "DIANTE DO IDOSO",
-        "kicker": "PERDENDO DEFINIÇÃO",
+        "tag": "CAPÍTULO 13 · SUBMUNDO",
+        "kicker": "ATRAVESSAR O CHÃO",
         "heading": "Atravessar o chão",
-        "objective": "Não se dissolver",
-        "objectiveCopy": "Ino perde definição e atravessa o chão como se não fosse sólido.",
-        "home": "Buraco",
-        "group": "Ino, Trakam e o idoso",
-        "condition": "Se desmaterializando",
+        "objective": "Atravessar o chão",
+        "objectiveCopy": "Ino caiu de joelhos: o peso passou a medir existência, não massa. O corpo perdeu definição antes de tocar o chão e a terra não o segurou — aceitou. Como fantasma, atravessou o chão",
+        "home": "Submundo",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Submundo",
         "art": "scene-smoke",
-        "prompt": "Como Ino sente a própria dissolução?",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "Diante do idoso, Ino começou a perder definição — as bordas do corpo falhando, como uma imagem que o mundo não conseguia mais desenhar.",
-          "Ele atravessou o chão. Não caiu: deixou de ser sólido o bastante para o chão segurá-lo.",
-          "O corpo dele não tinha mudado de peso. Era o mundo que tinha deixado de validá-lo."
+          "Ino caiu de joelhos: o peso passou a medir existência, não massa. O corpo perdeu definição antes de tocar o chão e a terra não o segurou — aceitou. Como fantasma, atravessou o chão transparente, vendo-se afastar do idoso e de Trakam.",
+          "O espaço cedeu em validade: prestes a ser apagado, sem resistência possível. O peso não mudou: foi o mundo que deixou de validá-lo."
         ],
         "choices": [
           [
-            "Olhar as próprias mãos",
-            "Ver a definição se perder.",
-            "As mãos de Ino falham nas bordas. Ele está se desfazendo."
+            "Ser apagado pelo mundo",
+            "O chão aceita Ino como fantasma.",
+            "O espaço cedeu em validade: prestes a ser apagado, sem resistência possível. O peso não mudou: foi o mundo que deixou de validá-lo."
           ],
           [
-            "Chamar por Trakam",
-            "Buscar o irmão de Sairon com a voz.",
-            "Esse não é o caminho do livro. No cânone, as mãos de Ino falham nas bordas. Ele está se desfazendo. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "TRIGGER",
+            "placeholder",
+            "Esse não é o caminho do livro. No cânone, ser apagado pelo mundo — o chão aceita Ino como fantasma. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Deixar-se apagar",
-            "Parar de lutar contra a perda de definição.",
-            "Esse não é o caminho do livro. No cânone, Ino atravessou o chão perdendo definição, mas resistiu — é essa resistência que o mantém na rota do livro. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Agarrar-se a Trakam",
+            "Segurar o amigo para não cair.",
+            "Esse não é o caminho do livro. No cânone, ser apagado pelo mundo — o chão aceita Ino como fantasma. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 0
       },
       {
-        "tag": "O FRASCO",
-        "kicker": "PONTOS DE LUZ",
+        "tag": "CAPÍTULO 13 · SUBMUNDO",
+        "kicker": "O QUE O MUNDO NÃO DECIDIU",
         "heading": "O que o mundo não decidiu",
-        "objective": "Ser recolhido",
-        "objectiveCopy": "O idoso recolhe os pontos de luz de Ino num frasco.",
-        "home": "Buraco",
-        "group": "Trakam e o idoso",
-        "condition": "Dissolvido · guardado",
-        "art": "scene-fog",
-        "prompt": "Como acompanhar Ino dentro do frasco?",
+        "objective": "O que o mundo não decidiu",
+        "objectiveCopy": "Na visão de Trakam, Ino se desmaterializou em pontos de luz e o idoso reuniu aquilo num frasco, como quem organiza possibilidades: — Que destino Ino merece?",
+        "home": "Submundo",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Submundo",
+        "art": "scene-broken",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "Ino se desmaterializou em pontos de luz — como Sairon, mas sem a beleza da despedida. Era coleta, não transformação.",
-          "O idoso recolheu os pontos num frasco. Não era o Ino que ele guardava: era o que o mundo ainda não tinha decidido que Ino seria.",
-          "Existência tratada como possibilidade engarrafada. Para o idoso, pessoas eram frascos; para Trakam, aquilo era um crime."
+          "Na visão de Trakam, Ino se desmaterializou em pontos de luz e o idoso reuniu aquilo num frasco, como quem organiza possibilidades: — Que destino Ino merece?",
+          "— Você não tem o direito! Então Sairon era apenas um frasco pra você também!? Primeiro meu irmão, depois o único que ficou. Você trata a existência como editável? Por que me manteve vivo?",
+          "O frasco não continha Ino, mas o que o mundo ainda não decidira que ele seria: versões possíveis sendo testadas. — Direito só existe enquanto algo resiste à remoção. E aqui não existe mais quase nada. A voz de Trakam saiu atrasada, corrigida depois de falada. — Ainda não terminou."
         ],
         "choices": [
           [
-            "Pensar em Sairon",
-            "Comparar as duas luzes.",
-            "Esse não é o caminho do livro. No cânone, trakam não aceita aquilo em silêncio. O confronto vem a seguir. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Trakam aceita o frasco",
+            "Confiar no idoso.",
+            "Esse não é o caminho do livro. No cânone, trakam protesta pelo frasco — existência não é editável. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Ouvir Trakam",
-            "Acompanhar a reação do porkidio.",
-            "Trakam não aceita aquilo em silêncio. O confronto vem a seguir."
+            "Trakam quebra o frasco",
+            "Libertar os pontos de luz.",
+            "Esse não é o caminho do livro. No cânone, trakam protesta pelo frasco — existência não é editável. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Sentir o frasco",
-            "Existir como possibilidade guardada.",
-            "Esse não é o caminho do livro. No cânone, trakam não aceita aquilo em silêncio. O confronto vem a seguir. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Trakam protesta pelo frasco",
+            "Existência não é editável.",
+            "O frasco não continha Ino, mas o que o mundo ainda não decidira que ele seria: versões possíveis sendo testadas. — Direito só existe enquanto algo resiste à remoção. E aqui não existe mais quase nada. A voz de Trakam saiu atrasada, corrigida depois de falada. — Ainda não terminou."
+          ]
+        ],
+        "correct": 2
+      },
+      {
+        "tag": "CAPÍTULO 13 · SUBMUNDO",
+        "kicker": "DATA DE MORTE ERRADA",
+        "heading": "Data de morte errada",
+        "objective": "Data de morte errada",
+        "objectiveCopy": "Ino continuava caindo dentro da terra e encontrou uma criatura enorme, de duas cabeças e corpo avermelhado, falando sem mover as bocas: aquilo não deveria estar ali de novo; pelos ",
+        "home": "Submundo",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Submundo",
+        "art": "scene-fog",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Ino continuava caindo dentro da terra e encontrou uma criatura enorme, de duas cabeças e corpo avermelhado, falando sem mover as bocas: aquilo não deveria estar ali de novo; pelos feitos dele, não fazia parte do submundo e sua data de morte estava errada.",
+          "— Eu morri? — Sim, mas não deveria. Uma voz firme ordenou: tragam-no até mim agora. A criatura hesitou e tentou esconder Ino entre as pernas: — Não tem ninguém, chefe."
+        ],
+        "choices": [
+          [
+            "Entregar-se ao chefe",
+            "Ir até a voz firme.",
+            "Esse não é o caminho do livro. No cânone, ser escondido pela criatura — o chefe do submundo procura Ino. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Ser escondido pela criatura",
+            "O chefe do submundo procura Ino.",
+            "— Eu morri? — Sim, mas não deveria. Uma voz firme ordenou: tragam-no até mim agora. A criatura hesitou e tentou esconder Ino entre as pernas: — Não tem ninguém, chefe."
+          ],
+          [
+            "Atacar a criatura",
+            "Lutar com as duas cabeças.",
+            "Esse não é o caminho do livro. No cânone, ser escondido pela criatura — o chefe do submundo procura Ino. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 1
       },
       {
-        "tag": "DIANTE DO IDOSO",
-        "kicker": "O CONFRONTO",
-        "heading": "Direito é resistir",
-        "objective": "Ouvir Trakam desafiar o idoso",
-        "objectiveCopy": "Trakam pergunta se Sairon também foi só um frasco para ele.",
-        "home": "Buraco",
-        "group": "Trakam e o idoso",
-        "condition": "Confronto · luto",
-        "art": "scene-smoke",
-        "prompt": "Como acompanhar o confronto de Trakam?",
+        "tag": "CAPÍTULO 13 · SUBMUNDO",
+        "kicker": "FALHA ATIVA",
+        "heading": "Falha ativa",
+        "objective": "Falha ativa",
+        "objectiveCopy": "O submundo reagiu como erro de continuidade: o sistema tentou classificar Ino — vivo rejeitado, morto inválido. Ele virou falha ativa que o sistema não sabia corrigir, como apagado",
+        "home": "Submundo",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Submundo",
+        "art": "bridge-scene",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "Trakam confrontou o idoso com a pergunta que doía: Sairon também tinha sido apenas um frasco para ele?",
-          "A resposta veio fria, burocrática, sem um pingo de luto: “direito” só existe enquanto algo consegue resistir à remoção.",
-          "Era a filosofia de quem trata o mundo como um sistema a corrigir — e pessoas como erros removíveis. Trakam ouviu aquilo com o irmão morto na memória."
+          "O submundo reagiu como erro de continuidade: o sistema tentou classificar Ino — vivo rejeitado, morto inválido. Ele virou falha ativa que o sistema não sabia corrigir, como apagado sem confirmação.",
+          "As frases se repetiam, o submundo corrigindo a própria fala rejeitada. Conclusão: Ino não estava preso ali, estava incompleto em todos os lugares ao mesmo tempo. O submundo falhou em corrigi-lo."
         ],
         "choices": [
           [
-            "Ficar do lado da pergunta",
-            "Sentir o peso do que Trakam perguntou.",
-            "Esse não é o caminho do livro. No cânone, direito é resistir à remoção. Ino registra a regra do inimigo. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Ser falha que o sistema não corrige",
+            "Vivo rejeitado, morto inválido.",
+            "As frases se repetiam, o submundo corrigindo a própria fala rejeitada. Conclusão: Ino não estava preso ali, estava incompleto em todos os lugares ao mesmo tempo. O submundo falhou em corrigi-lo."
           ],
           [
-            "Ouvir a resposta fria",
-            "Guardar a definição de “direito” do idoso.",
-            "Direito é resistir à remoção. Ino registra a regra do inimigo."
+            "Aceitar ser classificado",
+            "Virar morto oficial.",
+            "Esse não é o caminho do livro. No cânone, ser falha que o sistema não corrige — vivo rejeitado, morto inválido. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Pensar no frasco",
-            "Lembrar que Ino está guardado ali.",
-            "Esse não é o caminho do livro. No cânone, direito é resistir à remoção. Ino registra a regra do inimigo. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Voltar à vida na hora",
+            "Forçar a saída.",
+            "Esse não é o caminho do livro. No cânone, ser falha que o sistema não corrige — vivo rejeitado, morto inválido. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 0
+      },
+      {
+        "tag": "CAPÍTULO 13 · SUBMUNDO",
+        "kicker": "TILT NO DOMO",
+        "heading": "Tilt no domo",
+        "objective": "Tilt no domo",
+        "objectiveCopy": "A escuridão se acumulou no erro até ganhar forma: Tilt, perguntando se Ino lembrava dele, se esquecera de novo — ele sempre esquece. Sombras cercaram Ino num domo e tentáculos avan",
+        "home": "Submundo",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Submundo",
+        "art": "scene-river",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "A escuridão se acumulou no erro até ganhar forma: Tilt, perguntando se Ino lembrava dele, se esquecera de novo — ele sempre esquece. Sombras cercaram Ino num domo e tentáculos avançaram; Ino pulou, abaixou, o chão rejeitou a ação no meio do movimento.",
+          "— Eu disse que iria atrás de você, mas no fim você veio até mim. — Eu não te devo nada, Tilt. Éramos apenas crianças e te trazer de volta não foi escolha minha. Tilt moldou uma lâmina no tentáculo: — Mas te matar é a minha escolha. A lâmina perfurou Ino profundamente e os fragmentos saíram: o benigno tentou teleportar — Não morre."
+        ],
+        "choices": [
+          [
+            "Entregar-se a Tilt",
+            "Aceitar a morte ali.",
+            "Esse não é o caminho do livro. No cânone, enfrentar Tilt no submundo — a lâmina perfura; fragmentos saem. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Pedir perdão a Tilt",
+            "Tentar apaziguar.",
+            "Esse não é o caminho do livro. No cânone, enfrentar Tilt no submundo — a lâmina perfura; fragmentos saem. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Enfrentar Tilt no submundo",
+            "A lâmina perfura; fragmentos saem.",
+            "— Eu disse que iria atrás de você, mas no fim você veio até mim. — Eu não te devo nada, Tilt. Éramos apenas crianças e te trazer de volta não foi escolha minha. Tilt moldou uma lâmina no tentáculo: — Mas te matar é a minha escolha. A lâmina perfurou Ino profundamente e os fragmentos saíram: o benigno tentou teleportar — Não morre."
+          ]
+        ],
+        "correct": 2
+      },
+      {
+        "tag": "CAPÍTULO 13 · SUBMUNDO",
+        "kicker": "ISOLAMENTO",
+        "heading": "Isolamento",
+        "objective": "Isolamento",
+        "objectiveCopy": "A escuridão se fechou como isolamento: dentro do domo, habilidades externas não eram reconhecidas, nem teleporte nem interferência. O fragmento maligno riu: o benigno não podia faz",
+        "home": "Submundo",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Submundo",
+        "art": "scene-smoke",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "A escuridão se fechou como isolamento: dentro do domo, habilidades externas não eram reconhecidas, nem teleporte nem interferência. O fragmento maligno riu: o benigno não podia fazer nada e estava em desvantagem.",
+          "Ino parou como algo que o mundo decidiu não precisar mais. Tilt baixou o domo: esperara o suficiente para Ino deixar de ser necessário. O teleporte aconteceu incompleto, o destino rejeitou a chegada, o espaço travou e foi corrigido à força. A luz substituiu a escuridão — e alguém já estava ali."
+        ],
+        "choices": [
+          [
+            "Teleporte corrigido à força",
+            "Alguém já esperava do outro lado.",
+            "Ino parou como algo que o mundo decidiu não precisar mais. Tilt baixou o domo: esperara o suficiente para Ino deixar de ser necessário. O teleporte aconteceu incompleto, o destino rejeitou a chegada, o espaço travou e foi corrigido à força. A luz substituiu a escuridão — e alguém já estava ali."
+          ],
+          [
+            "Ficar no domo",
+            "Aceitar o isolamento.",
+            "Esse não é o caminho do livro. No cânone, teleporte corrigido à força — alguém já esperava do outro lado. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Fragmento maligno vence",
+            "Deixar o maligno mandar.",
+            "Esse não é o caminho do livro. No cânone, teleporte corrigido à força — alguém já esperava do outro lado. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 0
+      },
+      {
+        "tag": "CAPÍTULO 13 · SUBMUNDO",
+        "kicker": "AKANE",
+        "heading": "Akane",
+        "objective": "Akane",
+        "objectiveCopy": "Surgiu um ser de cabelos brancos, olhos azuis, segurando uma lanterna azul: — Quem permitiu que algo como você continuasse existindo? E por que tem alguém vivo aqui?",
+        "home": "Submundo",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Submundo",
+        "art": "scene-broken",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Surgiu um ser de cabelos brancos, olhos azuis, segurando uma lanterna azul: — Quem permitiu que algo como você continuasse existindo? E por que tem alguém vivo aqui?",
+          "Tilt e o fragmento maligno seguraram o benigno como refém. O ser voou à frente, forma humana só o suficiente para ser compreendido: não tinha medo, sentimentos nem empatia, apenas funções. Ino estava fora de especificação. Apontou a lanterna para Tilt: ele não deveria estar ali. Magia sombria não era reconhecida naquele plano, os tentáculos se desfizeram e Tilt foi repelido.",
+          "— Voltem ao Ino. Ele não pode ser apagado nessa realidade. — Obrigado, Akane. Os fragmentos voltaram e Ino gritou com toda a dor de uma vez. Akane se aproximou e disse uma palavra: — Substituir. Choque como banho de água fria, algo gritando erro na cabeça dele."
+        ],
+        "choices": [
+          [
+            "Tilt vence Akane",
+            "A escuridão domina o plano.",
+            "Esse não é o caminho do livro. No cânone, akane repele Tilt — lanterna azul; fragmentos voltam. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Akane repele Tilt",
+            "Lanterna azul; fragmentos voltam.",
+            "— Voltem ao Ino. Ele não pode ser apagado nessa realidade. — Obrigado, Akane. Os fragmentos voltaram e Ino gritou com toda a dor de uma vez. Akane se aproximou e disse uma palavra: — Substituir. Choque como banho de água fria, algo gritando erro na cabeça dele."
+          ],
+          [
+            "Ino fica sem fragmentos",
+            "Perder benigno e maligno.",
+            "Esse não é o caminho do livro. No cânone, akane repele Tilt — lanterna azul; fragmentos voltam. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 1
+      },
+      {
+        "tag": "CAPÍTULO 13 · SUBMUNDO",
+        "kicker": "NÃO SOU UMA VARIÁVEL",
+        "heading": "Não sou uma variável",
+        "objective": "Não sou uma variável",
+        "objectiveCopy": "Ino voltou à realidade, chão sólido sob os pés — mas Trakam não estava lá, só ele e o idoso. Um pedaço da pele do braço do idoso caiu: — Não posso te substituir. Restam duas escolh",
+        "home": "Submundo",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Submundo",
+        "art": "scene-fog",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Ino voltou à realidade, chão sólido sob os pés — mas Trakam não estava lá, só ele e o idoso. Um pedaço da pele do braço do idoso caiu: — Não posso te substituir. Restam duas escolhas: eliminar ou criar. Um pilar precisa cair ou outro precisa nascer. Substituir já não é opção. E você está no meio disso.",
+          "— Eu não quero fazer parte disso. Você só está testando o que funciona. Eu não sou uma variável sua. Pare de agir como se pudesse me reescrever. O idoso ficou imóvel e nada respondeu: nem o mundo, nem o sistema, nem o erro."
+        ],
+        "choices": [
+          [
+            "Recusar ser variável",
+            "Ino enfrenta o idoso de volta.",
+            "— Eu não quero fazer parte disso. Você só está testando o que funciona. Eu não sou uma variável sua. Pare de agir como se pudesse me reescrever. O idoso ficou imóvel e nada respondeu: nem o mundo, nem o sistema, nem o erro."
+          ],
+          [
+            "Aceitar eliminar",
+            "Escolher um pilar para cair.",
+            "Esse não é o caminho do livro. No cânone, recusar ser variável — ino enfrenta o idoso de volta. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Aceitar criar",
+            "Fazer nascer outro pilar.",
+            "Esse não é o caminho do livro. No cânone, recusar ser variável — ino enfrenta o idoso de volta. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 0
       }
     ]
   },
@@ -1639,112 +2762,248 @@ window.CAMPAIGN = [
     "label": "CAPÍTULO 14",
     "title": "HORA DE SE LEVANTAR",
     "age": "16 anos",
-    "place": "Diante do idoso",
+    "place": "Cybergrad",
     "scenes": [
       {
-        "tag": "DE VOLTA",
-        "kicker": "TRANSFORMADO",
+        "tag": "CAPÍTULO 14 · CYBERGRAD",
+        "kicker": "PELE CINZENTA, OLHOS VAZIOS",
         "heading": "Pele cinzenta, olhos vazios",
-        "objective": "Reconhecer o novo corpo",
-        "objectiveCopy": "Ino volta transformado, com cabelos que estremecem a realidade.",
-        "home": "Buraco",
-        "group": "Ino e o idoso",
-        "condition": "Transformado · instável",
-        "art": "scene-smoke",
-        "prompt": "Como Ino encara o próprio corpo novo?",
+        "objective": "Pele cinzenta, olhos vazios",
+        "objectiveCopy": "— Cadê Trakam? O que você fez com ele!? A raiva corrompia Ino por dentro: pele obscura e cinzenta, olhos vazios, só ódio. O passo aconteceu depois, fios de cabelo tocando o chão e ",
+        "home": "Cybergrad",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Cybergrad",
+        "art": "scene-broken",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "Ino estava de volta, transformado: pele cinzenta e obscura, olhos vazios, cabelos tão longos que tocavam o chão.",
-          "Os cabelos estremeciam a realidade ao redor, como se o corpo dele agora vazasse para fora das regras do mundo.",
-          "Não era o Ino que entrou no frasco. Era o que o mundo, enfim, tinha decidido que ele seria — ou o que sobrou da decisão."
+          "— Cadê Trakam? O que você fez com ele!? A raiva corrompia Ino por dentro: pele obscura e cinzenta, olhos vazios, só ódio. O passo aconteceu depois, fios de cabelo tocando o chão e estremecendo a realidade.",
+          "O idoso criou uma poça de água flutuando diante dele. — O quê? Eu tô careca? Os dedos demoraram meio segundo para fechar, como se precisassem de permissão. A voz saiu depois da fala: — Por que minha pele tá cinza?"
         ],
         "choices": [
           [
-            "Olhar os cabelos no chão",
-            "Ver o que toca e estremece a realidade.",
-            "Esse não é o caminho do livro. No cânone, trakam não está ali. A resposta do idoso vem a seguir — e não consola. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Ignorar o próprio corpo",
+            "Só cobrar Trakam.",
+            "Esse não é o caminho do livro. No cânone, ver-se cinzento na poça — careca, desalinhado, pele cinza. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Procurar o reflexo",
-            "Querer ver o próprio rosto.",
-            "Esse não é o caminho do livro. No cânone, trakam não está ali. A resposta do idoso vem a seguir — e não consola. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Ver-se cinzento na poça",
+            "Careca, desalinhado, pele cinza.",
+            "O idoso criou uma poça de água flutuando diante dele. — O quê? Eu tô careca? Os dedos demoraram meio segundo para fechar, como se precisassem de permissão. A voz saiu depois da fala: — Por que minha pele tá cinza?"
           ],
           [
-            "Pensar em Trakam",
-            "Perguntar onde está o porkidio.",
-            "Trakam não está ali. A resposta do idoso vem a seguir — e não consola."
+            "Atacar o idoso",
+            "Partir para cima dele.",
+            "Esse não é o caminho do livro. No cânone, ver-se cinzento na poça — careca, desalinhado, pele cinza. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 1
+      },
+      {
+        "tag": "CAPÍTULO 14 · CYBERGRAD",
+        "kicker": "ELE FOI SOZINHO",
+        "heading": "Ele foi sozinho",
+        "objective": "Ele foi sozinho",
+        "objectiveCopy": "— Seu amigo foi buscar o bump, lembra? Ele disse que conseguia sozinho. O máximo que pode acontecer é ele morrer.",
+        "home": "Cybergrad",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Cybergrad",
+        "art": "scene-fog",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "— Seu amigo foi buscar o bump, lembra? Ele disse que conseguia sozinho. O máximo que pode acontecer é ele morrer.",
+          "Ino não se segurou: — Eu mesmo te mato se ele morrer. A voz veio desalinhada, primeiro o eco, depois a fala."
+        ],
+        "choices": [
+          [
+            "Ameaçar o idoso",
+            "Se Trakam morrer, Ino mata.",
+            "Ino não se segurou: — Eu mesmo te mato se ele morrer. A voz veio desalinhada, primeiro o eco, depois a fala."
+          ],
+          [
+            "Aceitar a ida de Trakam",
+            "Confiar que ele volta.",
+            "Esse não é o caminho do livro. No cânone, ameaçar o idoso — se Trakam morrer, Ino mata. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Ir atrás de Trakam",
+            "Deixar o idoso ali.",
+            "Esse não é o caminho do livro. No cânone, ameaçar o idoso — se Trakam morrer, Ino mata. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 0
+      },
+      {
+        "tag": "CAPÍTULO 14 · CYBERGRAD",
+        "kicker": "A BOCA APAGADA",
+        "heading": "A boca apagada",
+        "objective": "A boca apagada",
+        "objectiveCopy": "— Você não devia dizer coisas assim. O idoso ergueu a mão e uma luz se formou nos dedos, organizando-se. Não atravessou o espaço: apareceu direto no rosto de Ino. Sem impacto, sem ",
+        "home": "Cybergrad",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Cybergrad",
+        "art": "bridge-scene",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "— Você não devia dizer coisas assim. O idoso ergueu a mão e uma luz se formou nos dedos, organizando-se. Não atravessou o espaço: apareceu direto no rosto de Ino. Sem impacto, sem dor, só ausência — a boca deixou de existir, não apagada, ignorada.",
+          "Ino tentou falar e nada saiu. O idoso observou com calma: — Como o silêncio é bom, não é? — Agora eu posso explicar sem suas interrupções. Você deve eliminar— (corte) — Você vai pagar. A voz saiu errada, grave e arrastada, como vinda de lugar que não precisa de boca. A luz falhou, oscilou e se desfez como se nunca tivesse sido válida.",
+          "— Interessante. Você já começou a deixar de funcionar."
+        ],
+        "choices": [
+          [
+            "Aceitar o silêncio",
+            "Ouvir a explicação calado.",
+            "Esse não é o caminho do livro. No cânone, quebrar o silêncio imposto — a voz volta sem precisar de boca. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Fugir sem boca",
+            "Correr do idoso.",
+            "Esse não é o caminho do livro. No cânone, quebrar o silêncio imposto — a voz volta sem precisar de boca. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Quebrar o silêncio imposto",
+            "A voz volta sem precisar de boca.",
+            "— Interessante. Você já começou a deixar de funcionar."
           ]
         ],
         "correct": 2
       },
       {
-        "tag": "DIANTE DO IDOSO",
-        "kicker": "O BUMP",
-        "heading": "Ele foi sozinho",
-        "objective": "Ouvir a notícia",
-        "objectiveCopy": "O idoso diz que Trakam foi buscar o bump sozinho.",
-        "home": "Buraco",
-        "group": "Ino e o idoso",
-        "condition": "Transformado · preocupado",
-        "art": "scene-fog",
-        "prompt": "Como Ino recebe a notícia sobre Trakam?",
+        "tag": "CAPÍTULO 14 · CYBERGRAD",
+        "kicker": "RESISTIR OU APRENDER",
+        "heading": "Resistir ou aprender",
+        "objective": "Resistir ou aprender",
+        "objectiveCopy": "O gesto do idoso já tinha sido feito, só o resultado não chegara: o chão sob Ino acendeu no final atrasado do evento. O corpo tremeu de desalinhamento, cada parte chegando em momen",
+        "home": "Cybergrad",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Cybergrad",
+        "art": "scene-river",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "O idoso contou, com a calma de quem relata o clima: Trakam tinha ido buscar o “bump” sozinho.",
-          "E completou, sem mudar o tom: o máximo que pode acontecer é ele morrer. Como se a morte de Trakam fosse um item de relatório.",
-          "Ino, recém-devolvido ao mundo num corpo que não reconhecia, ouviu aquilo e sentiu a raiva subir."
+          "O gesto do idoso já tinha sido feito, só o resultado não chegara: o chão sob Ino acendeu no final atrasado do evento. O corpo tremeu de desalinhamento, cada parte chegando em momento diferente; ele já estava um metro à frente antes de decidir andar, a visão quebrada em pedaços.",
+          "— Duas opções. Ou você resiste de novo e continua quebrando até não sobrar nada — o chão esquerdo escureceu, pesado e instável. Ou você aprende a funcionar, mesmo deixando de ser humano — o lado direito leve, quase opcional. Prédios imensos ao redor; o olho do idoso refletia intenção, não luz.",
+          "— E o Trakam? O que vai acontecer com ele? — Depende de você. Se continuar assim, você não vai conseguir nem reconhecer ele quando voltar.",
+          "Aquilo acertou mais que qualquer ataque. Ino cerrou os dentes sem atraso: — Então me ensina. O vento finalmente o tocou, frio e real. O idoso sorriu de leve, cheiro de enxofre e fumaça subindo: — Não. Eu vou te forçar a aprender."
         ],
         "choices": [
           [
-            "Perguntar o que é o bump",
-            "Exigir explicação do termo.",
-            "Esse não é o caminho do livro. No cânone, trakam foi sozinho. Ino, preso ali, não pode ir atrás. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Pedir para aprender",
+            "Por Trakam, aceitar a lição forçada.",
+            "Aquilo acertou mais que qualquer ataque. Ino cerrou os dentes sem atraso: — Então me ensina. O vento finalmente o tocou, frio e real. O idoso sorriu de leve, cheiro de enxofre e fumaça subindo: — Não. Eu vou te forçar a aprender."
           ],
           [
-            "Temer por Trakam",
-            "Imaginar o porkidio sozinho na missão.",
-            "Trakam foi sozinho. Ino, preso ali, não pode ir atrás."
+            "Resistir e quebrar",
+            "Escolher o lado escuro.",
+            "Esse não é o caminho do livro. No cânone, pedir para aprender — por Trakam, aceitar a lição forçada. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Odiar a calma do idoso",
-            "Reagir ao descaso dele.",
-            "Esse não é o caminho do livro. No cânone, trakam foi sozinho. Ino, preso ali, não pode ir atrás. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Recusar as duas opções",
+            "Não jogar o jogo dele.",
+            "Esse não é o caminho do livro. No cânone, pedir para aprender — por Trakam, aceitar a lição forçada. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 0
+      },
+      {
+        "tag": "CAPÍTULO 14 · CYBERGRAD",
+        "kicker": "PRIMEIRA LIÇÃO",
+        "heading": "Primeira lição",
+        "objective": "Primeira lição",
+        "objectiveCopy": "O chão desapareceu sem cair nem sumir: só deixou de ser chão. Ino não caiu nem ficou de pé, sem referência. — Você já não tem escolha: ou mata ou morre. Espaço em branco muito abai",
+        "home": "Cybergrad",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Cybergrad",
+        "art": "scene-smoke",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "O chão desapareceu sem cair nem sumir: só deixou de ser chão. Ino não caiu nem ficou de pé, sem referência. — Você já não tem escolha: ou mata ou morre. Espaço em branco muito abaixo dos pés.",
+          "— Primeira lição: pare de confiar no que acontece. Comece a confiar no que já aconteceu. Num piscar, estavam no espaço em branco. Ino viu, não com os olhos, um movimento que ainda não tinha acontecido vindo direto nele. Entre árvores brancas, algo puxava o que vem antes do corpo: linhas retas, ângulos perfeitos, frio, errado. Piscou e viu um homem parado."
+        ],
+        "choices": [
+          [
+            "Confiar só no presente",
+            "Ignorar o movimento futuro.",
+            "Esse não é o caminho do livro. No cânone, ver antes de acontecer — a primeira lição no espaço branco. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Ver antes de acontecer",
+            "A primeira lição no espaço branco.",
+            "— Primeira lição: pare de confiar no que acontece. Comece a confiar no que já aconteceu. Num piscar, estavam no espaço em branco. Ino viu, não com os olhos, um movimento que ainda não tinha acontecido vindo direto nele. Entre árvores brancas, algo puxava o que vem antes do corpo: linhas retas, ângulos perfeitos, frio, errado. Piscou e viu um homem parado."
+          ],
+          [
+            "Fechar os olhos",
+            "Não ver as árvores brancas.",
+            "Esse não é o caminho do livro. No cânone, ver antes de acontecer — a primeira lição no espaço branco. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 1
       },
       {
-        "tag": "DIANTE DO IDOSO",
-        "kicker": "A AMEAÇA",
-        "heading": "A boca apagada",
-        "objective": "Ameaçar o idoso",
-        "objectiveCopy": "Ino ameaça matá-lo; o idoso apaga sua boca com uma luz.",
-        "home": "Buraco",
-        "group": "Ino e o idoso",
-        "condition": "Silenciado à força",
-        "art": "scene-smoke",
-        "prompt": "Como Ino reage ao ser silenciado?",
+        "tag": "CAPÍTULO 14 · CYBERGRAD",
+        "kicker": "PROPRIEDADE DE CYBERGRAD",
+        "heading": "Propriedade de Cybergrad",
+        "objective": "Propriedade de Cybergrad",
+        "objectiveCopy": "Piscou: nada. O homem saiu entre as árvores como se sempre estivesse ali, farda familiar, nada novo, só esquecido do jeito errado. — Você fugiu da área de contenção? Arma colada na",
+        "home": "Cybergrad",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Cybergrad",
+        "art": "scene-broken",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "Ino ameaçou matar o idoso. Era a primeira vez que ele dizia aquilo a alguém — e dizia a sério.",
-          "O idoso respondeu apagando a boca dele com uma luz que não atravessou o espaço: apenas apareceu, e a boca de Ino deixou de existir.",
-          "Silenciado à força, Ino entendeu a distância entre ele e aquela criatura. Ainda."
+          "Piscou: nada. O homem saiu entre as árvores como se sempre estivesse ali, farda familiar, nada novo, só esquecido do jeito errado. — Você fugiu da área de contenção? Arma colada na cabeça de Ino: é fisicamente impossível ser híbrido naturalmente. — Você agora é propriedade de Cybergrad.",
+          "Ino caiu, coração disparado: — Não, isso é um engano. — Você está preso, e se tentar resistir será um homem morto. A palavra saiu pura resistência: — Não. — Bem, eu avisei. O soldado atirou. E por um segundo que ainda não havia acontecido, Ino viu a mesma cena da silhueta."
         ],
         "choices": [
           [
-            "Tentar falar mesmo assim",
-            "Forçar a voz que não existe mais.",
-            "Esse não é o caminho do livro. No cânone, a ameaça fica guardada. Ino não esquece quem o silenciou. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Resistir ao soldado",
+            "Dizer não e levar o tiro.",
+            "Ino caiu, coração disparado: — Não, isso é um engano. — Você está preso, e se tentar resistir será um homem morto. A palavra saiu pura resistência: — Não. — Bem, eu avisei. O soldado atirou. E por um segundo que ainda não havia acontecido, Ino viu a mesma cena da silhueta."
           ],
           [
-            "Guardar a ameaça",
-            "Prometer a si mesmo que um dia...",
-            "A ameaça fica guardada. Ino não esquece quem o silenciou."
+            "Render-se a Cybergrad",
+            "Aceitar ser propriedade.",
+            "Esse não é o caminho do livro. No cânone, resistir ao soldado — dizer não e levar o tiro. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Pensar em Trakam",
-            "Voltar a preocupação para o porkidio.",
-            "Esse não é o caminho do livro. No cânone, a ameaça fica guardada. Ino não esquece quem o silenciou. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Atacar o soldado",
+            "Lutar desarmado.",
+            "Esse não é o caminho do livro. No cânone, resistir ao soldado — dizer não e levar o tiro. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
-        "correct": 1
+        "correct": 0
+      },
+      {
+        "tag": "CAPÍTULO 14 · CYBERGRAD",
+        "kicker": "VOLTEI NO TEMPO",
+        "heading": "Voltei no tempo",
+        "objective": "Voltei no tempo",
+        "objectiveCopy": "— Então eu voltei no tempo. Ino apertava as mãos tentando ativar algum poder: — Vai, funciona, por favor! O soldado apareceu de novo, sem aviso: — Você fugiu da área de contenção?",
+        "home": "Cybergrad",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Cybergrad",
+        "art": "scene-fog",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "— Então eu voltei no tempo. Ino apertava as mãos tentando ativar algum poder: — Vai, funciona, por favor! O soldado apareceu de novo, sem aviso: — Você fugiu da área de contenção?",
+          "Ino recuou: — Não, eu vim a visita. — Visita pra quem? Ele travou, o calafrio voltou, as palavras não saíram — e ele correu. Mas o corpo não acompanhava a intenção: cada passo fora de ordem, primeiro o impacto, depois o movimento, depois a decisão. O chão branco rachava onde ele ainda nem tinha pisado."
+        ],
+        "choices": [
+          [
+            "Responder a visita",
+            "Inventar um nome.",
+            "Esse não é o caminho do livro. No cânone, correr desalinhado — impacto, movimento, decisão — fora de ordem. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Ativar o poder",
+            "Forçar a habilidade a funcionar.",
+            "Esse não é o caminho do livro. No cânone, correr desalinhado — impacto, movimento, decisão — fora de ordem. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Correr desalinhado",
+            "Impacto, movimento, decisão — fora de ordem.",
+            "Ino recuou: — Não, eu vim a visita. — Visita pra quem? Ele travou, o calafrio voltou, as palavras não saíram — e ele correu. Mas o corpo não acompanhava a intenção: cada passo fora de ordem, primeiro o impacto, depois o movimento, depois a decisão. O chão branco rachava onde ele ainda nem tinha pisado."
+          ]
+        ],
+        "correct": 2
       }
     ]
   },
@@ -1753,112 +3012,212 @@ window.CAMPAIGN = [
     "label": "CAPÍTULO 15",
     "title": "NEVERLAND",
     "age": "16 anos",
-    "place": "Neverland",
+    "place": "Never Lands",
     "scenes": [
       {
-        "tag": "NEVERLAND",
-        "kicker": "A PROMESSA",
-        "heading": "Se conseguir o Bump, Sairon volta",
-        "objective": "Carregar a promessa",
-        "objectiveCopy": "Trakam lembra a promessa do idoso: o Bump traria Sairon de volta.",
-        "home": "Neverland",
-        "group": "Trakam sozinho",
-        "condition": "Em missão · de luto",
+        "tag": "CAPÍTULO 15 · NEVER LANDS",
+        "kicker": "QUESTÃO DE HONRA",
+        "heading": "Questão de honra",
+        "objective": "Questão de honra",
+        "objectiveCopy": "O vento era seco e a raiva de Trakam não cedia: — Aquele velho transformou o Ino num frasco e ainda quer que eu busque o Bump pra ele. A lembrança veio cortada: se você conseguir, ",
+        "home": "Never Lands",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Never Lands",
         "art": "scene-fog",
-        "prompt": "Como Trakam carrega a promessa?",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "Sozinho em Neverland, Trakam repetia a promessa do idoso como quem segura uma corda: se conseguisse o Bump, Sairon voltaria.",
-          "Era uma promessa feita por quem tratava pessoas como frascos — e, mesmo assim, era a única esperança que ele tinha.",
-          "O irmão mais velho, que não conseguiu segurar Sairon na ponte, agora atravessava um mundo estranho para trazê-lo de volta."
+          "O vento era seco e a raiva de Trakam não cedia: — Aquele velho transformou o Ino num frasco e ainda quer que eu busque o Bump pra ele. A lembrança veio cortada: se você conseguir, eu trago o Sairon de volta.",
+          "Sentado na pedra fria, pensou: posso ir atrás do Bump, mas não encontrei civilização e o mapa de Cybergrad ficou com Ino. Ou descobrir a receita — mas preciso de um alquimista. — Eu não posso voltar sem isso. É uma questão de honra. Eu não preciso de ajuda pra isso. E seguiu sem rumo, sem companhia, sem apoio."
         ],
         "choices": [
           [
-            "Acreditar na promessa",
-            "Segurar-se na palavra do idoso.",
-            "Trakam acredita porque precisa. A promessa move cada passo dele."
+            "Seguir sozinho pelo Bump",
+            "Honra: não voltar sem ele.",
+            "Sentado na pedra fria, pensou: posso ir atrás do Bump, mas não encontrei civilização e o mapa de Cybergrad ficou com Ino. Ou descobrir a receita — mas preciso de um alquimista. — Eu não posso voltar sem isso. É uma questão de honra. Eu não preciso de ajuda pra isso. E seguiu sem rumo, sem companhia, sem apoio."
           ],
           [
-            "Desconfiar do idoso",
-            "Saber que ele manipula pessoas.",
-            "Esse não é o caminho do livro. No cânone, trakam acredita porque precisa. A promessa move cada passo dele. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Voltar para Ino",
+            "Desistir da busca.",
+            "Esse não é o caminho do livro. No cânone, seguir sozinho pelo Bump — honra: não voltar sem ele. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Pensar em Sairon",
-            "Lembrar do irmão como ele era.",
-            "Esse não é o caminho do livro. No cânone, trakam acredita porque precisa. A promessa move cada passo dele. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Procurar um alquimista",
+            "Descobrir a receita primeiro.",
+            "Esse não é o caminho do livro. No cânone, seguir sozinho pelo Bump — honra: não voltar sem ele. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 0
       },
       {
-        "tag": "NEVERLAND",
-        "kicker": "SEM MAPA",
-        "heading": "O mapa ficou com Ino",
-        "objective": "Encontrar o caminho",
-        "objectiveCopy": "Sem o mapa de Cybergrad e sem civilização, Trakam está travado.",
-        "home": "Neverland",
-        "group": "Trakam sozinho",
-        "condition": "Perdido · sem mapa",
-        "art": "scene-broken",
-        "prompt": "Como Trakam lida com a falta do mapa?",
+        "tag": "CAPÍTULO 15 · NEVER LANDS",
+        "kicker": "O PAPEL NA LAMA",
+        "heading": "O papel na lama",
+        "objective": "O papel na lama",
+        "objectiveCopy": "As montanhas se estendiam como vazio sólido e um rio cortava o caminho. Trakam viu um papel preso na lama, encharcado, letras quase dissolvidas: o verdadeiro herói escolhe ficar en",
+        "home": "Never Lands",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Never Lands",
+        "art": "bridge-scene",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "O mapa de Cybergrad tinha ficado com Ino — e Ino estava com o idoso. Sem mapa e sem civilização por perto, Trakam não sabia nem para onde andar.",
-          "Ele concluiu que, se não podia comprar nem roubar o Bump, precisaria descobrir a receita. E, para isso, de um alquimista.",
-          "O porkidio da força, sozinho, precisava agora de conhecimento — a ferramenta que sempre foi de Ino."
+          "As montanhas se estendiam como vazio sólido e um rio cortava o caminho. Trakam viu um papel preso na lama, encharcado, letras quase dissolvidas: o verdadeiro herói escolhe ficar entre o perigo.",
+          "— Isso é ridículo. Ia rasgar, mas não rasgou. Ficou parado tempo demais, como se esperasse aquilo mudar sozinho. O vento puxou o papel e ele segurou com mais força: — Quem escreveu isso? O silêncio não era do mundo: era dentro dele. — Eu preciso encontrar o Bump... não por mim. O vento bateu forte e, pela primeira vez, ele não respondeu com raiva. Só continuou andando."
         ],
         "choices": [
           [
-            "Procurar civilização",
-            "Buscar qualquer sinal de gente.",
-            "Esse não é o caminho do livro. No cânone, sem receita e sem alquimista, a ideia é só um começo. Mas é um começo. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Rasgar o papel",
+            "Destruir a frase ridícula.",
+            "Esse não é o caminho do livro. No cânone, guardar o papel — a frase incompleta fica com ele. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Pensar na receita",
-            "Considerar fabricar o Bump.",
-            "Sem receita e sem alquimista, a ideia é só um começo. Mas é um começo."
+            "Guardar o papel",
+            "A frase incompleta fica com ele.",
+            "— Isso é ridículo. Ia rasgar, mas não rasgou. Ficou parado tempo demais, como se esperasse aquilo mudar sozinho. O vento puxou o papel e ele segurou com mais força: — Quem escreveu isso? O silêncio não era do mundo: era dentro dele. — Eu preciso encontrar o Bump... não por mim. O vento bateu forte e, pela primeira vez, ele não respondeu com raiva. Só continuou andando."
           ],
           [
-            "Culpar a separação",
-            "Sentir a falta de Ino e do mapa.",
-            "Esse não é o caminho do livro. No cânone, sem receita e sem alquimista, a ideia é só um começo. Mas é um começo. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Largar o papel no rio",
+            "Deixar a água levar.",
+            "Esse não é o caminho do livro. No cânone, guardar o papel — a frase incompleta fica com ele. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 1
       },
       {
-        "tag": "NEVERLAND · LAMA",
-        "kicker": "O PAPEL ENCHARCADO",
-        "heading": "O verdadeiro herói",
-        "objective": "Ler a frase na lama",
-        "objectiveCopy": "Um papel na lama diz que o herói escolhe ficar entre o perigo.",
-        "home": "Neverland",
-        "group": "Trakam sozinho",
-        "condition": "Em missão · reflexivo",
+        "tag": "CAPÍTULO 15 · NEVER LANDS",
+        "kicker": "TRÊS SEMANAS SUBINDO",
+        "heading": "Três semanas subindo",
+        "objective": "Três semanas subindo",
+        "objectiveCopy": "Os dias passaram sem forma, o corpo pesava e Trakam parou de contar — não por esquecer, mas porque não importava. Ele subia. Só isso. Três semanas, mãos sangrando contra a pedra, u",
+        "home": "Never Lands",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Never Lands",
         "art": "scene-river",
-        "prompt": "O que Trakam faz com a frase do papel?",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "Na lama, Trakam encontrou um papel encharcado com uma frase que parecia esperar por ele: o verdadeiro herói escolhe ficar entre o perigo.",
-          "Não era um mapa, não era uma receita, não era o Bump. Era um espelho — do tipo que Rogharum e Neverland gostavam de deixar no caminho.",
-          "Trakam leu, e seguiu. Ficar entre o perigo era, afinal, o que ele vinha fazendo desde a ponte."
+          "Os dias passaram sem forma, o corpo pesava e Trakam parou de contar — não por esquecer, mas porque não importava. Ele subia. Só isso. Três semanas, mãos sangrando contra a pedra, unhas que já não existiam.",
+          "Encostou a testa na rocha: — Eu ainda tô subindo. Lá embaixo só havia vazio e distância; por um segundo, cair pareceu mais simples. Mas ele não caiu: subiu mais um metro. Algo mudou nele: não havia mais prova nem orgulho, só um motivo simples demais para ser bonito — não deixar mais ninguém cair naquele vazio."
         ],
         "choices": [
           [
-            "Guardar o papel",
-            "Levar a frase consigo.",
-            "Esse não é o caminho do livro. No cânone, trakam continua a busca pelo Bump. O herói, se é que é, anda. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Descer a montanha",
+            "Voltar ao rio.",
+            "Esse não é o caminho do livro. No cânone, continuar subindo — três semanas; não deixar ninguém cair. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Pensar na ponte",
-            "Ligar a frase ao dia em que tudo quebrou.",
-            "Esse não é o caminho do livro. No cânone, trakam continua a busca pelo Bump. O herói, se é que é, anda. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Desistir no topo",
+            "Parar onde está.",
+            "Esse não é o caminho do livro. No cânone, continuar subindo — três semanas; não deixar ninguém cair. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Seguir em frente",
-            "Não parar por uma frase.",
-            "Trakam continua a busca pelo Bump. O herói, se é que é, anda."
+            "Continuar subindo",
+            "Três semanas; não deixar ninguém cair.",
+            "Encostou a testa na rocha: — Eu ainda tô subindo. Lá embaixo só havia vazio e distância; por um segundo, cair pareceu mais simples. Mas ele não caiu: subiu mais um metro. Algo mudou nele: não havia mais prova nem orgulho, só um motivo simples demais para ser bonito — não deixar mais ninguém cair naquele vazio."
           ]
         ],
         "correct": 2
+      },
+      {
+        "tag": "CAPÍTULO 15 · NEVER LANDS",
+        "kicker": "A CAVERNA",
+        "heading": "A caverna",
+        "objective": "A caverna",
+        "objectiveCopy": "Próximo ao topo, uma caverna surgiu entre as rochas. Pernas tremendo, braços queimando, ar pesado. A escuridão era absoluta — mas não para ele: o olho vermelho via uma luz distante",
+        "home": "Never Lands",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Never Lands",
+        "art": "scene-smoke",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Próximo ao topo, uma caverna surgiu entre as rochas. Pernas tremendo, braços queimando, ar pesado. A escuridão era absoluta — mas não para ele: o olho vermelho via uma luz distante.",
+          "Então ele viu uma figura. Antes que ela reagisse, Trakam avançou e a mão fechou no pescoço dela: — Quem é você? E onde nós estamos? A criatura tinha aparência quebrada, como gesso rachado, pó caindo do rosto como se estivesse se desfazendo."
+        ],
+        "choices": [
+          [
+            "Agarrar a figura pelo pescoço",
+            "Exigir respostas na caverna.",
+            "Então ele viu uma figura. Antes que ela reagisse, Trakam avançou e a mão fechou no pescoço dela: — Quem é você? E onde nós estamos? A criatura tinha aparência quebrada, como gesso rachado, pó caindo do rosto como se estivesse se desfazendo."
+          ],
+          [
+            "Observar escondido",
+            "Não se revelar.",
+            "Esse não é o caminho do livro. No cânone, agarrar a figura pelo pescoço — exigir respostas na caverna. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Fugir da caverna",
+            "Voltar à montanha.",
+            "Esse não é o caminho do livro. No cânone, agarrar a figura pelo pescoço — exigir respostas na caverna. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 0
+      },
+      {
+        "tag": "CAPÍTULO 15 · NEVER LANDS",
+        "kicker": "O CYBERLANDER QUE FALHOU",
+        "heading": "O Cyberlander que falhou",
+        "objective": "O Cyberlander que falhou",
+        "objectiveCopy": "Ela hesitou, não por medo, por escolha: — Eu sou um Cyberlander. E não cumpri minha missão. Trakam soltou um pouco o aperto: — Então você é um dos heróis lendários? Apertou de novo",
+        "home": "Never Lands",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Never Lands",
+        "art": "scene-broken",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Ela hesitou, não por medo, por escolha: — Eu sou um Cyberlander. E não cumpri minha missão. Trakam soltou um pouco o aperto: — Então você é um dos heróis lendários? Apertou de novo: — Não mente pra mim! Se fosse um Cyberlander, não seria tão fraco.",
+          "— Não é sobre você. Eu devia acompanhar seu amigo. O silêncio mudou. — Então você também é como o idoso! O soco veio seco, ecoando na caverna. O corpo caiu, mas a frase ficou no ar: o verdadeiro herói fica entre o perigo e quem não pode se defender."
+        ],
+        "choices": [
+          [
+            "Soltar e ouvir",
+            "Deixar a figura explicar.",
+            "Esse não é o caminho do livro. No cânone, socar o Cyberlander — a frase do papel se completa na queda. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Socar o Cyberlander",
+            "A frase do papel se completa na queda.",
+            "— Não é sobre você. Eu devia acompanhar seu amigo. O silêncio mudou. — Então você também é como o idoso! O soco veio seco, ecoando na caverna. O corpo caiu, mas a frase ficou no ar: o verdadeiro herói fica entre o perigo e quem não pode se defender."
+          ],
+          [
+            "Pedir ajuda a ele",
+            "Usar o herói lendário.",
+            "Esse não é o caminho do livro. No cânone, socar o Cyberlander — a frase do papel se completa na queda. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 1
+      },
+      {
+        "tag": "CAPÍTULO 15 · NEVER LANDS",
+        "kicker": "ROSTO SEM NARIZ",
+        "heading": "Rosto sem nariz",
+        "objective": "Rosto sem nariz",
+        "objectiveCopy": "— Eu pensava que Cyberlanders fossem heróis. Não se aproxima do Ino. Nem de mim. O corpo no chão ainda tentava falar: — Encontre os outros. Leve-os até Ino. É a única forma de queb",
+        "home": "Never Lands",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Never Lands",
+        "art": "scene-fog",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "— Eu pensava que Cyberlanders fossem heróis. Não se aproxima do Ino. Nem de mim. O corpo no chão ainda tentava falar: — Encontre os outros. Leve-os até Ino. É a única forma de quebrar o destino.",
+          "— Como você sabe a frase do papel? O corpo já não respondia. A máscara caiu: um rosto escuro, sem nariz. — Acorda. Mas não havia mais resposta.",
+          "Um cheiro de enxofre atravessou a caverna. Lá fora, fumaça ao longe e um rastro vermelho queimando no chão, fogo que não era comum. Trakam fechou os punhos e foi: — Eu preciso de respostas."
+        ],
+        "choices": [
+          [
+            "Seguir o rastro vermelho",
+            "Enxofre, fumaça e respostas.",
+            "Um cheiro de enxofre atravessou a caverna. Lá fora, fumaça ao longe e um rastro vermelho queimando no chão, fogo que não era comum. Trakam fechou os punhos e foi: — Eu preciso de respostas."
+          ],
+          [
+            "Ficar com o corpo",
+            "Esperar ele acordar.",
+            "Esse não é o caminho do livro. No cânone, seguir o rastro vermelho — enxofre, fumaça e respostas. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Enterrar o Cyberlander",
+            "Dar um fim digno ali.",
+            "Esse não é o caminho do livro. No cânone, seguir o rastro vermelho — enxofre, fumaça e respostas. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 0
       }
     ]
   },
@@ -1867,112 +3226,250 @@ window.CAMPAIGN = [
     "label": "CAPÍTULO 16",
     "title": "O FUNDAMENTO ERRADO",
     "age": "16 anos",
-    "place": "Neverland",
+    "place": "Never Lands",
     "scenes": [
       {
-        "tag": "NEVERLAND · CAMINHO",
-        "kicker": "FOGO AZUL NA MÃO",
+        "tag": "CAPÍTULO 16 · NEVER LANDS",
+        "kicker": "UM COMPANHEIRO DE ESTRADA",
         "heading": "Um companheiro de estrada",
-        "objective": "Caminhar com o estranho",
-        "objectiveCopy": "Um homem com fogo azul na mão caminha com Trakam.",
-        "home": "Neverland",
-        "group": "Trakam e o homem de fogo azul",
-        "condition": "Acompanhado · intrigado",
-        "art": "scene-fog",
-        "prompt": "Como Trakam recebe o companheiro de estrada?",
+        "objective": "Um companheiro de estrada",
+        "objectiveCopy": "O silêncio caminhava junto deles: não era paz, era espera. Trakam seguia atrás do homem, mão ainda tensa: — Você não respondeu à minha pergunta. — Respondi. — Não. Você só falou em",
+        "home": "Never Lands",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Never Lands",
+        "art": "bridge-scene",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "Um homem com fogo azul queimando na mão passou a caminhar com Trakam, como se a estrada fosse dos dois desde sempre.",
-          "Ele falava em enigmas, do tipo que não entrega a resposta — só muda a pergunta que a pessoa faz a si mesma.",
-          "Trakam, que preferia respostas diretas e pão na mão, ouvia mesmo assim. Algo naquele homem merecia ser ouvido."
+          "O silêncio caminhava junto deles: não era paz, era espera. Trakam seguia atrás do homem, mão ainda tensa: — Você não respondeu à minha pergunta. — Respondi. — Não. Você só falou em códigos.",
+          "— Isso não é algo que se explica direito. Só se reconhece depois. — Então explica pra mim. O homem parou, o vento também, tudo imóvel por alguns segundos. — Você quer saber o que ele é. — Quero saber o que aquilo faz com suas vítimas.",
+          "O fogo azul na mão dele oscilou: — Aquilo não faz. Aquilo reorganiza você por dentro do que você é capaz de perceber."
         ],
         "choices": [
           [
-            "Perguntar quem ele é",
-            "Querer um nome, pelo menos.",
-            "Esse não é o caminho do livro. No cânone, os enigmas apontam para a floresta, para a criatura — e para o olho de Trakam. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Andar em silêncio",
+            "Não perguntar nada.",
+            "Esse não é o caminho do livro. No cânone, cobrar respostas do homem — códigos não bastam para Trakam. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Olhar o fogo azul",
-            "Fixar na chama que não queima a mão.",
-            "Esse não é o caminho do livro. No cânone, os enigmas apontam para a floresta, para a criatura — e para o olho de Trakam. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Abandonar o homem",
+            "Seguir sozinho de novo.",
+            "Esse não é o caminho do livro. No cânone, cobrar respostas do homem — códigos não bastam para Trakam. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Ouvir os enigmas",
-            "Deixar o homem falar.",
-            "Os enigmas apontam para a floresta, para a criatura — e para o olho de Trakam."
+            "Cobrar respostas do homem",
+            "Códigos não bastam para Trakam.",
+            "O fogo azul na mão dele oscilou: — Aquilo não faz. Aquilo reorganiza você por dentro do que você é capaz de perceber."
           ]
         ],
         "correct": 2
       },
       {
-        "tag": "NEVERLAND · CAMINHO",
-        "kicker": "LIDO PELA METADE",
+        "tag": "CAPÍTULO 16 · NEVER LANDS",
+        "kicker": "A CRIATURA NÃO ATACOU: LEU",
         "heading": "A criatura não atacou: leu",
-        "objective": "Entender o que aconteceu na floresta",
-        "objectiveCopy": "O homem explica que a criatura leu Trakam como páginas de um livro.",
-        "home": "Neverland",
-        "group": "Trakam e o homem de fogo azul",
-        "condition": "Intrigado · inquieto",
-        "art": "scene-smoke",
-        "prompt": "Como Trakam recebe a explicação?",
+        "objective": "A criatura não atacou: leu",
+        "objectiveCopy": "— Explica o suficiente pra você entender que seu olho te mudou. — Meu olho me mudou. — Mudou, sim. Você só ainda não viu como.",
+        "home": "Never Lands",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Never Lands",
+        "art": "scene-river",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "O homem explicou, do jeito dele: a criatura da floresta não tinha atacado Trakam. Ela o tinha lido.",
-          "Como quem lê só algumas páginas de um livro — e quem é lido pela metade passa a imaginar o resto, preenchendo os vazios com o que não aconteceu.",
-          "Trakam pensou nas mortes em Neval Walts, no olho trocado, e sentiu o chão da própria história ficar menos firme."
+          "— Explica o suficiente pra você entender que seu olho te mudou. — Meu olho me mudou. — Mudou, sim. Você só ainda não viu como.",
+          "— Quando você encontrou aquilo na floresta, você não foi atacado. Você foi lido. — Lido? Como se eu fosse um livro? — Mas não um livro inteiro. Só algumas páginas. E o que acontece quando alguém lê só parte de um livro? Ele começa a imaginar o resto.",
+          "— Isso é absurdo. — É isso que você chama de absurdo. Eu chamo de sobrevivência instável."
         ],
         "choices": [
           [
-            "Pensar nas páginas lidas",
-            "Imaginar o que a criatura leu dele.",
-            "Algumas páginas de Trakam foram lidas. O resto, ele mesmo imagina — talvez errado."
+            "Entender que foi lido",
+            "Só algumas páginas; o resto é imaginação.",
+            "— Isso é absurdo. — É isso que você chama de absurdo. Eu chamo de sobrevivência instável."
           ],
           [
-            "Desconfiar do homem",
-            "Perguntar como ele sabe disso.",
-            "Esse não é o caminho do livro. No cânone, algumas páginas de Trakam foram lidas. O resto, ele mesmo imagina — talvez errado. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Negar a leitura",
+            "Chamar de mentira.",
+            "Esse não é o caminho do livro. No cânone, entender que foi lido — só algumas páginas; o resto é imaginação. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Pensar no olho",
-            "Ligar a leitura ao olho que não é dele.",
-            "Esse não é o caminho do livro. No cânone, algumas páginas de Trakam foram lidas. O resto, ele mesmo imagina — talvez errado. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Pedir para ser lido inteiro",
+            "Querer o livro completo.",
+            "Esse não é o caminho do livro. No cânone, entender que foi lido — só algumas páginas; o resto é imaginação. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 0
       },
       {
-        "tag": "NEVERLAND · CAMINHO",
-        "kicker": "O OLHO QUE MUDOU",
-        "heading": "Ele ainda não viu como",
-        "objective": "Aceitar a mudança",
-        "objectiveCopy": "O olho de Trakam o mudou — e ele ainda não viu como.",
-        "home": "Neverland",
-        "group": "Trakam e o homem de fogo azul",
-        "condition": "Mudado · sem saber como",
-        "art": "scene-fog",
-        "prompt": "O que Trakam faz com essa revelação?",
+        "tag": "CAPÍTULO 16 · NEVER LANDS",
+        "kicker": "EXISTÊNCIA INCOMPLETA",
+        "heading": "Existência incompleta",
+        "objective": "Existência incompleta",
+        "objectiveCopy": "O chão parecia mais atento, reagindo aos passos. — Você falou ele antes. Isso não é um monstro comum. — Não. É uma condição. — Condição de quê? — De existência incompleta.",
+        "home": "Never Lands",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Never Lands",
+        "art": "scene-smoke",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "O homem foi direto no ponto final: o olho de Trakam o tinha mudado. E ele ainda não tinha visto como.",
-          "Não era uma ameaça, nem uma promessa. Era um fato esperando o momento de se mostrar — como tudo naquele mundo.",
-          "Trakam seguiu caminhando, com um olho que era dele e outro que talvez visse por outra pessoa."
+          "O chão parecia mais atento, reagindo aos passos. — Você falou ele antes. Isso não é um monstro comum. — Não. É uma condição. — Condição de quê? — De existência incompleta.",
+          "— Você está dizendo que isso transforma pessoas? — Não transforma. Ele expõe o que já estava quebrado. E depois disso você nunca mais volta a ser inteiro do mesmo jeito.",
+          "— Então por que eu ainda estou aqui? A pergunta pareceu mais perigosa. — Porque você ainda não foi completamente entendido. — Isso deveria me preocupar? — Sim."
         ],
         "choices": [
           [
-            "Tocar o próprio olho",
-            "Sentir o olho que não é dele.",
-            "Esse não é o caminho do livro. No cânone, olho ou não, Sairon continua esperando. Trakam anda. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Exigir cura",
+            "Pedir para voltar a ser inteiro.",
+            "Esse não é o caminho do livro. No cânone, ouvir a verdade — vivo porque não foi entendido por completo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Perguntar como mudou",
-            "Exigir a resposta completa.",
-            "Esse não é o caminho do livro. No cânone, olho ou não, Sairon continua esperando. Trakam anda. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Ouvir a verdade",
+            "Vivo porque não foi entendido por completo.",
+            "— Então por que eu ainda estou aqui? A pergunta pareceu mais perigosa. — Porque você ainda não foi completamente entendido. — Isso deveria me preocupar? — Sim."
           ],
           [
-            "Seguir a missão",
-            "Voltar o foco para o Bump.",
-            "Olho ou não, Sairon continua esperando. Trakam anda."
+            "Negar o que está quebrado",
+            "Dizer que está inteiro.",
+            "Esse não é o caminho do livro. No cânone, ouvir a verdade — vivo porque não foi entendido por completo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 1
+      },
+      {
+        "tag": "CAPÍTULO 16 · NEVER LANDS",
+        "kicker": "ELE CONTINUA",
+        "heading": "Ele continua",
+        "objective": "Ele continua",
+        "objectiveCopy": "Um som distante ecoou pela montanha, algo lembrando. Pressão atrás dos olhos de Trakam; piscou e o mundo pareceu duplicar, e sumiu. — Você sentiu isso? O homem fechou os olhos: — S",
+        "home": "Never Lands",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Never Lands",
+        "art": "scene-broken",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Um som distante ecoou pela montanha, algo lembrando. Pressão atrás dos olhos de Trakam; piscou e o mundo pareceu duplicar, e sumiu. — Você sentiu isso? O homem fechou os olhos: — Sim.",
+          "— Ele está perto de novo? — Ele não volta. Ele continua. — Então isso vai acontecer de novo? O homem se sentou sob uma pedra, calmo demais: — Não de novo. Mais fundo."
+        ],
+        "choices": [
+          [
+            "Sentir a presença continuar",
+            "Não volta: continua, mais fundo.",
+            "— Ele está perto de novo? — Ele não volta. Ele continua. — Então isso vai acontecer de novo? O homem se sentou sob uma pedra, calmo demais: — Não de novo. Mais fundo."
+          ],
+          [
+            "Correr da montanha",
+            "Fugir do som.",
+            "Esse não é o caminho do livro. No cânone, sentir a presença continuar — não volta: continua, mais fundo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Ignorar a pressão",
+            "Fingir que não sentiu.",
+            "Esse não é o caminho do livro. No cânone, sentir a presença continuar — não volta: continua, mais fundo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 0
+      },
+      {
+        "tag": "CAPÍTULO 16 · NEVER LANDS",
+        "kicker": "O OLHO SANGUÍNEO",
+        "heading": "O olho sanguíneo",
+        "objective": "O olho sanguíneo",
+        "objectiveCopy": "Algo aconteceu no corpo de Trakam: incômodo no olho direito, como tocado por dentro. — Ele tá aqui. Você acabou de ser lembrado. — Lembrado? — Ele veio buscar o olho sanguíneo.",
+        "home": "Never Lands",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Never Lands",
+        "art": "scene-fog",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Algo aconteceu no corpo de Trakam: incômodo no olho direito, como tocado por dentro. — Ele tá aqui. Você acabou de ser lembrado. — Lembrado? — Ele veio buscar o olho sanguíneo.",
+          "O vento carregava múltiplas direções. — Então isso não acabou. — Não. Só começou. A montanha respondeu com tremor leve. — Feche os olhos. Ele se conecta por eles.",
+          "Trakam fechou os olhos: — Ele encostou em mim. O homem tocou seu ombro: — Enquanto você estiver sendo visto, ele te mantém preso. Não abra os olhos. Se ele completar a leitura, você deixa de ser você."
+        ],
+        "choices": [
+          [
+            "Abrir os olhos",
+            "Encarar a criatura.",
+            "Esse não é o caminho do livro. No cânone, fechar os olhos — não ser lido por completo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Arrancar o olho",
+            "Tirar o olho sanguíneo.",
+            "Esse não é o caminho do livro. No cânone, fechar os olhos — não ser lido por completo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Fechar os olhos",
+            "Não ser lido por completo.",
+            "Trakam fechou os olhos: — Ele encostou em mim. O homem tocou seu ombro: — Enquanto você estiver sendo visto, ele te mantém preso. Não abra os olhos. Se ele completar a leitura, você deixa de ser você."
           ]
         ],
         "correct": 2
+      },
+      {
+        "tag": "CAPÍTULO 16 · NEVER LANDS",
+        "kicker": "BARREIRA DE CHAMAS",
+        "heading": "Barreira de chamas",
+        "objective": "Barreira de chamas",
+        "objectiveCopy": "Cheiro de sangue com enxofre, calor distorcendo a montanha. — Parece que estamos cercados. Me dê a mão, guerreiro javali. Trakam segurou.",
+        "home": "Never Lands",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Never Lands",
+        "art": "bridge-scene",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Cheiro de sangue com enxofre, calor distorcendo a montanha. — Parece que estamos cercados. Me dê a mão, guerreiro javali. Trakam segurou.",
+          "— Como você sabia disso? Fechar os olhos poderia ter evitado tudo o que eu passei. A dor explodiu e o olho vermelho se abriu sozinho. O homem soltou a mão: — Ele encontrou um ponto de abertura.",
+          "O ar perdeu definição: campo de interferência, fogo que não queimava o ar, reorganizava o ambiente. Uma barreira de chamas se formou. — Não olha pra ele. Se ele te ler por completo, acabou. A criatura hesitou: dentro daquele espaço, a leitura falhou por um instante."
+        ],
+        "choices": [
+          [
+            "Ficar atrás das chamas",
+            "A leitura falha dentro do fogo.",
+            "O ar perdeu definição: campo de interferência, fogo que não queimava o ar, reorganizava o ambiente. Uma barreira de chamas se formou. — Não olha pra ele. Se ele te ler por completo, acabou. A criatura hesitou: dentro daquele espaço, a leitura falhou por um instante."
+          ],
+          [
+            "Olhar para a criatura",
+            "Abrir os olhos para ela.",
+            "Esse não é o caminho do livro. No cânone, ficar atrás das chamas — a leitura falha dentro do fogo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Sair da barreira",
+            "Correr para fora do fogo.",
+            "Esse não é o caminho do livro. No cânone, ficar atrás das chamas — a leitura falha dentro do fogo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 0
+      },
+      {
+        "tag": "CAPÍTULO 16 · NEVER LANDS",
+        "kicker": "ACHEI",
+        "heading": "Achei",
+        "objective": "Achei",
+        "objectiveCopy": "O homem avançou dentro das chamas: — Agora. Essa foi sua pior escolha. Sinta a dor. O fogo alcançou os braços dele: não queimava o alvo, quebrava a sincronização entre percepção e ",
+        "home": "Never Lands",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Never Lands",
+        "art": "scene-river",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "O homem avançou dentro das chamas: — Agora. Essa foi sua pior escolha. Sinta a dor. O fogo alcançou os braços dele: não queimava o alvo, quebrava a sincronização entre percepção e presença. A aura perdeu a cor, cinza estável e perigosa.",
+          "Pedras caíam da montanha, o fogo desestabilizava tudo e a presença perdeu o foco por um instante. O homem abriu os olhos: a presença avançava sem forma, focada, observando. Shidda não recuou: levantou a mão, travou o olhar no vazio à frente de Trakam. — Achei. Deu um passo e atacou um ponto exato no ar. Impacto."
+        ],
+        "choices": [
+          [
+            "Shidda recua",
+            "Não enfrentar a presença.",
+            "Esse não é o caminho do livro. No cânone, shidda ataca o ponto no ar — o golpe acerta o vazio exato. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Shidda ataca o ponto no ar",
+            "O golpe acerta o vazio exato.",
+            "Pedras caíam da montanha, o fogo desestabilizava tudo e a presença perdeu o foco por um instante. O homem abriu os olhos: a presença avançava sem forma, focada, observando. Shidda não recuou: levantou a mão, travou o olhar no vazio à frente de Trakam. — Achei. Deu um passo e atacou um ponto exato no ar. Impacto."
+          ],
+          [
+            "Trakam ataca",
+            "Avançar de olhos abertos.",
+            "Esse não é o caminho do livro. No cânone, shidda ataca o ponto no ar — o golpe acerta o vazio exato. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 1
       }
     ]
   },
@@ -1981,109 +3478,380 @@ window.CAMPAIGN = [
     "label": "CAPÍTULO 17",
     "title": "O CHAOS",
     "age": "16 anos",
-    "place": "Diante do idoso",
+    "place": "Cybergrad",
     "scenes": [
       {
-        "tag": "DE VOLTA AO IDOSO",
-        "kicker": "ANTES DE DECIDIR",
+        "tag": "CAPÍTULO 17 · CYBERGRAD",
+        "kicker": "MOVER-SE SEM QUERER",
         "heading": "Mover-se sem querer",
-        "objective": "Controlar o próprio corpo",
-        "objectiveCopy": "Ino percebe que se move antes de decidir se mover.",
-        "home": "Buraco",
-        "group": "Ino e o idoso",
-        "condition": "Antecipando · instável",
-        "art": "scene-smoke",
-        "prompt": "Como Ino lida com o corpo que antecipa?",
+        "objective": "Mover-se sem querer",
+        "objectiveCopy": "O mundo não voltou ao normal: escolheu uma versão estável por alguns segundos. Ino não se moveu porque, pela primeira vez, percebeu que se movia antes de decidir. O nome Trakam ain",
+        "home": "Cybergrad",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Cybergrad",
+        "art": "scene-river",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "De volta diante do idoso, Ino percebeu algo errado no próprio corpo: ele se movia antes de decidir se mover.",
-          "Era como se o futuro chegasse um instante antes do presente, e o corpo obedecesse ao que ainda não tinha acontecido.",
-          "O poder que despertara com o feixe de luz agora mexia com o tempo dentro dele."
+          "O mundo não voltou ao normal: escolheu uma versão estável por alguns segundos. Ino não se moveu porque, pela primeira vez, percebeu que se movia antes de decidir. O nome Trakam ainda estava ali, mas não encaixava, como palavra repetida até perder o sentido.",
+          "Ino fechou os olhos e viu: não era visão, era antecipação. Fragmentos: Trakam caindo sob fogo azul, olhos no vazio, algo observando através dele. Abriu os olhos, respiração desalinhada: tem alguma coisa atrás dele."
         ],
         "choices": [
           [
-            "Observar o próprio corpo",
-            "Estudar o atraso entre querer e fazer.",
-            "O corpo chega antes da decisão. Ino registra o fenômeno sem entender."
+            "Ver a antecipação",
+            "Trakam caindo, fogo azul, olhos no vazio.",
+            "Ino fechou os olhos e viu: não era visão, era antecipação. Fragmentos: Trakam caindo sob fogo azul, olhos no vazio, algo observando através dele. Abriu os olhos, respiração desalinhada: tem alguma coisa atrás dele."
           ],
           [
-            "Tentar frear",
-            "Forçar o corpo a esperar a ordem.",
-            "Esse não é o caminho do livro. No cânone, o corpo chega antes da decisão. Ino registra o fenômeno sem entender. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Não fechar os olhos",
+            "Recusar os fragmentos.",
+            "Esse não é o caminho do livro. No cânone, ver a antecipação — trakam caindo, fogo azul, olhos no vazio. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Perguntar ao idoso",
-            "Exigir explicação do que está acontecendo.",
-            "Esse não é o caminho do livro. No cânone, o corpo chega antes da decisão. Ino registra o fenômeno sem entender. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Chamar por Trakam",
+            "Gritar o nome que não encaixa.",
+            "Esse não é o caminho do livro. No cânone, ver a antecipação — trakam caindo, fogo azul, olhos no vazio. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 0
       },
       {
-        "tag": "FRAGMENTOS",
-        "kicker": "O FUTURO EM PEDAÇOS",
-        "heading": "Fogo azul e olhos no vazio",
-        "objective": "Ver sem se perder",
-        "objectiveCopy": "Ino vê fragmentos: Trakam caindo, olhos no vazio, algo observando.",
-        "home": "Buraco",
-        "group": "Ino e o idoso",
-        "condition": "Vendo fragmentos",
+        "tag": "CAPÍTULO 17 · CYBERGRAD",
+        "kicker": "SEGUNDA LIÇÃO",
+        "heading": "Segunda lição",
+        "objective": "Segunda lição",
+        "objectiveCopy": "— Ainda não percebeu? O mundo está desequilibrado. O espaço vibrou como se algo fosse ativado ou lembrado. — Segunda lição. O idoso ergueu a mão, mas dessa vez Ino viu antes e recu",
+        "home": "Cybergrad",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Cybergrad",
+        "art": "scene-smoke",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "— Ainda não percebeu? O mundo está desequilibrado. O espaço vibrou como se algo fosse ativado ou lembrado. — Segunda lição. O idoso ergueu a mão, mas dessa vez Ino viu antes e recuou no tempo errado; o ataque passou por onde ele estaria. — Melhor.",
+          "O corpo tremia de excesso: informação demais, tempo fora de controle, possibilidades se sobrepondo. — Eu não consigo segurar isso. Vejo coisas que não existem e é difícil saber o que é real ou alucinatório. — Esse é o ponto."
+        ],
+        "choices": [
+          [
+            "Ficar parado",
+            "Receber o golpe da lição.",
+            "Esse não é o caminho do livro. No cânone, recuar antes do ataque — ver antes e sair no tempo errado. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Contra-atacar o idoso",
+            "Devolver o ataque.",
+            "Esse não é o caminho do livro. No cânone, recuar antes do ataque — ver antes e sair no tempo errado. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Recuar antes do ataque",
+            "Ver antes e sair no tempo errado.",
+            "O corpo tremia de excesso: informação demais, tempo fora de controle, possibilidades se sobrepondo. — Eu não consigo segurar isso. Vejo coisas que não existem e é difícil saber o que é real ou alucinatório. — Esse é o ponto."
+          ]
+        ],
+        "correct": 2
+      },
+      {
+        "tag": "CAPÍTULO 17 · CYBERGRAD",
+        "kicker": "ESCOLHER, NÃO PREVER",
+        "heading": "Escolher, não prever",
+        "objective": "Escolher, não prever",
+        "objectiveCopy": "O mundo falhou e tudo parou: até o idoso, até o som, até o tempo. No vazio, Ino viu não futuro nem passado, mas escolha: um ponto único, pequeno, fixo e imutável enquanto o resto c",
+        "home": "Cybergrad",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Cybergrad",
+        "art": "scene-broken",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "O mundo falhou e tudo parou: até o idoso, até o som, até o tempo. No vazio, Ino viu não futuro nem passado, mas escolha: um ponto único, pequeno, fixo e imutável enquanto o resto colapsava em possibilidades.",
+          "Ele respirou fundo e, pela primeira vez, não tentou prever: escolheu. Os olhos se abriram, o mundo voltou e o idoso voltou atrasado, como se perdesse um fragmento do próprio tempo. — Você viu. — Eu escolhi. — Então já passou da primeira barreira."
+        ],
+        "choices": [
+          [
+            "Prever tudo",
+            "Segurar todas as possibilidades.",
+            "Esse não é o caminho do livro. No cânone, escolher em vez de prever — o ponto fixo no meio do colapso. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Escolher em vez de prever",
+            "O ponto fixo no meio do colapso.",
+            "Ele respirou fundo e, pela primeira vez, não tentou prever: escolheu. Os olhos se abriram, o mundo voltou e o idoso voltou atrasado, como se perdesse um fragmento do próprio tempo. — Você viu. — Eu escolhi. — Então já passou da primeira barreira."
+          ],
+          [
+            "Não escolher nada",
+            "Ficar no vazio parado.",
+            "Esse não é o caminho do livro. No cânone, escolher em vez de prever — o ponto fixo no meio do colapso. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 1
+      },
+      {
+        "tag": "CAPÍTULO 17 · CYBERGRAD",
+        "kicker": "CYBERGRAD EM FOGO AZUL",
+        "heading": "Cybergrad em fogo azul",
+        "objective": "Cybergrad em fogo azul",
+        "objectiveCopy": "O mundo rasgou sem aviso e sem som: Cybergrad destruída no chão, torres partidas como ossos expostos, céu errado e fogo azul consumindo tudo. Ino estava lá sem estar, fora do tempo",
+        "home": "Cybergrad",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Cybergrad",
         "art": "scene-fog",
-        "prompt": "Em qual fragmento Ino fixa a atenção?",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "Os fragmentos vieram sem ordem: Trakam caindo sob um fogo azul, olhos abertos no vazio, algo observando através dele.",
-          "Não era uma visão limpa como a do Olho. Era caos — pedaços de futuro, de medo e de alucinação misturados sem etiqueta.",
-          "Separar o real do imaginado, ali, era a diferença entre enxergar e enlouquecer."
+          "O mundo rasgou sem aviso e sem som: Cybergrad destruída no chão, torres partidas como ossos expostos, céu errado e fogo azul consumindo tudo. Ino estava lá sem estar, fora do tempo, observando e sentindo.",
+          "Trakam caindo, corpo atravessado por algo que não deveria existir, olhos vazios mas não mortos — pior: observados. Algo olhava através dele como por uma janela, algo que não pertencia àquele mundo. Aquilo continua atrás dele."
         ],
         "choices": [
           [
-            "Trakam caindo",
-            "Fixar no porkidio sob o fogo azul.",
-            "Trakam cai no fragmento. Se é futuro ou medo, Ino não sabe — e isso o assombra."
+            "Ver Cybergrad destruída",
+            "Trakam como janela para algo errado.",
+            "Trakam caindo, corpo atravessado por algo que não deveria existir, olhos vazios mas não mortos — pior: observados. Algo olhava através dele como por uma janela, algo que não pertencia àquele mundo. Aquilo continua atrás dele."
           ],
           [
-            "Os olhos no vazio",
-            "Olhar para os olhos que o encaram.",
-            "Esse não é o caminho do livro. No cânone, trakam cai no fragmento. Se é futuro ou medo, Ino não sabe — e isso o assombra. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Fechar os olhos na visão",
+            "Não ver o futuro.",
+            "Esse não é o caminho do livro. No cânone, ver Cybergrad destruída — trakam como janela para algo errado. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "O observador",
-            "Procurar quem assiste por dentro dele.",
-            "Esse não é o caminho do livro. No cânone, trakam cai no fragmento. Se é futuro ou medo, Ino não sabe — e isso o assombra. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Entrar na visão",
+            "Tentar salvar Trakam ali.",
+            "Esse não é o caminho do livro. No cânone, ver Cybergrad destruída — trakam como janela para algo errado. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 0
       },
       {
-        "tag": "A SEGUNDA LIÇÃO",
-        "kicker": "SEGURAR A ANTECIPAÇÃO",
-        "heading": "Mundo desequilibrado",
-        "objective": "Aprender a lição",
-        "objectiveCopy": "O idoso chama de segunda lição: segurar a antecipação sem se perder.",
-        "home": "Buraco",
-        "group": "Ino e o idoso",
-        "condition": "Em treinamento forçado",
-        "art": "scene-smoke",
-        "prompt": "Como Ino encara a segunda lição?",
+        "tag": "CAPÍTULO 17 · CYBERGRAD",
+        "kicker": "ELE ESCOLHEU IR",
+        "heading": "Ele escolheu ir",
+        "objective": "Ele escolheu ir",
+        "objectiveCopy": "A visão quebrou e Ino caiu de joelhos no presente: — Onde ele está? Você mandou ele! Você sabia! Ele não podia ir sozinho! O ar distorceu. — Eu podia mandar você também. Mas qual s",
+        "home": "Cybergrad",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Cybergrad",
+        "art": "bridge-scene",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "O idoso chamou aquilo de segunda lição: o mundo estava desequilibrado, e Ino precisava aprender a segurar a antecipação sem se perder entre o real e o alucinatório.",
-          "Não era um dom oferecido com carinho. Era um treinamento imposto por quem tratava pessoas como frascos e erros como tarefas.",
-          "Ino, transformado, silenciado e vendo o futuro em pedaços, não tinha escolha senão aprender — ou se perder no caos."
+          "A visão quebrou e Ino caiu de joelhos no presente: — Onde ele está? Você mandou ele! Você sabia! Ele não podia ir sozinho! O ar distorceu. — Eu podia mandar você também. Mas qual seria a graça?",
+          "— Ele foi buscar o Bump enquanto você tentava sair do fluxo. — Bump... Você consegue cuidar da realidade?! Por que enviou ele?! O idoso hesitou, algo incomum: — Porque ele escolheu ir.",
+          "— Ele tá vivo? Silêncio pesado. O idoso fechou os olhos, aura antiga se expandindo em rastreamento mágico. O espaço respondeu, parecia funcionar — então quebrou como vidro, sem resistência nem explicação."
         ],
         "choices": [
           [
-            "Tentar segurar",
-            "Praticar conter a antecipação.",
-            "Segurar é difícil e instável. Mas é o que a lição exige, e Ino tenta."
+            "Aceitar em silêncio",
+            "Não cobrar nada.",
+            "Esse não é o caminho do livro. No cânone, cobrar o idoso por Trakam — ele foi porque escolheu ir. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Desconfiar da lição",
-            "Perguntar a quem esse treino serve.",
-            "Esse não é o caminho do livro. No cânone, segurar é difícil e instável. Mas é o que a lição exige, e Ino tenta. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Ir atrás de Trakam",
+            "Partir na hora.",
+            "Esse não é o caminho do livro. No cânone, cobrar o idoso por Trakam — ele foi porque escolheu ir. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Pensar em Trakam",
-            "Lembrar por quem precisa continuar inteiro.",
-            "Esse não é o caminho do livro. No cânone, segurar é difícil e instável. Mas é o que a lição exige, e Ino tenta. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Cobrar o idoso por Trakam",
+            "Ele foi porque escolheu ir.",
+            "— Ele tá vivo? Silêncio pesado. O idoso fechou os olhos, aura antiga se expandindo em rastreamento mágico. O espaço respondeu, parecia funcionar — então quebrou como vidro, sem resistência nem explicação."
+          ]
+        ],
+        "correct": 2
+      },
+      {
+        "tag": "CAPÍTULO 17 · CYBERGRAD",
+        "kicker": "SÓ VEJO SANGUE",
+        "heading": "Só vejo sangue",
+        "objective": "Só vejo sangue",
+        "objectiveCopy": "— Fala. — Eu não vejo ele. — Como assim não vê? — O Bump distorce o rastro, limita alguns dos meus poderes e reescreve a presença. Para mortais é só mais uma coisa; para algo como ",
+        "home": "Cybergrad",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Cybergrad",
+        "art": "scene-river",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "— Fala. — Eu não vejo ele. — Como assim não vê? — O Bump distorce o rastro, limita alguns dos meus poderes e reescreve a presença. Para mortais é só mais uma coisa; para algo como nós, ele começa a apagar. É como se nunca estivesse num lugar só, porque ele não larga. E agora está espalhado.",
+          "— Então você não consegue ver ele porque ele achou o Bump? — Não. Eu não consigo ver ele porque, enquanto você estava fora do tempo, eu materializei o Bump. Eu só vejo sangue."
+        ],
+        "choices": [
+          [
+            "Ouvir que só há sangue",
+            "O Bump materializado apaga o rastro.",
+            "— Então você não consegue ver ele porque ele achou o Bump? — Não. Eu não consigo ver ele porque, enquanto você estava fora do tempo, eu materializei o Bump. Eu só vejo sangue."
+          ],
+          [
+            "Não acreditar",
+            "Exigir outra explicação.",
+            "Esse não é o caminho do livro. No cânone, ouvir que só há sangue — o Bump materializado apaga o rastro. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Pedir o Bump",
+            "Querer materializar também.",
+            "Esse não é o caminho do livro. No cânone, ouvir que só há sangue — o Bump materializado apaga o rastro. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 0
+      },
+      {
+        "tag": "CAPÍTULO 17 · CYBERGRAD",
+        "kicker": "ELIMINAR",
+        "heading": "Eliminar",
+        "objective": "Eliminar",
+        "objectiveCopy": "Algo dentro de Ino quebrou como desalinhamento e outra coisa começou a observar de volta. A voz saiu mais grave e funda, como se não viesse só dele: — Você podia.",
+        "home": "Cybergrad",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Cybergrad",
+        "art": "scene-smoke",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Algo dentro de Ino quebrou como desalinhamento e outra coisa começou a observar de volta. A voz saiu mais grave e funda, como se não viesse só dele: — Você podia.",
+          "— Escolher isso não tem volta. Os olhos dele estavam menos instáveis, mais definidos: — Eu tô escolhendo parar. O espaço se alinhou a ele. — Você deixou ele ir. Você me prometeu ajuda. Você podia impedir. Então você faz parte disso.",
+          "— Se você escolher eliminação, você não volta mais. — Voltar pra quê? Não era raiva, era ausência de dúvida — e isso era pior. Ino levantou a mão, sem técnica, só intenção, fragmentos sem conflito pela primeira vez: — Eliminar. O espaço ao redor do idoso distorceu sem colapsar: ele permanecia ancorado. — Você ainda não entende o suficiente pra me apagar. — Então eu aprendo enquanto apago."
+        ],
+        "choices": [
+          [
+            "Desistir da eliminação",
+            "Baixar a mão.",
+            "Esse não é o caminho do livro. No cânone, escolher eliminar — aprender enquanto apaga. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Escolher eliminar",
+            "Aprender enquanto apaga.",
+            "— Se você escolher eliminação, você não volta mais. — Voltar pra quê? Não era raiva, era ausência de dúvida — e isso era pior. Ino levantou a mão, sem técnica, só intenção, fragmentos sem conflito pela primeira vez: — Eliminar. O espaço ao redor do idoso distorceu sem colapsar: ele permanecia ancorado. — Você ainda não entende o suficiente pra me apagar. — Então eu aprendo enquanto apago."
+          ],
+          [
+            "Eliminar Trakam",
+            "Apagar o amigo do rastro.",
+            "Esse não é o caminho do livro. No cânone, escolher eliminar — aprender enquanto apaga. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 1
+      },
+      {
+        "tag": "CAPÍTULO 17 · CYBERGRAD",
+        "kicker": "O TRAUMA ENCARNADO",
+        "heading": "O trauma encarnado",
+        "objective": "O trauma encarnado",
+        "objectiveCopy": "O ar se partiu e uma fissura lateral, errada, abriu fora da lógica do confronto. — Eu não sou o problema. O que você quer eliminar ainda está dentro de você: seu maior trauma encar",
+        "home": "Cybergrad",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Cybergrad",
+        "art": "scene-broken",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "O ar se partiu e uma fissura lateral, errada, abriu fora da lógica do confronto. — Eu não sou o problema. O que você quer eliminar ainda está dentro de você: seu maior trauma encarnado. O pilar do caos, um pedaço seu replicado, aquilo que você empurrou para fora e voltou com forma própria.",
+          "Algo em Ino reagiu errado e profundo, abrindo caminho. O espaço rasgou e Tilt surgiu: instável, quebrado, corpo falhando entre presença e ausência, olhos sem emoção nem julgamento, só execução. — Sai. Não era pedido, era comando. Tilt já estava na frente dele: impacto seco e direto, Ino lançado para trás, dor antes da queda."
+        ],
+        "choices": [
+          [
+            "Enfrentar Tilt que surge",
+            "O trauma com forma própria.",
+            "Algo em Ino reagiu errado e profundo, abrindo caminho. O espaço rasgou e Tilt surgiu: instável, quebrado, corpo falhando entre presença e ausência, olhos sem emoção nem julgamento, só execução. — Sai. Não era pedido, era comando. Tilt já estava na frente dele: impacto seco e direto, Ino lançado para trás, dor antes da queda."
+          ],
+          [
+            "Fugir da fissura",
+            "Não olhar para Tilt.",
+            "Esse não é o caminho do livro. No cânone, enfrentar Tilt que surge — o trauma com forma própria. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Abraçar Tilt",
+            "Tratar como irmão.",
+            "Esse não é o caminho do livro. No cânone, enfrentar Tilt que surge — o trauma com forma própria. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 0
+      },
+      {
+        "tag": "CAPÍTULO 17 · CYBERGRAD",
+        "kicker": "ELE ENCERRA POSSIBILIDADES",
+        "heading": "Ele encerra possibilidades",
+        "objective": "Ele encerra possibilidades",
+        "objectiveCopy": "Ino tentou ver e prever, mas não havia múltiplos caminhos: Tilt não criava possibilidades, encerrava. Outro ataque direto no torso, sem variação; o braço levantou tarde e o golpe a",
+        "home": "Cybergrad",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Cybergrad",
+        "art": "scene-fog",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Ino tentou ver e prever, mas não havia múltiplos caminhos: Tilt não criava possibilidades, encerrava. Outro ataque direto no torso, sem variação; o braço levantou tarde e o golpe atravessou a defesa e a percepção. O ponto de escolha sumiu.",
+          "O mundo deixou de oferecer escolha. Ino caiu de joelhos, Tilt se aproximando passo a passo, sem erro. Ele não estava ali para lutar, estava para corrigir. O último impacto veio sem anúncio e Ino não viu, não escolheu, não evitou: só recebeu. O corpo cedeu, o mundo estabilizou e Ino perdeu."
+        ],
+        "choices": [
+          [
+            "Vencer Tilt na antecipação",
+            "Prever cada golpe.",
+            "Esse não é o caminho do livro. No cânone, perder para Tilt — sem escolha, sem previsão, só impacto. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Eliminar Tilt ali",
+            "Apagar o pilar do chaos.",
+            "Esse não é o caminho do livro. No cânone, perder para Tilt — sem escolha, sem previsão, só impacto. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Perder para Tilt",
+            "Sem escolha, sem previsão, só impacto.",
+            "O mundo deixou de oferecer escolha. Ino caiu de joelhos, Tilt se aproximando passo a passo, sem erro. Ele não estava ali para lutar, estava para corrigir. O último impacto veio sem anúncio e Ino não viu, não escolheu, não evitou: só recebeu. O corpo cedeu, o mundo estabilizou e Ino perdeu."
+          ]
+        ],
+        "correct": 2
+      },
+      {
+        "tag": "CAPÍTULO 17 · CYBERGRAD",
+        "kicker": "EU ESCOLHO FICAR",
+        "heading": "Eu escolho ficar",
+        "objective": "Eu escolho ficar",
+        "objectiveCopy": "O idoso se aproximou: — Última parte da lição. Quem você escolhe ser quando não existe mais o mesmo você? Mundo escuro total, sem forma, direção ou tempo. Nenhuma memória confiável",
+        "home": "Cybergrad",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Cybergrad",
+        "art": "bridge-scene",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "O idoso se aproximou: — Última parte da lição. Quem você escolhe ser quando não existe mais o mesmo você? Mundo escuro total, sem forma, direção ou tempo. Nenhuma memória confiável, só decisão.",
+          "Ino forçou não a lembrar, mas a escolher. A voz saiu estável pela primeira vez: — Eu escolho ficar. Um puxão violento no peito: Tilt o agarrava como parte do mesmo ponto de existência. O vento voltou frio e real, e Ino só decidiu ficar de pé — e ficou, sem atraso nem falha. Por um instante ele funcionou, e isso era muito mais perigoso."
+        ],
+        "choices": [
+          [
+            "Escolher sumir",
+            "Não ficar de pé.",
+            "Esse não é o caminho do livro. No cânone, escolher ficar — decidir existir mesmo sem ser o mesmo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Escolher ficar",
+            "Decidir existir mesmo sem ser o mesmo.",
+            "Ino forçou não a lembrar, mas a escolher. A voz saiu estável pela primeira vez: — Eu escolho ficar. Um puxão violento no peito: Tilt o agarrava como parte do mesmo ponto de existência. O vento voltou frio e real, e Ino só decidiu ficar de pé — e ficou, sem atraso nem falha. Por um instante ele funcionou, e isso era muito mais perigoso."
+          ],
+          [
+            "Escolher ser Tilt",
+            "Trocar de lugar com ele.",
+            "Esse não é o caminho do livro. No cânone, escolher ficar — decidir existir mesmo sem ser o mesmo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 1
+      },
+      {
+        "tag": "CAPÍTULO 17 · CYBERGRAD",
+        "kicker": "SOTERRADO",
+        "heading": "Soterrado",
+        "objective": "Soterrado",
+        "objectiveCopy": "Tilt aumentou a força. O idoso se teleportou à frente: — Prepare-se. Isso não é apenas uma conexão, é um confronto. Se você não o eliminar, só restará uma escolha.",
+        "home": "Cybergrad",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Cybergrad",
+        "art": "scene-river",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Tilt aumentou a força. O idoso se teleportou à frente: — Prepare-se. Isso não é apenas uma conexão, é um confronto. Se você não o eliminar, só restará uma escolha.",
+          "O mundo tremeu em resposta, como se algo tivesse ouvido e aceitado. Explosão de força: Tilt empurrou Ino sob prédios de Cybergrad. A queda veio primeiro, a dor depois. Três prédios derrubados, um deles em cima de Ino. E o silêncio foi o que restou."
+        ],
+        "choices": [
+          [
+            "Ser soterrado em Cybergrad",
+            "Três prédios; um sobre Ino.",
+            "O mundo tremeu em resposta, como se algo tivesse ouvido e aceitado. Explosão de força: Tilt empurrou Ino sob prédios de Cybergrad. A queda veio primeiro, a dor depois. Três prédios derrubados, um deles em cima de Ino. E o silêncio foi o que restou."
+          ],
+          [
+            "Eliminar Tilt antes",
+            "Cumprir a eliminação.",
+            "Esse não é o caminho do livro. No cânone, ser soterrado em Cybergrad — três prédios; um sobre Ino. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Fugir do confronto",
+            "Sair de Cybergrad.",
+            "Esse não é o caminho do livro. No cânone, ser soterrado em Cybergrad — três prédios; um sobre Ino. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 0
@@ -2095,226 +3863,564 @@ window.CAMPAIGN = [
     "label": "CAPÍTULO 18",
     "title": "O PILAR INDEFINIDO ☯️",
     "age": "16 anos",
-    "place": "Diante do idoso",
+    "place": "Cybergrad",
     "scenes": [
       {
-        "tag": "DIANTE DO IDOSO",
-        "kicker": "VIVO OU NÃO",
+        "tag": "CAPÍTULO 18 · CYBERGRAD",
+        "kicker": "DESISTIR DO BUMP POR HOJE",
         "heading": "Desistir do Bump por hoje",
-        "objective": "Ser examinado",
-        "objectiveCopy": "O idoso tenta verificar se Ino está vivo e desiste do Bump por hoje.",
-        "home": "Buraco",
-        "group": "Ino e o idoso",
-        "condition": "Examinado · incerto",
-        "art": "scene-fog",
-        "prompt": "Como Ino suporta o exame do idoso?",
-        "text": [
-          "O idoso tentou verificar se Ino estava vivo — como quem confere um item de inventário, não uma pessoa.",
-          "Depois de tanto caos, ele desistiu do Bump por hoje, com o cansaço de quem adia uma tarefa burocrática.",
-          "Ino, entre o vivo e o indefinido, percebeu que até o carrasco dele tinha limites — e vícios."
-        ],
-        "choices": [
-          [
-            "Ficar imóvel",
-            "Deixar o exame acontecer.",
-            "O exame não conclui nada definitivo. Ino continua indefinido para ele."
-          ],
-          [
-            "Provocar o idoso",
-            "Testar os limites dele.",
-            "Esse não é o caminho do livro. No cânone, o exame não conclui nada definitivo. Ino continua indefinido para ele. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
-          ],
-          [
-            "Pensar no Bump",
-            "Ligar o cansaço dele à substância.",
-            "Esse não é o caminho do livro. No cânone, o exame não conclui nada definitivo. Ino continua indefinido para ele. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
-          ]
-        ],
-        "correct": 0
-      },
-      {
-        "tag": "A CHEGADA",
-        "kicker": "LUPYTER, O OBSERVADOR",
-        "heading": "O espaço se curva",
-        "objective": "Encarar a hierarquia",
-        "objectiveCopy": "Lupyter chega, a pele de idoso de Lucky se desfaz.",
-        "home": "Buraco",
-        "group": "Ino, Lucky e Lupyter",
-        "condition": "Diante do superior",
+        "objective": "Desistir do Bump por hoje",
+        "objectiveCopy": "O silêncio se rompeu. O idoso fechou os olhos e uma aura se formou, tentando verificar se Ino estava vivo — não funcionou. — Por hoje, é melhor eu parar com o Bump. Vai ter que ser",
+        "home": "Cybergrad",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Cybergrad",
         "art": "scene-smoke",
-        "prompt": "O que Ino nota na chegada de Lupyter?",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "Então Lupyter chegou — o Observador. E o espaço se curvou por hierarquia, como se a realidade reconhecesse quem mandava.",
-          "Diante dele, a pele de idoso se desfez: o velho era Lucky, um corretor de bugs subordinado, agora exposto diante do chefe.",
-          "Ino assistia à máscara cair e entendia, enfim, a estrutura: havia quem corrigia, quem observava — e quem era o erro."
+          "O silêncio se rompeu. O idoso fechou os olhos e uma aura se formou, tentando verificar se Ino estava vivo — não funcionou. — Por hoje, é melhor eu parar com o Bump. Vai ter que ser na moda antiga.",
+          "Foi até o prédio: não havia sangue nem sinais de Tilt. Então uma visão apareceu: Lupyter, o Observador."
         ],
         "choices": [
           [
-            "Olhar Lucky sem a pele",
-            "Ver o corretor por trás do idoso.",
-            "Sem a pele de velho, Lucky é menor do que parecia. E tem medo."
+            "Usar o Bump de novo",
+            "Forçar a verificação.",
+            "Esse não é o caminho do livro. No cânone, procurar Ino nos escombros — sem sangue, sem Tilt. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Olhar Lupyter",
-            "Medir o Observador.",
-            "Esse não é o caminho do livro. No cânone, sem a pele de velho, Lucky é menor do que parecia. E tem medo. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Abandonar a busca",
+            "Ir embora de Cybergrad.",
+            "Esse não é o caminho do livro. No cânone, procurar Ino nos escombros — sem sangue, sem Tilt. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Sentir a hierarquia",
-            "Notar como o mundo reage a ele.",
-            "Esse não é o caminho do livro. No cânone, sem a pele de velho, Lucky é menor do que parecia. E tem medo. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Procurar Ino nos escombros",
+            "Sem sangue, sem Tilt.",
+            "Foi até o prédio: não havia sangue nem sinais de Tilt. Então uma visão apareceu: Lupyter, o Observador."
+          ]
+        ],
+        "correct": 2
+      },
+      {
+        "tag": "CAPÍTULO 18 · CYBERGRAD",
+        "kicker": "LUCKY, O CORRETOR",
+        "heading": "Lucky, o corretor",
+        "objective": "Lucky, o corretor",
+        "objectiveCopy": "— Lucky, onde estão os pilares? Ino devia eliminar o Tilt, não morrer. O corpo do idoso falhou: não era forma verdadeira. A pele de idoso sumia enquanto luz intensa surgia e o espa",
+        "home": "Cybergrad",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Cybergrad",
+        "art": "scene-broken",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "— Lucky, onde estão os pilares? Ino devia eliminar o Tilt, não morrer. O corpo do idoso falhou: não era forma verdadeira. A pele de idoso sumia enquanto luz intensa surgia e o espaço se curvava por hierarquia. Lupyter havia chegado.",
+          "— Lucky, você deveria ser um corretor de bugs. Como corrige algo sem saber onde está o erro? Você não andou tomando Bump por aí, né? — N... não, chefe."
+        ],
+        "choices": [
+          [
+            "Ser cobrado por Lupyter",
+            "O idoso é Lucky, corretor de bugs.",
+            "— Lucky, você deveria ser um corretor de bugs. Como corrige algo sem saber onde está o erro? Você não andou tomando Bump por aí, né? — N... não, chefe."
+          ],
+          [
+            "TRIGGER",
+            "placeholder",
+            "Esse não é o caminho do livro. No cânone, ser cobrado por Lupyter — o idoso é Lucky, corretor de bugs. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Negar ser Lucky",
+            "Fingir ser só um idoso.",
+            "Esse não é o caminho do livro. No cânone, ser cobrado por Lupyter — o idoso é Lucky, corretor de bugs. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 0
       },
       {
-        "tag": "A REPREENSÃO",
-        "kicker": "ELIMINAR O TILT",
+        "tag": "CAPÍTULO 18 · CYBERGRAD",
+        "kicker": "A GARRAFA DE BUMP",
         "heading": "A garrafa de Bump",
-        "objective": "Ouvir a verdade",
-        "objectiveCopy": "Lupyter revela a missão e o vício de Lucky em Bump.",
-        "home": "Buraco",
-        "group": "Ino, Lucky e Lupyter",
-        "condition": "Diante da revelação",
-        "art": "scene-smoke",
-        "prompt": "Qual revelação pesa mais para Ino?",
+        "objective": "A garrafa de Bump",
+        "objectiveCopy": "Lupyter criou uma garrafa de Bump concentrado e jogou aos pés de Lucky: — Eu sei o que você faz. O Bump não enfraquece você, interfere em como a realidade responde aos seus poderes",
+        "home": "Cybergrad",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Cybergrad",
+        "art": "scene-fog",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "Lupyter repreendeu Lucky sem elevar o tom: ele deveria ser um corretor de bugs, e Ino devia eliminar o Tilt — não morrer.",
-          "A missão original, enfim dita em voz alta: o irmão de consideração de Ino era o alvo. Ino era a ferramenta que falhou.",
-          "Então Lupyter jogou aos pés de Lucky uma garrafa de Bump concentrado, expondo o vício: para humanos é só bebida; para seres como eles, é veneno — e Lucky bebia para se sentir comum."
+          "Lupyter criou uma garrafa de Bump concentrado e jogou aos pés de Lucky: — Eu sei o que você faz. O Bump não enfraquece você, interfere em como a realidade responde aos seus poderes. Os pés de Lucky corroíam.",
+          "— Por que você é tão viciado na sua única fraqueza? — Eu consigo parar quando quiser. — Para humanos é apenas uma bebida; para seres como nós, é veneno. Você bebe porque sente falta de ser alguém comum, que sente medo, alegria e arrependimento. Não procura força: tenta lembrar como era existir. Você nunca esteve viciado no Bump, Lucky. Está viciado na versão de você que aparece quando bebe."
         ],
         "choices": [
           [
-            "A missão sobre Tilt",
-            "Fixar no que devia ter feito.",
-            "Eliminar o Tilt. A frase fica gravada em Ino como uma lâmina."
+            "Ouvir a verdade sobre o vício",
+            "Viciado na versão que bebe.",
+            "— Por que você é tão viciado na sua única fraqueza? — Eu consigo parar quando quiser. — Para humanos é apenas uma bebida; para seres como nós, é veneno. Você bebe porque sente falta de ser alguém comum, que sente medo, alegria e arrependimento. Não procura força: tenta lembrar como era existir. Você nunca esteve viciado no Bump, Lucky. Está viciado na versão de você que aparece quando bebe."
           ],
           [
-            "O vício de Lucky",
-            "Ver o corretor exposto pelo chefe.",
-            "Esse não é o caminho do livro. No cânone, eliminar o Tilt. A frase fica gravada em Ino como uma lâmina. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "TRIGGER",
+            "placeholder",
+            "Esse não é o caminho do livro. No cânone, ouvir a verdade sobre o vício — viciado na versão que bebe. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Ser a ferramenta",
-            "Entender o papel que lhe deram.",
-            "Esse não é o caminho do livro. No cânone, eliminar o Tilt. A frase fica gravada em Ino como uma lâmina. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Jogar a garrafa longe",
+            "Recusar o Bump ali.",
+            "Esse não é o caminho do livro. No cânone, ouvir a verdade sobre o vício — viciado na versão que bebe. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 0
+      },
+      {
+        "tag": "CAPÍTULO 18 · CYBERGRAD",
+        "kicker": "O VÉU ESPIRITUAL",
+        "heading": "O véu espiritual",
+        "objective": "O véu espiritual",
+        "objectiveCopy": "Lupyter tocou Lucky, pegando os machucados para si e regenerando: — Sabe por que eu nunca te apaguei da existência? Porque eu corrijo antes que o erro vire realidade. E você está c",
+        "home": "Cybergrad",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Cybergrad",
+        "art": "bridge-scene",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Lupyter tocou Lucky, pegando os machucados para si e regenerando: — Sabe por que eu nunca te apaguei da existência? Porque eu corrijo antes que o erro vire realidade. E você está começando a falhar nisso.",
+          "Trocou o véu dele pelo que o idoso vestia: — Use meu véu espiritual. Mas se você não conseguir corrigir na terceira opção, certamente morrerá."
+        ],
+        "choices": [
+          [
+            "Recusar o véu",
+            "Não aceitar a troca.",
+            "Esse não é o caminho do livro. No cânone, receber o véu de Lupyter — corrigir na terceira opção ou morrer. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Receber o véu de Lupyter",
+            "Corrigir na terceira opção ou morrer.",
+            "Trocou o véu dele pelo que o idoso vestia: — Use meu véu espiritual. Mas se você não conseguir corrigir na terceira opção, certamente morrerá."
+          ],
+          [
+            "Pedir mais poder",
+            "Querer força em vez de véu.",
+            "Esse não é o caminho do livro. No cânone, receber o véu de Lupyter — corrigir na terceira opção ou morrer. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 1
+      },
+      {
+        "tag": "CAPÍTULO 18 · CYBERGRAD",
+        "kicker": "O VAZIO NA NEBLINA",
+        "heading": "O vazio na neblina",
+        "objective": "O vazio na neblina",
+        "objectiveCopy": "Um estrondo rasgou o ar, fumaça e luzes engoliram Cybergrad até virar nevoeiro sem forma. Ino estava soterrado, ossos quebrados, corpo imóvel entre destroços. Lucky avançou: — Ei, ",
+        "home": "Cybergrad",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Cybergrad",
+        "art": "scene-river",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Um estrondo rasgou o ar, fumaça e luzes engoliram Cybergrad até virar nevoeiro sem forma. Ino estava soterrado, ossos quebrados, corpo imóvel entre destroços. Lucky avançou: — Ei, Ino! Sou eu, o idoso.",
+          "Algo surgiu na neblina: não luz, ausência dela. Um vazio que apagava espaço e arrastava o tempo. — Não se esconde. Você não vai fugir de mim. O chão tremeu, a realidade cedia, e Tilt surgiu encarando a pupila de Lucky: — Ser divino, eu sei que você estava com ele. Se não colaborar, estrago a vida de Ino e o seu trabalho."
+        ],
+        "choices": [
+          [
+            "Tilt confronta Lucky",
+            "Ameaça ao trabalho do corretor.",
+            "Algo surgiu na neblina: não luz, ausência dela. Um vazio que apagava espaço e arrastava o tempo. — Não se esconde. Você não vai fugir de mim. O chão tremeu, a realidade cedia, e Tilt surgiu encarando a pupila de Lucky: — Ser divino, eu sei que você estava com ele. Se não colaborar, estrago a vida de Ino e o seu trabalho."
+          ],
+          [
+            "Lucky entrega Ino",
+            "Colaborar com Tilt.",
+            "Esse não é o caminho do livro. No cânone, tilt confronta Lucky — ameaça ao trabalho do corretor. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Lucky foge da neblina",
+            "Abandonar os escombros.",
+            "Esse não é o caminho do livro. No cânone, tilt confronta Lucky — ameaça ao trabalho do corretor. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 0
+      },
+      {
+        "tag": "CAPÍTULO 18 · CYBERGRAD",
+        "kicker": "PILARES SÃO FUNÇÕES",
+        "heading": "Pilares são funções",
+        "objective": "Pilares são funções",
+        "objectiveCopy": "— Tilt, você não é especial. Pilares não são indivíduos, são funções. Eu já lidei com erros desse tipo. — Se você é tão forte, por que ainda não me apagou da realidade? Então é iss",
+        "home": "Cybergrad",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Cybergrad",
+        "art": "scene-smoke",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "— Tilt, você não é especial. Pilares não são indivíduos, são funções. Eu já lidei com erros desse tipo. — Se você é tão forte, por que ainda não me apagou da realidade? Então é isso: eu sou o erro. Se você não fizer nada, eu faço.",
+          "Tilt levantou as mãos, escuridão se espalhando pelo chão até os prédios, que começaram a afundar como apagados da existência. — Ele morre hoje, e eu quero ter essa certeza.",
+          "Sirenes cortaram o caos, viaturas na neblina, megafone: — Abaixe as mãos e se renda! Pela primeira vez alguém percebeu: aquilo não entendia ameaça. Tilt nem olhou, moveu a mão e tudo explodiu. Sem gritos, sem ordens, só poeira descendo."
+        ],
+        "choices": [
+          [
+            "Lucky apaga Tilt",
+            "Corrigir o erro na hora.",
+            "Esse não é o caminho do livro. No cânone, tilt apaga prédios e viaturas — a polícia não entende o que enfrenta. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "A polícia prende Tilt",
+            "A rendição funciona.",
+            "Esse não é o caminho do livro. No cânone, tilt apaga prédios e viaturas — a polícia não entende o que enfrenta. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Tilt apaga prédios e viaturas",
+            "A polícia não entende o que enfrenta.",
+            "Sirenes cortaram o caos, viaturas na neblina, megafone: — Abaixe as mãos e se renda! Pela primeira vez alguém percebeu: aquilo não entendia ameaça. Tilt nem olhou, moveu a mão e tudo explodiu. Sem gritos, sem ordens, só poeira descendo."
+          ]
+        ],
+        "correct": 2
+      },
+      {
+        "tag": "CAPÍTULO 18 · CYBERGRAD",
+        "kicker": "VOCÊ VIROU O ERRO",
+        "heading": "Você virou o erro",
+        "objective": "Você virou o erro",
+        "objectiveCopy": "Lucky fechou os olhos e tentou usar o poder: falhou. A realidade travou em glitch, o chão piscou e não era possível encontrar Ino. Tilt sorriu: — O Bump já te quebrou por dentro, n",
+        "home": "Cybergrad",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Cybergrad",
+        "art": "scene-broken",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Lucky fechou os olhos e tentou usar o poder: falhou. A realidade travou em glitch, o chão piscou e não era possível encontrar Ino. Tilt sorriu: — O Bump já te quebrou por dentro, não é mesmo? Você não está corrigindo mais nada, porque você virou o erro.",
+          "Tilt se aproximou gargalhando: — Não teve terceira opção, Lucky. Sua escolha é a morte. Então algo se moveu sob os destroços, lento e arrastado: — Lucky? A voz desalinhada, dita depois de acontecer. Lucky congelou, não feliz, preocupado: era a primeira vez que não reconhecia um pilar com facilidade."
+        ],
+        "choices": [
+          [
+            "Ino continua soterrado",
+            "Nada se move.",
+            "Esse não é o caminho do livro. No cânone, ino chama dos escombros — voz desalinhada sob os destroços. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Ino chama dos escombros",
+            "Voz desalinhada sob os destroços.",
+            "Tilt se aproximou gargalhando: — Não teve terceira opção, Lucky. Sua escolha é a morte. Então algo se moveu sob os destroços, lento e arrastado: — Lucky? A voz desalinhada, dita depois de acontecer. Lucky congelou, não feliz, preocupado: era a primeira vez que não reconhecia um pilar com facilidade."
+          ],
+          [
+            "Lucky encontra Ino fácil",
+            "O poder funciona.",
+            "Esse não é o caminho do livro. No cânone, ino chama dos escombros — voz desalinhada sob os destroços. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 1
+      },
+      {
+        "tag": "CAPÍTULO 18 · CYBERGRAD",
+        "kicker": "ISSO É UMA FALHA",
+        "heading": "Isso é uma falha",
+        "objective": "Isso é uma falha",
+        "objectiveCopy": "O corpo de Ino se ergueu sem continuidade, partes vindo antes e outras atrasando, como pedaços em tempos diferentes. Pele cinza que a luz tocava e não voltava, traços falhando, cab",
+        "home": "Cybergrad",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Cybergrad",
+        "art": "scene-fog",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "O corpo de Ino se ergueu sem continuidade, partes vindo antes e outras atrasando, como pedaços em tempos diferentes. Pele cinza que a luz tocava e não voltava, traços falhando, cabelos caindo apagados antes de tocar o chão, olhos vazios sem profundidade nem vida.",
+          "A sombra não acompanhava: permanecia parada um, dois segundos e tentava alcançar, sempre desalinhada. A manga falhou, desapareceu e voltou diferente. Tilt observava sem sorrir nem debochar, só analisando: — Isso não é uma sobrevivência. Isso é uma falha. Pela primeira vez, Tilt não avançou: analisava algo sem resposta, e isso era impossível.",
+          "Ino piscou dessincronizado, um olho antes do outro: nem o corpo estava sincronizado com ele."
+        ],
+        "choices": [
+          [
+            "Emergir como falha",
+            "Cinzento, sombra atrasada, olhos vazios.",
+            "Ino piscou dessincronizado, um olho antes do outro: nem o corpo estava sincronizado com ele."
+          ],
+          [
+            "Emergir curado",
+            "Voltar inteiro dos escombros.",
+            "Esse não é o caminho do livro. No cânone, emergir como falha — cinzento, sombra atrasada, olhos vazios. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Não emergir",
+            "Ficar sob o prédio.",
+            "Esse não é o caminho do livro. No cânone, emergir como falha — cinzento, sombra atrasada, olhos vazios. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 0
+      },
+      {
+        "tag": "CAPÍTULO 18 · CYBERGRAD",
+        "kicker": "LEMBRO DE VOCÊ, NÃO SEI POR QUÊ",
+        "heading": "Lembro de você, não sei por quê",
+        "objective": "Lembro de você, não sei por quê",
+        "objectiveCopy": "Ino olhou para Lucky demorando, como lembrando como fazer aquilo: — Eu lembro de você. Mas não sei por quê. As memórias não voltavam em ordem; pessoas existiam como nomes sem signi",
+        "home": "Cybergrad",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Cybergrad",
+        "art": "bridge-scene",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Ino olhou para Lucky demorando, como lembrando como fazer aquilo: — Eu lembro de você. Mas não sei por quê. As memórias não voltavam em ordem; pessoas existiam como nomes sem significado.",
+          "O chão sob os pés tremeu sem quebrar, esperando confirmação, como o mundo inteiro indeciso sobre se Ino ainda deveria existir. Ninguém respondeu: nem o mundo, nem Tilt, nem Ino.",
+          "Tilt deu um passo, fissura travando sob o pé aguardando confirmação que não vinha. Olhou mais atento e preciso: — Você não deveria estar de pé. O dedo de Ino atrasava, a sombra chegava depois, mas ele estava ali — erro suficiente. Lucky observava em silêncio, pela primeira vez sem tentar interferir."
+        ],
+        "choices": [
+          [
+            "Cair de novo",
+            "Não sustentar o corpo.",
+            "Esse não é o caminho do livro. No cânone, ficar de pé diante de Tilt — erro suficiente para travar o mundo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Atacar Tilt",
+            "Partir para o confronto.",
+            "Esse não é o caminho do livro. No cânone, ficar de pé diante de Tilt — erro suficiente para travar o mundo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Ficar de pé diante de Tilt",
+            "Erro suficiente para travar o mundo.",
+            "Tilt deu um passo, fissura travando sob o pé aguardando confirmação que não vinha. Olhou mais atento e preciso: — Você não deveria estar de pé. O dedo de Ino atrasava, a sombra chegava depois, mas ele estava ali — erro suficiente. Lucky observava em silêncio, pela primeira vez sem tentar interferir."
+          ]
+        ],
+        "correct": 2
       }
     ]
   },
   {
     "id": "cap19",
     "label": "CAPÍTULO 19",
-    "title": "SEM LAR",
+    "title": "SEM LAR - ARCO III",
     "age": "16 anos",
-    "place": "Acima da ponte",
+    "place": "Vazio",
     "scenes": [
       {
-        "tag": "LEVITANDO",
-        "kicker": "VISTA DE CIMA",
+        "tag": "CAPÍTULO 19 · VAZIO",
+        "kicker": "DOIS JAVALIS SOB A PONTE",
         "heading": "Dois javalis sob a ponte",
-        "objective": "Ver a própria história de fora",
-        "objectiveCopy": "Lucky faz Ino levitar e mostra a briga na ponte, vista de cima.",
-        "home": "Acima da ponte",
-        "group": "Ino e Lucky",
-        "condition": "Fora do tempo",
-        "art": "bridge-scene",
-        "prompt": "Como Ino vê a cena da ponte de cima?",
+        "objective": "Dois javalis sob a ponte",
+        "objectiveCopy": "Lucky se aproximou: — Você não tem mais escolha. Segurou Ino e os dois levitaram, subindo lentamente com o vento passando pelos corpos. — Olhe para baixo, Ino.",
+        "home": "Vazio",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Vazio",
+        "art": "scene-broken",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "Lucky fez Ino levitar e mostrou, lá embaixo, dois javalis humanoides lutando sob a ponte.",
-          "Era a cena do pão disputado — Trakam e Sairon brigando, Ino imóvel — agora vista de cima e de fora do tempo, como um registro arquivado.",
-          "Ver a própria história como espectador doeu de um jeito novo: ali embaixo, ele ainda não sabia de nada do que viria."
+          "Lucky se aproximou: — Você não tem mais escolha. Segurou Ino e os dois levitaram, subindo lentamente com o vento passando pelos corpos. — Olhe para baixo, Ino.",
+          "Muito abaixo, dois javalis humanoides lutavam sob uma ponte, cenário distante como lembrança perdida. — Por que você está me mostrando isso? — Porque você estava lá, Ino. Você não se lembra? A ponte começou a ruir, a madeira se abriu e um dos javalis caiu no buraco."
         ],
         "choices": [
           [
-            "Procurar a si mesmo",
-            "Achar o Ino imóvel na cena.",
-            "Esse não é o caminho do livro. No cânone, os irmãos brigam pelo pão, vivos e inteiros. A cena guarda o que se perdeu. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Ver a ponte do alto",
+            "A lembrança que Ino não reconhece.",
+            "Muito abaixo, dois javalis humanoides lutavam sob uma ponte, cenário distante como lembrança perdida. — Por que você está me mostrando isso? — Porque você estava lá, Ino. Você não se lembra? A ponte começou a ruir, a madeira se abriu e um dos javalis caiu no buraco."
           ],
           [
-            "Olhar os irmãos",
-            "Ver Trakam e Sairon brigando de novo.",
-            "Os irmãos brigam pelo pão, vivos e inteiros. A cena guarda o que se perdeu."
+            "Não olhar para baixo",
+            "Recusar a cena.",
+            "Esse não é o caminho do livro. No cânone, ver a ponte do alto — a lembrança que Ino não reconhece. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Desviar os olhos",
-            "Não suportar rever aquilo.",
-            "Esse não é o caminho do livro. No cânone, os irmãos brigam pelo pão, vivos e inteiros. A cena guarda o que se perdeu. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Descer até a ponte",
+            "Entrar na lembrança.",
+            "Esse não é o caminho do livro. No cânone, ver a ponte do alto — a lembrança que Ino não reconhece. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 0
+      },
+      {
+        "tag": "CAPÍTULO 19 · VAZIO",
+        "kicker": "EU NÃO SOU UM PORKIDEO",
+        "heading": "Eu não sou um Porkideo",
+        "objective": "Eu não sou um Porkideo",
+        "objectiveCopy": "Ino arregalou os olhos: — Não... Eu não sou um Porkideo, moço. Lucky olhou para o céu: — Seu efeito colateral é pesado. Suas memórias se misturam e desaparecem cada vez que você us",
+        "home": "Vazio",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Vazio",
+        "art": "scene-fog",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Ino arregalou os olhos: — Não... Eu não sou um Porkideo, moço. Lucky olhou para o céu: — Seu efeito colateral é pesado. Suas memórias se misturam e desaparecem cada vez que você usa seus poderes.",
+          "Aproximaram-se da cena: — Você não reconhece ninguém? Por alguns segundos nada, até o corpo de Ino recuar bruscamente, respiração pesada: — Já faz tanto tempo... Ele morreu. Uma lembrança atravessou: Sairon, sangue, o chão. — Eu me lembro. Ele estava sangrando no chão. Um dia eu fiz amizade com ele. Foi nessa ponte. Ele foi o único que ficou enquanto o outro..."
+        ],
+        "choices": [
+          [
+            "Continuar sem lembrar",
+            "Nada atravessa a mente.",
+            "Esse não é o caminho do livro. No cânone, lembrar de Sairon — sangue, ponte e amizade voltando. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Lembrar de Sairon",
+            "Sangue, ponte e amizade voltando.",
+            "Aproximaram-se da cena: — Você não reconhece ninguém? Por alguns segundos nada, até o corpo de Ino recuar bruscamente, respiração pesada: — Já faz tanto tempo... Ele morreu. Uma lembrança atravessou: Sairon, sangue, o chão. — Eu me lembro. Ele estava sangrando no chão. Um dia eu fiz amizade com ele. Foi nessa ponte. Ele foi o único que ficou enquanto o outro..."
+          ],
+          [
+            "Lembrar de tudo de uma vez",
+            "Memória completa e limpa.",
+            "Esse não é o caminho do livro. No cânone, lembrar de Sairon — sangue, ponte e amizade voltando. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 1
       },
       {
-        "tag": "LEVITANDO",
-        "kicker": "A NEGAÇÃO",
-        "heading": "Eu não sou um Porkideo",
-        "objective": "Negar o que é",
-        "objectiveCopy": "Diante da cena, Ino nega a própria natureza.",
-        "home": "Acima da ponte",
-        "group": "Ino e Lucky",
-        "condition": "Em negação · exposto",
-        "art": "scene-fog",
-        "prompt": "Como Ino sustenta a negação?",
+        "tag": "CAPÍTULO 19 · VAZIO",
+        "kicker": "NÃO TERMINE ESSA MEMÓRIA",
+        "heading": "Não termine essa memória",
+        "objective": "Não termine essa memória",
+        "objectiveCopy": "— Ino. Lucky interrompeu: os olhos dele estavam completamente brancos. — Suas memórias estão instáveis. É melhor você não terminar essa memória.",
+        "home": "Vazio",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Vazio",
+        "art": "bridge-scene",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "Diante da cena, a negação saiu antes do pensamento: ele não era um porkidio. Não era aquilo lá embaixo.",
-          "Era a frase de uma vida inteira — rejeitado pelos humanos pelo focinho, pelos porkidios por parecer humano demais, Ino aprendeu a negar os dois lados.",
-          "Lucky ouviu a negação com a calma de quem já sabia a resposta, e preparou a revelação seguinte."
+          "— Ino. Lucky interrompeu: os olhos dele estavam completamente brancos. — Suas memórias estão instáveis. É melhor você não terminar essa memória.",
+          "Antes da resposta, Lucky teleportou os dois: sem chão, céu ou horizonte, apenas vazio completamente escuro onde flutuavam."
         ],
         "choices": [
           [
-            "Repetir a negação",
-            "Insistir que não é um deles.",
-            "A frase se repete, mas a cena lá embaixo não muda. Ino continua entre dois povos."
+            "Terminar a memória",
+            "Ver até o fim.",
+            "Esse não é o caminho do livro. No cânone, ser levado ao vazio — memória interrompida a tempo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Olhar o próprio corpo",
-            "Comparar-se aos javalis da ponte.",
-            "Esse não é o caminho do livro. No cânone, a frase se repete, mas a cena lá embaixo não muda. Ino continua entre dois povos. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Fugir de Lucky",
+            "Sair do voo.",
+            "Esse não é o caminho do livro. No cânone, ser levado ao vazio — memória interrompida a tempo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Esperar a resposta de Lucky",
-            "Sentir que vem algo pior.",
-            "Esse não é o caminho do livro. No cânone, a frase se repete, mas a cena lá embaixo não muda. Ino continua entre dois povos. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Ser levado ao vazio",
+            "Memória interrompida a tempo.",
+            "Antes da resposta, Lucky teleportou os dois: sem chão, céu ou horizonte, apenas vazio completamente escuro onde flutuavam."
+          ]
+        ],
+        "correct": 2
+      },
+      {
+        "tag": "CAPÍTULO 19 · VAZIO",
+        "kicker": "APENAS UM PILAR",
+        "heading": "Apenas um pilar",
+        "objective": "Apenas um pilar",
+        "objectiveCopy": "— Você se lembra de algum pilar? Ino tentou lembrar e o vazio mudou: uma pequena estrutura surgiu, um único pilar cinza e vazio. Lucky se aproximou: — Qual caminho você quer que el",
+        "home": "Vazio",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Vazio",
+        "art": "scene-river",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "— Você se lembra de algum pilar? Ino tentou lembrar e o vazio mudou: uma pequena estrutura surgiu, um único pilar cinza e vazio. Lucky se aproximou: — Qual caminho você quer que ele leve? Bom, ruim ou equilibrado?",
+          "— Não faz diferença. É apenas um pilar. Ele não tem sentimentos. Olha: ele é vazio. A realidade parou, tudo imóvel por um instante — então tudo quebrou."
+        ],
+        "choices": [
+          [
+            "Dizer que o pilar é vazio",
+            "Sem sentimentos, sem diferença.",
+            "— Não faz diferença. É apenas um pilar. Ele não tem sentimentos. Olha: ele é vazio. A realidade parou, tudo imóvel por um instante — então tudo quebrou."
+          ],
+          [
+            "Escolher equilibrado",
+            "Dar caminho ao pilar.",
+            "Esse não é o caminho do livro. No cânone, dizer que o pilar é vazio — sem sentimentos, sem diferença. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Escolher bom",
+            "Dar caminho ao pilar.",
+            "Esse não é o caminho do livro. No cânone, dizer que o pilar é vazio — sem sentimentos, sem diferença. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 0
       },
       {
-        "tag": "LEVITANDO",
-        "kicker": "O PREÇO",
-        "heading": "Memórias que desaparecem",
-        "objective": "Ouvir o efeito colateral",
-        "objectiveCopy": "Cada uso de poder mistura e apaga as memórias de Ino.",
-        "home": "Acima da ponte",
-        "group": "Ino e Lucky",
-        "condition": "Diante do preço",
+        "tag": "CAPÍTULO 19 · VAZIO",
+        "kicker": "CINCO PILARES",
+        "heading": "Cinco pilares",
+        "objective": "Cinco pilares",
+        "objectiveCopy": "O espaço escuro desapareceu e cinco pilares surgiram ao redor. A realidade falhava: paredes atravessando o chão, teto surgindo e sumindo, partes do ambiente deixando de existir, o ",
+        "home": "Vazio",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Vazio",
         "art": "scene-smoke",
-        "prompt": "Como Ino recebe o preço dos poderes?",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "Lucky revelou o efeito colateral sem rodeios: cada vez que Ino usa seus poderes, suas memórias se misturam e desaparecem.",
-          "O feixe, a dissolução, a antecipação — cada uso cobrava um pedaço de quem ele era. Quanto mais forte, menos Ino.",
-          "E então, como resposta, a memória veio inteira por um instante: Sairon, o sangue, o chão, a ponte, a amizade. Tudo o que ele não podia perder."
+          "O espaço escuro desapareceu e cinco pilares surgiram ao redor. A realidade falhava: paredes atravessando o chão, teto surgindo e sumindo, partes do ambiente deixando de existir, o mundo como sequência de erros.",
+          "Ino caiu inconsciente e Lucky o segurou antes do chão. No mesmo instante, desapareceram e o espaço voltou ao redor, flutuando na escuridão."
         ],
         "choices": [
           [
-            "Segurar as lembranças",
-            "Repetir os nomes para não esquecer.",
-            "Sairon, Trakam, a ponte, a amizade. Ino segura os nomes com força."
+            "Controlar os pilares",
+            "Dominar o espaço.",
+            "Esse não é o caminho do livro. No cânone, desmaiar entre cinco pilares — a realidade vira sequência de erros. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Pensar no nome errado",
-            "Ligar o preço à pedra gravada.",
-            "Esse não é o caminho do livro. No cânone, sairon, Trakam, a ponte, a amizade. Ino segura os nomes com força. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Desmaiar entre cinco pilares",
+            "A realidade vira sequência de erros.",
+            "Ino caiu inconsciente e Lucky o segurou antes do chão. No mesmo instante, desapareceram e o espaço voltou ao redor, flutuando na escuridão."
           ],
           [
-            "Temer o próximo uso",
-            "Entender o que cada poder custa.",
-            "Esse não é o caminho do livro. No cânone, sairon, Trakam, a ponte, a amizade. Ino segura os nomes com força. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Contar os pilares",
+            "Estudar cada um.",
+            "Esse não é o caminho do livro. No cânone, desmaiar entre cinco pilares — a realidade vira sequência de erros. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 1
+      },
+      {
+        "tag": "CAPÍTULO 19 · VAZIO",
+        "kicker": "O PROTOCOLO FALHOU",
+        "heading": "O protocolo falhou",
+        "objective": "O protocolo falhou",
+        "objectiveCopy": "Lucky olhou para cima: — Lupyter está muito ocupado agora? Nenhuma resposta. Respirou fundo e gritou: — LUPTYER! Eu preciso de ajuda! O protocolo falhou!",
+        "home": "Vazio",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Vazio",
+        "art": "scene-broken",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Lucky olhou para cima: — Lupyter está muito ocupado agora? Nenhuma resposta. Respirou fundo e gritou: — LUPTYER! Eu preciso de ajuda! O protocolo falhou!",
+          "Uma voz fria e distante cortou o silêncio: — Você falhou. Um raio atingiu as mãos de Lucky, energia percorrendo os braços enquanto segurava Ino. Outra voz do alto: — Bump vale sua vida, Lucky? A gravidade aumentou, Ino despencou como pedra ao mar sem sinal de ferimento, e Lucky começou a perder partes da própria matéria, fragmentos se desfazendo no ar."
+        ],
+        "choices": [
+          [
+            "Pedir ajuda a Lupyter",
+            "O protocolo falhou; raio nas mãos.",
+            "Uma voz fria e distante cortou o silêncio: — Você falhou. Um raio atingiu as mãos de Lucky, energia percorrendo os braços enquanto segurava Ino. Outra voz do alto: — Bump vale sua vida, Lucky? A gravidade aumentou, Ino despencou como pedra ao mar sem sinal de ferimento, e Lucky começou a perder partes da própria matéria, fragmentos se desfazendo no ar."
+          ],
+          [
+            "Resolver sozinho",
+            "Não chamar o chefe.",
+            "Esse não é o caminho do livro. No cânone, pedir ajuda a Lupyter — o protocolo falhou; raio nas mãos. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Soltar Ino",
+            "Largar o garoto no vazio.",
+            "Esse não é o caminho do livro. No cânone, pedir ajuda a Lupyter — o protocolo falhou; raio nas mãos. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 0
+      },
+      {
+        "tag": "CAPÍTULO 19 · VAZIO",
+        "kicker": "UMA QUARTA ESCOLHA",
+        "heading": "Uma quarta escolha",
+        "objective": "Uma quarta escolha",
+        "objectiveCopy": "— Não faz isso! Eu tentei as três opções! Mas ele criou uma quarta! Um estrondo atravessou o vazio e Lupyter surgiu num impulso rápido como trovão: — Eu não irei lhe dar mais poder",
+        "home": "Vazio",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Vazio",
+        "art": "scene-fog",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "— Não faz isso! Eu tentei as três opções! Mas ele criou uma quarta! Um estrondo atravessou o vazio e Lupyter surgiu num impulso rápido como trovão: — Eu não irei lhe dar mais poder. Você usou o poder que recebeu para coisas fúteis.",
+          "Lucky começou a cair sem cair: corpo travando no ar, movimento e parada, como erro tentando ser corrigido. — A culpa não foi minha, cara. Lupyter permaneceu acima, céus se fechando, rosto cada vez menos visível: — Sua imunidade acabou, Lucky.",
+          "Silêncio. O véu de Lucky rasgou. Num piscar de olhos, a realidade mudou."
+        ],
+        "choices": [
+          [
+            "Receber mais poder",
+            "Lupyter concede força.",
+            "Esse não é o caminho do livro. No cânone, ouvir o fim da imunidade — ino criou a quarta escolha; véu rasga. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Culpar Ino",
+            "Empurrar a falha.",
+            "Esse não é o caminho do livro. No cânone, ouvir o fim da imunidade — ino criou a quarta escolha; véu rasga. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Ouvir o fim da imunidade",
+            "Ino criou a quarta escolha; véu rasga.",
+            "Silêncio. O véu de Lucky rasgou. Num piscar de olhos, a realidade mudou."
+          ]
+        ],
+        "correct": 2
       }
     ]
   },
@@ -2326,106 +4432,527 @@ window.CAMPAIGN = [
     "place": "Never Lands",
     "scenes": [
       {
-        "tag": "NEVER LANDS · MONTANHAS",
-        "kicker": "A DESCIDA",
+        "tag": "CAPÍTULO 20 · NEVER LANDS",
+        "kicker": "MONTANHAS QUE DESCEM",
         "heading": "Montanhas que descem",
-        "objective": "Sair das montanhas",
-        "objectiveCopy": "Trakam e Shidda tentam sair enquanto as montanhas descem sobre eles.",
+        "objective": "Montanhas que descem",
+        "objectiveCopy": "Então uma montanha começou a descer. Duas. O universo perdeu a contagem e a realidade parecia não aceitar montanhas. Isso chegou a Never Lands, onde Trakam e Shidda estavam saindo.",
         "home": "Never Lands",
-        "group": "Trakam e Shidda",
-        "condition": "Ferido · em fuga",
-        "art": "scene-broken",
-        "prompt": "Como acompanhar a descida de Trakam e Shidda?",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Never Lands",
+        "art": "scene-fog",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "Em Never Lands, as montanhas desciam sobre Trakam e Shidda, o mago exilado, enquanto os dois tentavam sair dali.",
-          "Shidda usava fogo, segurava vinhas e improvisava saída onde não havia caminho. \"Bora, mano, segura firme que a gente sai dessa\", ele gritava — um parceiro de verdade, do tipo que Trakam não tinha desde Sairon, e o primeiro vínculo real dele depois do irmão.",
-          "Trakam estava ferido, com sangue azul cobrindo os olhos, e mesmo assim continuava descendo."
+          "Então uma montanha começou a descer. Duas. O universo perdeu a contagem e a realidade parecia não aceitar montanhas. Isso chegou a Never Lands, onde Trakam e Shidda estavam saindo.",
+          "— Shidda, você não me falou que tinha esses poderes. Trakam tropeçou, arrastado a um muro de terra na lateral da montanha. Shidda segurava vinhas do chão e gritou: — Eu não tenho! Trakam bateu a cabeça no muro e Shidda queimou uma pedra ao lado, transformando-a em skate sem rodas para descer como rampa: — Aguenta firme, mano."
         ],
         "choices": [
           [
-            "Acompanhar Shidda",
-            "Ver o mago improvisar a saída.",
-            "Fogo, vinhas e improviso: Shidda abre caminho onde a montanha fecha."
+            "Descer a montanha que cai",
+            "Pedra-skate e muro de terra.",
+            "— Shidda, você não me falou que tinha esses poderes. Trakam tropeçou, arrastado a um muro de terra na lateral da montanha. Shidda segurava vinhas do chão e gritou: — Eu não tenho! Trakam bateu a cabeça no muro e Shidda queimou uma pedra ao lado, transformando-a em skate sem rodas para descer como rampa: — Aguenta firme, mano."
           ],
           [
-            "Olhar o ferimento de Trakam",
-            "Ver o sangue azul nos olhos dele.",
-            "Esse não é o caminho do livro. No cânone, fogo, vinhas e improviso: Shidda abre caminho onde a montanha fecha. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Subir de volta",
+            "Contra a montanha.",
+            "Esse não é o caminho do livro. No cânone, descer a montanha que cai — pedra-skate e muro de terra. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Olhar as montanhas",
-            "Medir o tamanho da ameaça.",
-            "Esse não é o caminho do livro. No cânone, fogo, vinhas e improviso: Shidda abre caminho onde a montanha fecha. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Ficar parado",
+            "Esperar a realidade aceitar.",
+            "Esse não é o caminho do livro. No cânone, descer a montanha que cai — pedra-skate e muro de terra. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 0
       },
       {
-        "tag": "NEVER LANDS · DESCIDA",
-        "kicker": "O SKATE DE PEDRA",
+        "tag": "CAPÍTULO 20 · NEVER LANDS",
+        "kicker": "SANGUE AZUL NA CABEÇA",
+        "heading": "Sangue azul na cabeça",
+        "objective": "Sangue azul na cabeça",
+        "objectiveCopy": "Trakam sangrava, sangue azul pintando a cabeça e cobrindo os olhos, sem parecer afetado. Shidda bateu numa pedra ao pousar e feriu um braço: — Tá bem, mano? O que aconteceu com voc",
+        "home": "Never Lands",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Never Lands",
+        "art": "bridge-scene",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Trakam sangrava, sangue azul pintando a cabeça e cobrindo os olhos, sem parecer afetado. Shidda bateu numa pedra ao pousar e feriu um braço: — Tá bem, mano? O que aconteceu com você? E que líquido azul é esse?",
+          "Trakam só levantou um polegar. Shidda apertou a cabeça dele perto do corte: — Isso é sangue! Você tá bem, mano? Trakam o empurrou para longe: — Tô bem. Só tô com a visão embaçada. — Mano, eu é forte, modera essa força aí, Lek. Podia ter me machucado.",
+          "— Foi mal, mano, pensei que pudesse ser aquela coisa. As montanhas começaram a cair e pensei que fosse alucinação. Shidda segurou a mão dele: — Pelo visto isso é real: nós dois estamos vendo a mesma coisa."
+        ],
+        "choices": [
+          [
+            "Trakam ataca Shidda",
+            "Confundir com a criatura.",
+            "Esse não é o caminho do livro. No cânone, shidda segura a mão dele — os dois veem a mesma coisa. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Shidda segura a mão dele",
+            "Os dois veem a mesma coisa.",
+            "— Foi mal, mano, pensei que pudesse ser aquela coisa. As montanhas começaram a cair e pensei que fosse alucinação. Shidda segurou a mão dele: — Pelo visto isso é real: nós dois estamos vendo a mesma coisa."
+          ],
+          [
+            "Esconder o sangue",
+            "Não deixar Shidda ver.",
+            "Esse não é o caminho do livro. No cânone, shidda segura a mão dele — os dois veem a mesma coisa. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 1
+      },
+      {
+        "tag": "CAPÍTULO 20 · NEVER LANDS",
+        "kicker": "NÃO CARREGAR SOZINHO",
         "heading": "Não carregar sozinho",
-        "objective": "Descer com Shidda",
-        "objectiveCopy": "Shidda transforma uma pedra num skate sem rodas e segura a mão de Trakam.",
+        "objective": "Não carregar sozinho",
+        "objectiveCopy": "Trakam respirou fundo, lágrima escorrendo: — Então a gente não vai conseguir chegar a nenhuma civilização... Eu não vou conseguir, Shidda. Eu não vou conseguir o bump.",
         "home": "Never Lands",
-        "group": "Trakam e Shidda",
-        "condition": "Ferido · amparado",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Never Lands",
         "art": "scene-river",
-        "prompt": "O que pesa mais na descida?",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "Shidda transformou uma pedra num skate sem rodas e desceu a montanha com Trakam ferido, do jeito impossível que só ele faria.",
-          "Trakam temia não conseguir o Bump — falhar com Sairon de novo, agora com a promessa na mão.",
-          "Shidda segurou a mão dele e disse o que ninguém tinha dito: \"Lek, tu não precisa carregar isso sozinho.\""
+          "Trakam respirou fundo, lágrima escorrendo: — Então a gente não vai conseguir chegar a nenhuma civilização... Eu não vou conseguir, Shidda. Eu não vou conseguir o bump.",
+          "Shidda apertava a mão dele: — Aí, estamos juntos nessa. Não precisa carregar isso sozinho. O céu havia mudado drasticamente, nada climático, e Trakam levantou causando tremor no chão ao redor."
         ],
         "choices": [
           [
-            "A mão segurada",
-            "Fixar no gesto de Shidda.",
-            "A mão segurada diz tudo: Trakam tem um parceiro de novo."
+            "Recusar a ajuda",
+            "Carregar sozinho mesmo.",
+            "Esse não é o caminho do livro. No cânone, ouvir que não está sozinho — juntos nessa, sem carregar tudo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "O medo do Bump",
-            "Sentir o peso da promessa.",
-            "Esse não é o caminho do livro. No cânone, a mão segurada diz tudo: Trakam tem um parceiro de novo. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Desistir do Bump ali",
+            "Aceitar o fracasso.",
+            "Esse não é o caminho do livro. No cânone, ouvir que não está sozinho — juntos nessa, sem carregar tudo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "O skate de pedra",
-            "Admirar o improviso de Shidda.",
-            "Esse não é o caminho do livro. No cânone, a mão segurada diz tudo: Trakam tem um parceiro de novo. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Ouvir que não está sozinho",
+            "Juntos nessa, sem carregar tudo.",
+            "Shidda apertava a mão dele: — Aí, estamos juntos nessa. Não precisa carregar isso sozinho. O céu havia mudado drasticamente, nada climático, e Trakam levantou causando tremor no chão ao redor."
+          ]
+        ],
+        "correct": 2
+      },
+      {
+        "tag": "CAPÍTULO 20 · NEVER LANDS",
+        "kicker": "EU PERDI TUDO",
+        "heading": "Eu perdi tudo",
+        "objective": "Eu perdi tudo",
+        "objectiveCopy": "— Você não tem nada a perder. Agora eu... eu perdi tudo. Lágrimas caíram, uma depois duas. Trakam caiu de joelhos, rosto encharcado: — Eu não consegui salvar ninguém. A minha inuti",
+        "home": "Never Lands",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Never Lands",
+        "art": "scene-smoke",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "— Você não tem nada a perder. Agora eu... eu perdi tudo. Lágrimas caíram, uma depois duas. Trakam caiu de joelhos, rosto encharcado: — Eu não consegui salvar ninguém. A minha inutilidade me machuca.",
+          "Socava o chão sem parar, montanha tremendo, pedrinhas caindo: — Tudo isso por causa daquele velho. Eu nunca devia ter ido atrás desse bump. Um pedaço do dedo voou e ele nem percebeu, mas Shidda sim: — Para com isso, Trakam, você está se machucando!"
+        ],
+        "choices": [
+          [
+            "Socar o chão em lágrimas",
+            "Inutilidade, culpa e o dedo perdido.",
+            "Socava o chão sem parar, montanha tremendo, pedrinhas caindo: — Tudo isso por causa daquele velho. Eu nunca devia ter ido atrás desse bump. Um pedaço do dedo voou e ele nem percebeu, mas Shidda sim: — Para com isso, Trakam, você está se machucando!"
+          ],
+          [
+            "Aceitar a perda calmo",
+            "Respirar e seguir.",
+            "Esse não é o caminho do livro. No cânone, socar o chão em lágrimas — inutilidade, culpa e o dedo perdido. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Culpar Shidda",
+            "Descontar no companheiro.",
+            "Esse não é o caminho do livro. No cânone, socar o chão em lágrimas — inutilidade, culpa e o dedo perdido. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 0
       },
       {
-        "tag": "NEVER LANDS · CÉU",
-        "kicker": "O TREMOR",
-        "heading": "O céu muda de forma",
-        "objective": "Levantar-se",
-        "objectiveCopy": "O céu muda de um jeito que não é clima, e Trakam se levanta causando um tremor.",
+        "tag": "CAPÍTULO 20 · NEVER LANDS",
+        "kicker": "OLHA PRA MIM",
+        "heading": "Olha pra mim",
+        "objective": "Olha pra mim",
+        "objectiveCopy": "Um empurrão: — Você não me entende! Não se aproxime! O olho vermelho brilhava como neon: — Você com certeza só tá comigo pela minha força. — Você não sabe o que diz.",
         "home": "Never Lands",
-        "group": "Trakam e Shidda",
-        "condition": "Ferido · se levantando",
-        "art": "scene-smoke",
-        "prompt": "Como fechar o capítulo diante do céu que muda?",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Never Lands",
+        "art": "scene-broken",
+        "prompt": "O que acontece a seguir, no cânone?",
         "text": [
-          "Então o céu mudou de forma — de um jeito que não parecia climático, como se algo acima tivesse decidido intervir na cena.",
-          "Trakam, ferido, de sangue azul nos olhos, se levantou. E o chão tremeu com ele.",
-          "O capítulo termina ali: o porkidio de pé diante de um céu errado, com Shidda ao lado e a promessa ainda por cumprir."
+          "Um empurrão: — Você não me entende! Não se aproxime! O olho vermelho brilhava como neon: — Você com certeza só tá comigo pela minha força. — Você não sabe o que diz.",
+          "O grito saiu estranho, voz sombria, brilho dos olhos diferente, corpo escapando do normal. Shidda virou as costas e Trakam gritou: — OLHA PRA MIM! O corpo duplicava de tamanho e as roupas rasgavam: — VOCÊ ACHA QUE EU ESCOLHI ISSO!? Shidda, calmo: — Nossas escolhas não definem nosso destino. Os cabelos dele esquentaram e o poder veio à tona: — Me escuta, Trakam, isso não precisa virar uma briga."
         ],
         "choices": [
           [
-            "Olhar o céu",
-            "Encarar a forma que não é clima.",
-            "Esse não é o caminho do livro. No cânone, trakam de pé, causando tremor. A força dele responde a algo maior. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Acalmar-se com as palavras",
+            "Voltar ao normal.",
+            "Esse não é o caminho do livro. No cânone, transformar-se diante de Shidda — corpo duplica, roupas rasgam. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ],
           [
-            "Olhar Trakam de pé",
-            "Ver o ferido se levantar.",
-            "Trakam de pé, causando tremor. A força dele responde a algo maior."
+            "Transformar-se diante de Shidda",
+            "Corpo duplica, roupas rasgam.",
+            "O grito saiu estranho, voz sombria, brilho dos olhos diferente, corpo escapando do normal. Shidda virou as costas e Trakam gritou: — OLHA PRA MIM! O corpo duplicava de tamanho e as roupas rasgavam: — VOCÊ ACHA QUE EU ESCOLHI ISSO!? Shidda, calmo: — Nossas escolhas não definem nosso destino. Os cabelos dele esquentaram e o poder veio à tona: — Me escuta, Trakam, isso não precisa virar uma briga."
           ],
           [
-            "Olhar Shidda",
-            "Ver quem fica ao lado dele.",
-            "Esse não é o caminho do livro. No cânone, trakam de pé, causando tremor. A força dele responde a algo maior. Escolher isto abriria um desvio da história — um final alternativo futuro —, então a rota canônica não avança por aqui."
+            "Fugir de Shidda",
+            "Correr montanha abaixo.",
+            "Esse não é o caminho do livro. No cânone, transformar-se diante de Shidda — corpo duplica, roupas rasgam. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 1
+      },
+      {
+        "tag": "CAPÍTULO 20 · NEVER LANDS",
+        "kicker": "JÁ É UMA BRIGA",
+        "heading": "Já é uma briga",
+        "objective": "Já é uma briga",
+        "objectiveCopy": "Trakam arrancou um pedaço das paredes: — Já é uma briga, Shidda. Você estava me guiando todo esse tempo. O pedregulho voou: — Nem você sabe pra onde está indo! A pedra quebrou e qu",
+        "home": "Never Lands",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Never Lands",
+        "art": "scene-fog",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Trakam arrancou um pedaço das paredes: — Já é uma briga, Shidda. Você estava me guiando todo esse tempo. O pedregulho voou: — Nem você sabe pra onde está indo! A pedra quebrou e queimou antes de atingir Shidda, virando cinzas no calor das chamas do cabelo dele: — Tenta se acalmar!",
+          "Trakam esmurrava a parede gritando se Shidda pelo menos sabia para onde ia. Algo estranho: ele não se machucava, e o pedaço do dedo lançado simplesmente se recuperou. Fez um buraco com terra sobre a cabeça e arrancou esse pedaço da parede."
+        ],
+        "choices": [
+          [
+            "Parar a briga",
+            "Ouvir Shidda.",
+            "Esse não é o caminho do livro. No cânone, arrancar a parede — dedo regenerado, força sem ferida. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Pedir desculpas",
+            "Reconhecer o descontrole.",
+            "Esse não é o caminho do livro. No cânone, arrancar a parede — dedo regenerado, força sem ferida. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Arrancar a parede",
+            "Dedo regenerado, força sem ferida.",
+            "Trakam esmurrava a parede gritando se Shidda pelo menos sabia para onde ia. Algo estranho: ele não se machucava, e o pedaço do dedo lançado simplesmente se recuperou. Fez um buraco com terra sobre a cabeça e arrancou esse pedaço da parede."
+          ]
+        ],
+        "correct": 2
+      },
+      {
+        "tag": "CAPÍTULO 20 · NEVER LANDS",
+        "kicker": "MONSTRO QUE TE INFECTOU",
+        "heading": "Monstro que te infectou",
+        "objective": "Monstro que te infectou",
+        "objectiveCopy": "— Ou você sai ou eu vou te machucar, Shidda. Voz forte e ardente, garganta queimada. Shidda se aproximou: — Então faça. Se torne o monstro que te infectou. A frase parecia provocaç",
+        "home": "Never Lands",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Never Lands",
+        "art": "bridge-scene",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "— Ou você sai ou eu vou te machucar, Shidda. Voz forte e ardente, garganta queimada. Shidda se aproximou: — Então faça. Se torne o monstro que te infectou. A frase parecia provocação, mas tinha sentimentos e lembranças.",
+          "— Você que pediu. Trakam jogou o pedaço de teto imenso e a força fez o fogo não ter efeito; a pedra se dividiu em dois, cheiro de queimado subindo. — Aí, cuidado, man, quase me acertou.",
+          "Irritado, avançou tentando cabecear Shidda com as presas: — Queima isso agora! O peso da corrida causava terremotos e grandes pedras se locomoviam pela montanha."
+        ],
+        "choices": [
+          [
+            "Atacar Shidda transformado",
+            "Pedra imensa, presas e terremotos.",
+            "Irritado, avançou tentando cabecear Shidda com as presas: — Queima isso agora! O peso da corrida causava terremotos e grandes pedras se locomoviam pela montanha."
+          ],
+          [
+            "Recuar da provocação",
+            "Não virar o monstro.",
+            "Esse não é o caminho do livro. No cânone, atacar Shidda transformado — pedra imensa, presas e terremotos. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Abraçar Shidda",
+            "Chorar no ombro dele.",
+            "Esse não é o caminho do livro. No cânone, atacar Shidda transformado — pedra imensa, presas e terremotos. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 0
+      },
+      {
+        "tag": "CAPÍTULO 20 · NEVER LANDS",
+        "kicker": "FOGO VIRA ÁGUA",
+        "heading": "Fogo vira água",
+        "objective": "Fogo vira água",
+        "objectiveCopy": "Shidda não atacou de forma fatal: lançou para cima uma enorme bola de fogo. — Eu falei, Trakam: não quero brigar com você. Por favor, para. A vegetação próxima torrava e os cabelos",
+        "home": "Never Lands",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Never Lands",
+        "art": "scene-river",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Shidda não atacou de forma fatal: lançou para cima uma enorme bola de fogo. — Eu falei, Trakam: não quero brigar com você. Por favor, para. A vegetação próxima torrava e os cabelos dele perdiam força, o fogo das mãos falhando.",
+          "— Como? Você não tá do meu lado. Trakam pulou: — Eu não vou deixar você usar esse poder contra mim. Shidda, fraco e quase sem poder, sorriu e estalou os dedos: toda a bola de fogo se tornou água e ele ficou inconsciente no chão.",
+          "A água cobriu a lateral e subia rápido, como chuva de baldes. Trakam, no ar, assustado: — Não era pra mim. Acalmou-se, o tamanho normal voltou e restaram cicatrizes de queimadura."
+        ],
+        "choices": [
+          [
+            "Shidda queima Trakam",
+            "Usar a bola de fogo nele.",
+            "Esse não é o caminho do livro. No cânone, shidda transforma fogo em água — apaga inconsciente; Trakam volta ao normal. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Shidda transforma fogo em água",
+            "Apaga inconsciente; Trakam volta ao normal.",
+            "A água cobriu a lateral e subia rápido, como chuva de baldes. Trakam, no ar, assustado: — Não era pra mim. Acalmou-se, o tamanho normal voltou e restaram cicatrizes de queimadura."
+          ],
+          [
+            "Trakam vence a briga",
+            "Derrubar Shidda à força.",
+            "Esse não é o caminho do livro. No cânone, shidda transforma fogo em água — apaga inconsciente; Trakam volta ao normal. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 1
+      },
+      {
+        "tag": "CAPÍTULO 20 · NEVER LANDS",
+        "kicker": "NÃO ME DEIXA SOZINHO",
+        "heading": "Não me deixa sozinho",
+        "objective": "Não me deixa sozinho",
+        "objectiveCopy": "Ao aterrissar na água, a visão era outra: enorme rio e terras à frente. Trakam tentava se manter acima da água, mas nunca lhe ensinaram a nadar. Um corpo flutuava perto: Shidda. El",
+        "home": "Never Lands",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Never Lands",
+        "art": "scene-smoke",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Ao aterrissar na água, a visão era outra: enorme rio e terras à frente. Trakam tentava se manter acima da água, mas nunca lhe ensinaram a nadar. Um corpo flutuava perto: Shidda. Ele o segurou e usou como boia.",
+          "Os ventos levaram os dois a uma ponta onde parte da água havia congelado. Trakam colocou Shidda no gelo e tentou subir; o gelo quebrou, Shidda acordou assustado: — Para, Trakam. Isso não é pra vo... Silêncio: apagou de novo.",
+          "Situação precária, sem conseguir sair da água, dentes batendo, usando o corpo desacordado de Shidda para se aquecer, lágrimas embaçando a vista: — Shidda, acorda, mano, não me deixa sozinho. Apertou Shidda contra o peito. Então sentiu algo passar atrás dele. Trakam congelou. Uma voz desconhecida disse: — Então é você."
+        ],
+        "choices": [
+          [
+            "Ouvir a voz desconhecida",
+            "No gelo, abraçado a Shidda.",
+            "Situação precária, sem conseguir sair da água, dentes batendo, usando o corpo desacordado de Shidda para se aquecer, lágrimas embaçando a vista: — Shidda, acorda, mano, não me deixa sozinho. Apertou Shidda contra o peito. Então sentiu algo passar atrás dele. Trakam congelou. Uma voz desconhecida disse: — Então é você."
+          ],
+          [
+            "Nadar até a margem",
+            "Sair da água sozinho.",
+            "Esse não é o caminho do livro. No cânone, ouvir a voz desconhecida — no gelo, abraçado a Shidda. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Largar Shidda",
+            "Salvar só a si mesmo.",
+            "Esse não é o caminho do livro. No cânone, ouvir a voz desconhecida — no gelo, abraçado a Shidda. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  {
+    "id": "cap21",
+    "label": "CAPÍTULO 21",
+    "title": "CORES FRIAS",
+    "age": "16 anos",
+    "place": "Águas congeladas",
+    "scenes": [
+      {
+        "tag": "CAPÍTULO 21 · ÁGUAS CONGELADAS",
+        "kicker": "O SOBREVIVENTE",
+        "heading": "O sobrevivente",
+        "objective": "O sobrevivente",
+        "objectiveCopy": "O vento atravessava a superfície congelada, arrastando partículas de neve sobre as águas. Ao longe, uma figura pairava e deslizava sem tocar o gelo, pés com propulsores mantendo o ",
+        "home": "Águas congeladas",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Águas congeladas",
+        "art": "bridge-scene",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "O vento atravessava a superfície congelada, arrastando partículas de neve sobre as águas. Ao longe, uma figura pairava e deslizava sem tocar o gelo, pés com propulsores mantendo o corpo suspenso: — Você é o sobrevivente.",
+          "Pele pálida refletindo no gelo, máscara numa das mãos, rosto oculto fora do alcance da visão. Trakam não reagiu, só observou. — Você quebrou essa máscara, se lembra? Você acha que a violência resolve alguma coisa? Trakam continuava em silêncio, inquieto com aquela silhueta familiar."
+        ],
+        "choices": [
+          [
+            "Responder na hora",
+            "Explicar a máscara quebrada.",
+            "Esse não é o caminho do livro. No cânone, ouvir a figura sobre a máscara — violência resolve alguma coisa? Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Atacar a figura",
+            "Avançar no gelo.",
+            "Esse não é o caminho do livro. No cânone, ouvir a figura sobre a máscara — violência resolve alguma coisa? Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Ouvir a figura sobre a máscara",
+            "Violência resolve alguma coisa?",
+            "Pele pálida refletindo no gelo, máscara numa das mãos, rosto oculto fora do alcance da visão. Trakam não reagiu, só observou. — Você quebrou essa máscara, se lembra? Você acha que a violência resolve alguma coisa? Trakam continuava em silêncio, inquieto com aquela silhueta familiar."
+          ]
+        ],
+        "correct": 2
+      },
+      {
+        "tag": "CAPÍTULO 21 · ÁGUAS CONGELADAS",
+        "kicker": "DORMINDO EM PÉ",
+        "heading": "Dormindo em pé",
+        "objective": "Dormindo em pé",
+        "objectiveCopy": "— A violência... hum. O corpo amoleceu, o pescoço abaixou, a máscara fixa nas mãos, palavras sem sair: ele estava dormindo em pé, aproximando-se devagar quase como um jabuti.",
+        "home": "Águas congeladas",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Águas congeladas",
+        "art": "scene-river",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "— A violência... hum. O corpo amoleceu, o pescoço abaixou, a máscara fixa nas mãos, palavras sem sair: ele estava dormindo em pé, aproximando-se devagar quase como um jabuti.",
+          "Trakam se inquietou: esse cara eu já vi antes. — Não se aproxima! O homem pulou assustado, perdeu o equilíbrio e parte do gelo perto de Trakam derreteu pela energia. — Ele tá dormindo? Ei! A violência? Mais um susto, dessa vez se equilibrando: — Que?",
+          "Trakam inclinou a cabeça: — Não me diz que você é aquele cyberlander falso."
+        ],
+        "choices": [
+          [
+            "Reconhecer o cyberlander falso",
+            "Sono em pé, sustos e gelo derretendo.",
+            "Trakam inclinou a cabeça: — Não me diz que você é aquele cyberlander falso."
+          ],
+          [
+            "Aproveitar o sono e fugir",
+            "Remar para longe.",
+            "Esse não é o caminho do livro. No cânone, reconhecer o cyberlander falso — sono em pé, sustos e gelo derretendo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Acordar o homem",
+            "Chamar pelo nome.",
+            "Esse não é o caminho do livro. No cânone, reconhecer o cyberlander falso — sono em pé, sustos e gelo derretendo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 0
+      },
+      {
+        "tag": "CAPÍTULO 21 · ÁGUAS CONGELADAS",
+        "kicker": "MURROS DE LETHARG",
+        "heading": "Murros de Letharg",
+        "objective": "Murros de Letharg",
+        "objectiveCopy": "O corpo sonolento ficou imóvel e, numa fração de segundo, Letharg avançou com o punho no maxilar de Trakam: — O que você fez? Um murro. — Seu porkideo de merda. — Me fala! Outro mu",
+        "home": "Águas congeladas",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Águas congeladas",
+        "art": "scene-smoke",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "O corpo sonolento ficou imóvel e, numa fração de segundo, Letharg avançou com o punho no maxilar de Trakam: — O que você fez? Um murro. — Seu porkideo de merda. — Me fala! Outro murro na garganta, deixando Trakam sem ar e sem palavras.",
+          "A violência não resolve nada — um murro parou no ar. Trakam, respiração voltando: — E quem é você pra me falar de violência? — Apenas alguém que aprendeu com ela.",
+          "Visão turva, só a máscara visível: ele vai me matar. — Shidda, acorda, por favor. Três murros na cabeça em velocidade extrema: — Só me diz por que. O que você fez com ele?"
+        ],
+        "choices": [
+          [
+            "Revide em Letharg",
+            "Lutar de volta no gelo.",
+            "Esse não é o caminho do livro. No cânone, apanhar de Letharg — maxilar, garganta e três murros na cabeça. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Apanhar de Letharg",
+            "Maxilar, garganta e três murros na cabeça.",
+            "Visão turva, só a máscara visível: ele vai me matar. — Shidda, acorda, por favor. Três murros na cabeça em velocidade extrema: — Só me diz por que. O que você fez com ele?"
+          ],
+          [
+            "Explicar Shidda",
+            "Contar tudo entre murros.",
+            "Esse não é o caminho do livro. No cânone, apanhar de Letharg — maxilar, garganta e três murros na cabeça. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 1
+      },
+      {
+        "tag": "CAPÍTULO 21 · ÁGUAS CONGELADAS",
+        "kicker": "SHIDDA, O EXILADO",
+        "heading": "Shidda, o exilado",
+        "objective": "Shidda, o exilado",
+        "objectiveCopy": "Shidda acordou com o impacto dos socos, mas Trakam já não conseguia abrir a boca: — Ah, merda, o que tá acontecendo aqui? Por que o Trakam tá em cima de mim? E quem é você, maluco?",
+        "home": "Águas congeladas",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Águas congeladas",
+        "art": "scene-broken",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Shidda acordou com o impacto dos socos, mas Trakam já não conseguia abrir a boca: — Ah, merda, o que tá acontecendo aqui? Por que o Trakam tá em cima de mim? E quem é você, maluco?",
+          "O homem ficou inquieto: — Eu sou Letharg. E você, da trancinha? Shidda tentou se levantar, peso de Trakam impedindo: — Sou Shidda, o exilado. Conhece não? Olhando direto o rosto de Letharg: olhos vazios, pupila quase inexistente, olheiras estranhamente naturais.",
+          "— Exilado? Letharg amoleceu de novo, punhos abaixaram e a máscara caiu em cima de Trakam, olhos abertos e propulsores afastando-o. — Será que esse cara dormiu? Aí, Trakam, tá acordado, mano? Só saiu um som, e o sangue azul escorreu."
+        ],
+        "choices": [
+          [
+            "Apresentar-se como exilado",
+            "A palavra apaga Letharg de novo.",
+            "— Exilado? Letharg amoleceu de novo, punhos abaixaram e a máscara caiu em cima de Trakam, olhos abertos e propulsores afastando-o. — Será que esse cara dormiu? Aí, Trakam, tá acordado, mano? Só saiu um som, e o sangue azul escorreu."
+          ],
+          [
+            "Esconder quem é",
+            "Não dizer o nome.",
+            "Esse não é o caminho do livro. No cânone, apresentar-se como exilado — a palavra apaga Letharg de novo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Atacar Letharg acordado",
+            "Aproveitar a apresentação.",
+            "Esse não é o caminho do livro. No cânone, apresentar-se como exilado — a palavra apaga Letharg de novo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ]
+        ],
+        "correct": 0
+      },
+      {
+        "tag": "CAPÍTULO 21 · ÁGUAS CONGELADAS",
+        "kicker": "FUMAÇA COMO COBERTURA",
+        "heading": "Fumaça como cobertura",
+        "objective": "Fumaça como cobertura",
+        "objectiveCopy": "Shidda tentou ativar o fogo, mas ao encostar na água tudo virava fumaça. Vou ter que improvisar: continuou gerando fumaça enquanto falava com Trakam, sussurrando quem era aquele Le",
+        "home": "Águas congeladas",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Águas congeladas",
+        "art": "scene-fog",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Shidda tentou ativar o fogo, mas ao encostar na água tudo virava fumaça. Vou ter que improvisar: continuou gerando fumaça enquanto falava com Trakam, sussurrando quem era aquele Letharg. Da boca de Trakam só saía sangue.",
+          "— Trakam, me escuta: a gente só tem uma chance. Eu preciso que você reme com os braços. Trakam assentiu tentando sorrir, mas o sangue impediu. Ganharam distância do gelo e de Letharg. — Merda, eu não sei pra onde a gente tá indo. Eu só queria entender o que tá acontecendo aqui."
+        ],
+        "choices": [
+          [
+            "Ficar e lutar",
+            "Enfrentar Letharg na água.",
+            "Esse não é o caminho do livro. No cânone, remar sob a fumaça — uma chance: braços de Trakam, cobertura de Shidda. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Gritar por socorro",
+            "Chamar quem estiver perto.",
+            "Esse não é o caminho do livro. No cânone, remar sob a fumaça — uma chance: braços de Trakam, cobertura de Shidda. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Remar sob a fumaça",
+            "Uma chance: braços de Trakam, cobertura de Shidda.",
+            "— Trakam, me escuta: a gente só tem uma chance. Eu preciso que você reme com os braços. Trakam assentiu tentando sorrir, mas o sangue impediu. Ganharam distância do gelo e de Letharg. — Merda, eu não sei pra onde a gente tá indo. Eu só queria entender o que tá acontecendo aqui."
+          ]
+        ],
+        "correct": 2
+      },
+      {
+        "tag": "CAPÍTULO 21 · ÁGUAS CONGELADAS",
+        "kicker": "LUZ VERDE",
+        "heading": "Luz verde",
+        "objective": "Luz verde",
+        "objectiveCopy": "Horas se passaram, Trakam cada vez mais fraco, sangue deixando rastros na água, sem saída nem lugar seguro. A fraqueza tomou conta e a capacidade de remar desapareceu. Ele tentou f",
+        "home": "Águas congeladas",
+        "group": "Jornada de Ino",
+        "condition": "16 anos · Águas congeladas",
+        "art": "bridge-scene",
+        "prompt": "O que acontece a seguir, no cânone?",
+        "text": [
+          "Horas se passaram, Trakam cada vez mais fraco, sangue deixando rastros na água, sem saída nem lugar seguro. A fraqueza tomou conta e a capacidade de remar desapareceu. Ele tentou falar e Shidda cortou: — Não fica falando, você não tá em condições.",
+          "Shidda olhou o horizonte: só água e montanhas distorcidas. — A gente não pode morrer aqui. Não dessa maneira. Nó na garganta, chuva começando, lágrimas caindo do rosto de Trakam — enquanto uma luz verde se destacava entre a fumaça e o sangue azul da água."
+        ],
+        "choices": [
+          [
+            "Desistir de remar",
+            "Deixar a água levar.",
+            "Esse não é o caminho do livro. No cânone, ver a luz verde — entre fumaça, chuva e sangue azul. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+          ],
+          [
+            "Ver a luz verde",
+            "Entre fumaça, chuva e sangue azul.",
+            "Shidda olhou o horizonte: só água e montanhas distorcidas. — A gente não pode morrer aqui. Não dessa maneira. Nó na garganta, chuva começando, lágrimas caindo do rosto de Trakam — enquanto uma luz verde se destacava entre a fumaça e o sangue azul da água."
+          ],
+          [
+            "Voltar ao gelo",
+            "Procurar Letharg de novo.",
+            "Esse não é o caminho do livro. No cânone, ver a luz verde — entre fumaça, chuva e sangue azul. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
           ]
         ],
         "correct": 1
