@@ -19,7 +19,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "0–14 anos · Riwonda",
         "art": "scene-fog",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Ino nasceu quase humano, mas sem nariz — o primeiro nascimento sem nariz registrado em Riwonda. A própria família o abandonou.",
           "Com alguns dias, o nariz humano se regenerou. Era parte de um experimento cruel: DNA humano misturado com DNA porkidio, raça de porcos mutantes criada em laboratório, sem inteligência, só deformações."
@@ -28,7 +28,7 @@ window.CAMPAIGN = [
           [
             "Ser acolhido pela família",
             "Crescer com lar e nome dado com carinho.",
-            "Esse não é o caminho do livro. No cânone, sobreviver ao experimento — o nariz regenera — e uma semana depois vira focinho suíno. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Sobreviver ao experimento",
@@ -38,7 +38,7 @@ window.CAMPAIGN = [
           [
             "Nascer como os outros",
             "Rosto comum, infância comum.",
-            "Esse não é o caminho do livro. No cânone, sobreviver ao experimento — o nariz regenera — e uma semana depois vira focinho suíno. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 1
@@ -53,7 +53,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "0–14 anos · Riwonda",
         "art": "bridge-scene",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Uma semana depois, o DNA porkidio sofreu mutação tardia e a carne do rosto se moldou em focinho suíno. Ino virou anomalia viva, sem pertencer a nenhum mundo.",
           "O cérebro dele se desenvolvia rápido demais: conexões neurais aceleradas. Enquanto outros bebês mal compreendiam o mundo, Ino já percebia olhares de repulsa, vozes sussurradas e portas se fechando. Não entendia tudo — mas entendia o suficiente."
@@ -67,12 +67,12 @@ window.CAMPAIGN = [
           [
             "Ficar no laboratório",
             "Crescer como cobaia observada.",
-            "Esse não é o caminho do livro. No cânone, fugir ainda bebê — achar a saída aberta do laboratório onde foi abandonado. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Esperar alguém voltar",
             "Acreditar que a família retorna.",
-            "Esse não é o caminho do livro. No cânone, fugir ainda bebê — achar a saída aberta do laboratório onde foi abandonado. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -87,7 +87,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "0–14 anos · Riwonda",
         "art": "scene-river",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Ino nunca teve amigos. Cresceu comendo lixo e furtando o que podia, roubando dos porkidios sem ser visto, sobrevivendo nas sombras da cidade.",
           "Era julgado pelos humanos por carregar sangue porkidio e rejeitado pelos porkidios por parecer humano demais. Desde cedo aprendeu: não havia lugar onde coubesse inteiro."
@@ -96,12 +96,12 @@ window.CAMPAIGN = [
           [
             "Pedir ajuda aos humanos",
             "Confiar em quem o julga.",
-            "Esse não é o caminho do livro. No cânone, sobreviver nas sombras — furtar, comer lixo, não ser visto. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Viver entre os porkidios",
             "Confiar em quem o rejeita.",
-            "Esse não é o caminho do livro. No cânone, sobreviver nas sombras — furtar, comer lixo, não ser visto. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Sobreviver nas sombras",
@@ -121,7 +121,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "0–14 anos · Riwonda",
         "art": "scene-smoke",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Aos 14 anos, Ino já sabia que jamais seria aceito. Foi então que o céu se abriu para o horror: luzes verdes e azuis rasgaram a noite, explosões ecoaram, toxinas se espalharam e espécies viraram híbridos aberrantes.",
           "Em meio ao caos, ele sentiu algo impossível de ignorar — como se o próprio céu estivesse observando. Um peso silencioso, uma presença invisível gravada na mente: nada naquele mundo seria igual outra vez."
@@ -135,12 +135,12 @@ window.CAMPAIGN = [
           [
             "Ignorar o céu",
             "Tratar como só mais uma explosão.",
-            "Esse não é o caminho do livro. No cânone, sentir o céu observando — a presença invisível marca Ino para sempre. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Fugir de Riwonda",
             "Deixar a cidade naquela noite.",
-            "Esse não é o caminho do livro. No cânone, sentir o céu observando — a presença invisível marca Ino para sempre. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -164,7 +164,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Riwonda",
         "art": "bridge-scene",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Após a segunda guerra alienígena, Ino atingiu a maioridade em Riwonda: dezesseis anos, no ano R2000. Decidiu passar por cirurgia para deixar o nariz mais humano.",
           "Desejando pertencer a algo, resolveu se mudar."
@@ -173,7 +173,7 @@ window.CAMPAIGN = [
           [
             "Esconder o focinho para sempre",
             "Nunca sair de casa.",
-            "Esse não é o caminho do livro. No cânone, operar o nariz e se mudar — tentar pertencer a algum lugar. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Operar o nariz e se mudar",
@@ -183,7 +183,7 @@ window.CAMPAIGN = [
           [
             "Aceitar ser anomalia",
             "Não mudar nada.",
-            "Esse não é o caminho do livro. No cânone, operar o nariz e se mudar — tentar pertencer a algum lugar. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 1
@@ -198,7 +198,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Riwonda",
         "art": "scene-river",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Algum tempo depois, recebeu a convocação de um combatente de Cybergrad: lutar ao lado do exército rival contra a própria cidade. Em troca, cargo de capitão e salário vantajoso.",
           "Ino recusou. O medo de como Riwonda se transformara apertava o peito, e algo sussurrava que aceitar seria errado. Recusar, porém, não o protegeria: algo continuava observando sua trajetória, causando calafrios na espinha."
@@ -212,12 +212,12 @@ window.CAMPAIGN = [
           [
             "Pedir mais tempo",
             "Adiar a decisão.",
-            "Esse não é o caminho do livro. No cânone, recusar a convocação — não lutar contra a própria cidade. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "ACEITAR",
             "placeholder trigger",
-            "Esse não é o caminho do livro. No cânone, recusar a convocação — não lutar contra a própria cidade. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -232,7 +232,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Riwonda",
         "art": "scene-smoke",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Ino precisava de emprego. Foi ao centro: animais modificados que voavam, rastejavam e até falavam, ajudando na mobilidade; prédios orgânicos como árvores gigantes; pássaros mutantes mestiços, herança de uma explosão esquecida no centro de pesquisas.",
           "No Shopping Plant Center vendiam defesa, alimentação e magia — mas os preços não eram para o povo pobre. Na infância e adolescência, Ino roubara para sobreviver, por necessidade."
@@ -241,12 +241,12 @@ window.CAMPAIGN = [
           [
             "Roubar comida",
             "Voltar ao que fazia criança.",
-            "Esse não é o caminho do livro. No cânone, procurar emprego no shopping — entrar e pedir trabalho. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Voltar pra ponte",
             "Desistir por hoje.",
-            "Esse não é o caminho do livro. No cânone, procurar emprego no shopping — entrar e pedir trabalho. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Procurar emprego no shopping",
@@ -266,7 +266,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Riwonda",
         "art": "scene-broken",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Numa loja de frutas mutantes, Ino se assustou: uma fruta custava o equivalente a uma casa inteira. Depois da guerra, quase toda a comida ficou radioativa; escassez e corrupção fizeram os preços dispararem. Curiosamente, moradia continuava barata.",
           "Ele esperou horas pelo gerente. Então uma sombra imensa se projetou na porta: grande como três Inos empilhados, espessura de tronco antigo."
@@ -280,12 +280,12 @@ window.CAMPAIGN = [
           [
             "Comprar a fruta",
             "Pagar o preço de uma casa.",
-            "Esse não é o caminho do livro. No cânone, esperar o gerente — aguentar horas pela chance de emprego. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Sair sem falar com ninguém",
             "Ir embora antes do gerente.",
-            "Esse não é o caminho do livro. No cânone, esperar o gerente — aguentar horas pela chance de emprego. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -300,7 +300,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Riwonda",
         "art": "scene-fog",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "O gerente surgiu: largo e alto demais, passos que faziam o chão vibrar, olhos pequenos avaliando Ino sem curiosidade. Chamou-o de criatura imunda e disse que ele sequer podia ser chamado de humano.",
           "Ino conteve a raiva e se ajoelhou, cabeça no chão, oferecendo-se como servo por algumas moedas. O gerente mandou sair — sua aparência assustaria os clientes — e seguranças de patente baixa, com lanças e escudos, ordenaram: por bem ou por mal."
@@ -309,7 +309,7 @@ window.CAMPAIGN = [
           [
             "Rebater o gerente",
             "Responder à altura.",
-            "Esse não é o caminho do livro. No cânone, ajoelhar e implorar — oferecer-se como servo por moedas. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Ajoelhar e implorar",
@@ -319,7 +319,7 @@ window.CAMPAIGN = [
           [
             "Atacar os seguranças",
             "Lutar contra lanças e escudos.",
-            "Esse não é o caminho do livro. No cânone, ajoelhar e implorar — oferecer-se como servo por moedas. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 1
@@ -334,7 +334,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Riwonda",
         "art": "bridge-scene",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Ino caminhou até a Ponte das Luzes, caminho que os pés conheciam melhor que a mente. Para os outros era travessia; para ele, permanência — o único lugar que não o julgava. Ali dormia, brincava entre pilares e escondia o pouco alimento que conseguia.",
           "Fazia cinco dias que não comia. O aniversário de dezessete se aproximava. Olhando o buraco no centro da ponte, imaginava consertá-la, ter trabalho, comida, amigos, um nome. Ao cair no sono, sonhava ser feliz. Quando acordasse, a ponte ainda estaria ali. O mundo, não."
@@ -348,12 +348,12 @@ window.CAMPAIGN = [
           [
             "Dormir na rua do centro",
             "Perto das vitrines cheias.",
-            "Esse não é o caminho do livro. No cânone, dormir na ponte e sonhar — trabalho, comida, amigos, um nome. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Voltar ao shopping à noite",
             "Tentar de novo com o gerente.",
-            "Esse não é o caminho do livro. No cânone, dormir na ponte e sonhar — trabalho, comida, amigos, um nome. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -377,7 +377,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Ponte das Luzes",
         "art": "scene-river",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Acima da ponte, a madeira estremeceu. Ino acordou assustado: duas figuras lutavam por um pedaço de pão, cascos contra a madeira, sangue azul-escuro pintando a ponte.",
           "Eram porkideos: porcos que aprenderam a andar, falar e pensar como homens. O maior, de presas curvas amareladas; o menor, de nariz parecido com o de Ino."
@@ -391,12 +391,12 @@ window.CAMPAIGN = [
           [
             "Pegar o pão e correr",
             "Aproveitar a briga.",
-            "Esse não é o caminho do livro. No cânone, observar os dois porkideos — entender quem são antes de agir. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Fugir da ponte",
             "Não se meter.",
-            "Esse não é o caminho do livro. No cânone, observar os dois porkideos — entender quem são antes de agir. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -411,7 +411,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Ponte das Luzes",
         "art": "scene-smoke",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "— Eu avisei, Sairon. Eu peguei primeiro. — Mentira, Trakam. Você só é maior. Não é mais rápido.",
           "— Eu sou o mais velho. — E daí? Mamãe disse que força não é tudo. — Mamãe também disse que a gente não pode passar fome.",
@@ -421,7 +421,7 @@ window.CAMPAIGN = [
           [
             "Avançar mesmo assim",
             "Testar a ameaça.",
-            "Esse não é o caminho do livro. No cânone, permanecer imóvel — não dar o passo que Trakam proibiu. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Permanecer imóvel",
@@ -431,7 +431,7 @@ window.CAMPAIGN = [
           [
             "Gritar com os dois",
             "Mandar pararem.",
-            "Esse não é o caminho do livro. No cânone, permanecer imóvel — não dar o passo que Trakam proibiu. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 1
@@ -446,7 +446,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Ponte das Luzes",
         "art": "scene-broken",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "— Você é grande, Trakam... mas não é dois. Ou divide, ou eu tomo. Sairon avançou, o soco atingiu o estômago do irmão e a briga se espalhou pela ponte.",
           "— Não se mete! Isso é entre eu e meu irmão! A palavra ecoou na mente de Ino: meu irmão. Então a madeira cedeu: com um empurrão brusco, Trakam lançou Sairon para trás. A ponte quebrou."
@@ -455,12 +455,12 @@ window.CAMPAIGN = [
           [
             "FICAR",
             "placeholder trigger",
-            "Esse não é o caminho do livro. No cânone, ficar e ver a ponte quebrar — o lar de Ino ruindo diante dele. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Pular no rio",
             "Sair dali nadando.",
-            "Esse não é o caminho do livro. No cânone, ficar e ver a ponte quebrar — o lar de Ino ruindo diante dele. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Ficar e ver a ponte quebrar",
@@ -480,7 +480,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Ponte das Luzes",
         "art": "scene-fog",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Sairon caiu na água junto com o pão. No último instante, Trakam segurou o braço do irmão e pediu perdão: não foi assim que a mãe os ensinou. — Eu te perdoo... por pegar meu pão.",
           "Ino olhou a bolsa vazia: — Eu... também tenho fome. — Então por que está olhando? — Porque eu morava aqui. Os três ficaram ali, sem pão, sem abrigo, sem solução. Não eram monstros: eram crianças assustadas.",
@@ -495,12 +495,12 @@ window.CAMPAIGN = [
           [
             "Exigir ser o líder",
             "Mandar nos irmãos.",
-            "Esse não é o caminho do livro. No cânone, formar o trio — sem líder, cooperação mútua. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Ir embora sozinho",
             "Recusar a companhia.",
-            "Esse não é o caminho do livro. No cânone, formar o trio — sem líder, cooperação mútua. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -515,7 +515,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Ponte das Luzes",
         "art": "bridge-scene",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Buscando comida, viram no horizonte, do outro lado do rio, uma silhueta entre a névoa. Forte cheiro de enxofre, céu mais escuro, vento de repente congelante.",
           "— A gente vai procurar comida lá — decidiu Trakam por todos. — Desde quando você é o líder? — provocou Ino. — Perdi a votação pra líder? — retrucou Sairon. — Olhem pra mim. Sou o maior, o mais forte e o único capaz de salvar vocês quando algo der errado."
@@ -524,7 +524,7 @@ window.CAMPAIGN = [
           [
             "Ficar na ponte quebrada",
             "Esperar a comida aparecer.",
-            "Esse não é o caminho do livro. No cânone, seguir para a silhueta — atravessar atrás de comida, juntos. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Seguir para a silhueta",
@@ -534,7 +534,7 @@ window.CAMPAIGN = [
           [
             "Voltar ao centro de Riwonda",
             "Tentar o shopping de novo.",
-            "Esse não é o caminho do livro. No cânone, seguir para a silhueta — atravessar atrás de comida, juntos. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 1
@@ -558,7 +558,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Rogharum",
         "art": "scene-smoke",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Ao atravessarem a ponte, a paisagem mudou abruptamente: a estrutura desapareceu como se jamais tivesse existido. À frente, só uma floresta imensa, sem ruínas nem marcas humanas — apenas uma trilha estreita demais para parecer natural.",
           "O clima esfriou de forma antinatural. Então começou a chover. Não água: cubos de gelo densos, angulares, duros como pedra, rasgando a pele ao tocar."
@@ -572,12 +572,12 @@ window.CAMPAIGN = [
           [
             "Voltar pela ponte",
             "Procurar a estrutura que sumiu.",
-            "Esse não é o caminho do livro. No cânone, continuar pela trilha — mesmo sem conhecer o ambiente. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Esperar a chuva passar parado",
             "Ficar exposto aos cubos.",
-            "Esse não é o caminho do livro. No cânone, continuar pela trilha — mesmo sem conhecer o ambiente. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -592,7 +592,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Rogharum",
         "art": "scene-broken",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "A radiação no ar tornava a névoa espessa e instável: sombras onde não havia nada, rostos entre as árvores, sons sem origem. Alucinações.",
           "— E se a estrutura nunca tivesse existido? E se fosse apenas um reflexo criado pela própria névoa? Talvez ali o tempo não obedecesse às mesmas regras, como um domo invisível isolando o território da realidade. Aquela área era importante: talvez o início de tudo, ou o momento em que tudo se quebrou."
@@ -601,12 +601,12 @@ window.CAMPAIGN = [
           [
             "Acreditar em cada rosto",
             "Seguir as sombras da névoa.",
-            "Esse não é o caminho do livro. No cânone, questionar a realidade do lugar — tempo e clima fora das regras. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Separar-se dos irmãos",
             "Explorar sozinho.",
-            "Esse não é o caminho do livro. No cânone, questionar a realidade do lugar — tempo e clima fora das regras. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Questionar a realidade do lugar",
@@ -626,7 +626,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Rogharum",
         "art": "scene-fog",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "O frio ficou insuportável e os três precisavam agir. Trakam cavou com as mãos até sangrar nas rochas — sem teto. Ino moldou paredes de gravetos, barro, vinhas e lama — os cubos despedaçaram tudo.",
           "Sairon empilhou troncos e pedras com precisão de castor e subiu orgulhoso: — Meu abrigo não quebrou! — Tá... mas cadê o abrigo? Ino riu: ele esqueceu que precisava caber dentro."
@@ -640,12 +640,12 @@ window.CAMPAIGN = [
           [
             "Um abrigo só, planejado",
             "Juntar os três métodos.",
-            "Esse não é o caminho do livro. No cânone, cada um tenta seu abrigo — força, inteligência e instinto — todos falham. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Não fazer abrigo",
             "Aguentar o gelo no corpo.",
-            "Esse não é o caminho do livro. No cânone, cada um tenta seu abrigo — força, inteligência e instinto — todos falham. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -660,7 +660,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Rogharum",
         "art": "bridge-scene",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Algo se moveu entre as árvores. O céu escureceu, um estalo cortou o silêncio e um raio rasgou as nuvens, atingindo uma árvore antiga ao lado da ponte. O tronco rachou e tombou sobre a trilha.",
           "No mesmo instante, a chuva de gelo cessou por completo e a sensação de serem observados desapareceu. Mas o tronco era largo, espesso e pesado demais: o retorno havia sido encerrado."
@@ -669,7 +669,7 @@ window.CAMPAIGN = [
           [
             "Escalar o tronco",
             "Tentar passar por cima.",
-            "Esse não é o caminho do livro. No cânone, aceitar que não há volta — o tronco fecha o caminho de retorno. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Aceitar que não há volta",
@@ -679,7 +679,7 @@ window.CAMPAIGN = [
           [
             "Mover o tronco juntos",
             "Empurrar até abrir passagem.",
-            "Esse não é o caminho do livro. No cânone, aceitar que não há volta — o tronco fecha o caminho de retorno. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 1
@@ -694,7 +694,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Rogharum",
         "art": "scene-river",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "À frente, a trilha se dividia em três caminhos: esquerda, direita e um acesso central interditado, com uma placa antiga, coberta de musgo, inclinada como esquecida pelo tempo.",
           "Os símbolos eram rígidos, fragmentados, como rachaduras na madeira. Nenhum dos três conseguiu discernir. Ino limpou o musgo com a manga: os símbolos formavam uma única linha central, como título, assinatura ou aviso. Ele não sabia como — mas soube ler."
@@ -708,12 +708,12 @@ window.CAMPAIGN = [
           [
             "Ignorar a placa",
             "Seguir sem olhar.",
-            "Esse não é o caminho do livro. No cânone, limpar o musgo e ler — ino sabe ler o que ninguém lê. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Quebrar a placa",
             "Destruir o aviso.",
-            "Esse não é o caminho do livro. No cânone, limpar o musgo e ler — ino sabe ler o que ninguém lê. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -737,7 +737,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Rogharum",
         "art": "scene-broken",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Os três começaram a se afastar. Ino caminhou alguns metros à frente e o ar mudou: as árvores pareciam observá-lo. Pela primeira vez desde que entrou ali, teve certeza: Rogharum não estava vazia.",
           "Algo os observava como um grande olho invisível. O som do próprio pé parecia distante, como se não fosse dele. O vento cessou, o frio penetrava ossos, veias e pensamentos, e o silêncio pesava como mão invisível."
@@ -746,7 +746,7 @@ window.CAMPAIGN = [
           [
             "Voltar correndo aos irmãos",
             "Não ficar sozinho ali.",
-            "Esse não é o caminho do livro. No cânone, continuar andando — mesmo sob o olhar invisível. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Continuar andando",
@@ -756,7 +756,7 @@ window.CAMPAIGN = [
           [
             "Gritar para o vazio",
             "Exigir que apareça.",
-            "Esse não é o caminho do livro. No cânone, continuar andando — mesmo sob o olhar invisível. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 1
@@ -771,7 +771,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Rogharum",
         "art": "scene-fog",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "A visão se abriu: a realidade se curvou, o ar girou e uma espiral se abriu no vazio. No centro, um Olho sem pupila — onde deveria haver profundidade, havia reflexo. E no reflexo estava Ino, não como ele era, mas como poderia ser.",
           "Não era olhar curioso: era olhar que media. Flores aos pés pareciam montanhas; árvores colossais viravam gravetos que cabiam entre dois dedos."
@@ -785,12 +785,12 @@ window.CAMPAIGN = [
           [
             "Fechar os olhos",
             "Recusar a visão.",
-            "Esse não é o caminho do livro. No cânone, encarar o Olho — ver o reflexo do que poderia ser. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Atacar a espiral",
             "Tentar destruir o Olho.",
-            "Esse não é o caminho do livro. No cânone, encarar o Olho — ver o reflexo do que poderia ser. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -805,7 +805,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Rogharum",
         "art": "bridge-scene",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Ao redor do Olho flutuavam três triângulos em harmonia: um de luz cálida, quase dourada, serena e expansiva; outro ardendo em tons densos, como sombra que aprendeu a brilhar; o terceiro não reluzia mais nem menos — equilibrava.",
           "Não eram símbolos, eram fundamentos: um expandia, um absorvia, o terceiro media o peso entre os dois. Não lutavam. Sustentavam a escala do mundo, sempre observando, sem intervir."
@@ -814,12 +814,12 @@ window.CAMPAIGN = [
           [
             "Escolher um triângulo",
             "Tomar partido na harmonia.",
-            "Esse não é o caminho do livro. No cânone, compreender os três — expandir, absorver, equilibrar. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Negar o que vê",
             "Chamar de alucinação e sair.",
-            "Esse não é o caminho do livro. No cânone, compreender os três — expandir, absorver, equilibrar. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Compreender os três",
@@ -839,7 +839,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Rogharum",
         "art": "scene-river",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "O triângulo obscuro começou a se expandir, absorvendo luz, espaço e proporção. O do equilíbrio perdeu intensidade. E Ino não foi erguido: ele deixou de ter peso. O mundo desceu, e ele estava a metros do chão, sem força segurando — havia ausência, um ajuste.",
           "Choque mental, náusea, dor de cabeça profunda. Tudo quebrou, o mundo voltou — mas a dor ficou, pequena e latente. A gravidade retornou de uma vez e Ino despencou entre as pedras, mãos trêmulas cravadas na poeira, vozes dos irmãos vindo de muito longe."
@@ -853,12 +853,12 @@ window.CAMPAIGN = [
           [
             "Flutuar para longe",
             "Não voltar ao chão.",
-            "Esse não é o caminho do livro. No cânone, despencar de volta — a gravidade retorna de uma vez. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Controlar a queda",
             "Pousar como herói.",
-            "Esse não é o caminho do livro. No cânone, despencar de volta — a gravidade retorna de uma vez. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -882,7 +882,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Rogharum · caminho central",
         "art": "scene-fog",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Trakam faz?",
         "text": [
           "Trakam seguia pelo caminho central até parar: precisava de recursos. Se Ino perdesse o controle, alguém teria que contê-lo. Arrancou vinhas grossas e entrelaçou com firmeza, moldando uma mochila improvisada.",
           "O trabalho era mecânico, controlado. Melhor focar nas mãos do que pensar no que poderia dar errado. Então o som ecoou: não natural, agoniante, vibrando por dentro como cordas tensionadas."
@@ -891,7 +891,7 @@ window.CAMPAIGN = [
           [
             "Seguir sem parar",
             "Não perder tempo com recursos.",
-            "Esse não é o caminho do livro. No cânone, fazer a mochila de vinhas — preparar-se para conter Ino. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Fazer a mochila de vinhas",
@@ -901,7 +901,7 @@ window.CAMPAIGN = [
           [
             "Voltar aos outros",
             "Não andar sozinho.",
-            "Esse não é o caminho do livro. No cânone, fazer a mochila de vinhas — preparar-se para conter Ino. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 1
@@ -916,7 +916,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Rogharum · caminho central",
         "art": "bridge-scene",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Trakam faz?",
         "text": [
           "Um vulto saiu das sombras como erro inserido na realidade: sem pele, corpo sob camada translúcida como vidro úmido, veias grossas pulsando, gotas caindo a cada passo. Duas pernas, três braços, dedos como tentáculos curtos.",
           "A cabeça era grande demais. As bocas se abriam em camadas de mandíbulas, engrenagens de carne. Costelas emergiam das costas como armadura. E olhos espalhados pelo corpo, todos fixos nele. Não havia curiosidade nem raiva: havia reconhecimento."
@@ -930,12 +930,12 @@ window.CAMPAIGN = [
           [
             "Atacar primeiro",
             "Avançar antes que ela avance.",
-            "Esse não é o caminho do livro. No cânone, encarar a criatura — olhos por todo o corpo, fixos em Trakam. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Fingir-se de morto",
             "Cair e não se mexer.",
-            "Esse não é o caminho do livro. No cânone, encarar a criatura — olhos por todo o corpo, fixos em Trakam. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -950,7 +950,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Rogharum · caminho central",
         "art": "scene-river",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Trakam faz?",
         "text": [
           "O mundo distorceu: árvores alongadas como sombras, chão ondulando, coração alto demais. Trakam piscou e a criatura estava mais perto, sem se mover — como se a distância fosse escolha dela.",
           "Ele correu, galhos rasgando a pele. Olhou para trás: ela estava à mesma distância, constante, absoluta, como se estivesse presa a ele — ou ele a ela. Os olhos agora estavam nas árvores, no chão, no céu. Não era perseguição: era presença."
@@ -959,12 +959,12 @@ window.CAMPAIGN = [
           [
             "Parar e conversar",
             "Perguntar o que ela quer.",
-            "Esse não é o caminho do livro. No cânone, correr — fugir da certeza, não dela. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Subir numa árvore",
             "Buscar altura.",
-            "Esse não é o caminho do livro. No cânone, correr — fugir da certeza, não dela. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Correr",
@@ -984,7 +984,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Rogharum · caminho central",
         "art": "scene-smoke",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Trakam faz?",
         "text": [
           "O ar ficou irrespirável. Trakam tropeçou, tentou se levantar, o coração bateu forte demais e uma dor aguda atravessou o peito.",
           "Tum— Silêncio. O corpo caiu inerte contra a terra."
@@ -998,12 +998,12 @@ window.CAMPAIGN = [
           [
             "Levantar e lutar",
             "Vencer a criatura no braço.",
-            "Esse não é o caminho do livro. No cânone, cair inerte — o coração para; o corpo cai. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Pedir socorro gritando",
             "Chamar Ino e Sairon.",
-            "Esse não é o caminho do livro. No cânone, cair inerte — o coração para; o corpo cai. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -1027,7 +1027,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Rogharum",
         "art": "bridge-scene",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Sairon faz?",
         "text": [
           "Sairon avançava com cautela quando a neblina começou a ser sugada por algo invisível. Um estrondo profundo, o chão tremendo — e ele viu: um Zeflyn colossal, cada passo um terremoto contido.",
           "Antes que reagisse, tudo escureceu: estava suspenso na mão da criatura, dedos grossos como pilares, veias azuladas sob pele quase rochosa. Se aquela mão se fechasse, seria o fim."
@@ -1036,7 +1036,7 @@ window.CAMPAIGN = [
           [
             "Pular da mão",
             "Arriscar a queda.",
-            "Esse não é o caminho do livro. No cânone, ficar na mão do Zeflyn — equilibrar-se na palma viva. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Ficar na mão do Zeflyn",
@@ -1046,7 +1046,7 @@ window.CAMPAIGN = [
           [
             "Morder um dedo",
             "Atacar o colosso.",
-            "Esse não é o caminho do livro. No cânone, ficar na mão do Zeflyn — equilibrar-se na palma viva. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 1
@@ -1061,7 +1061,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Rogharum",
         "art": "scene-river",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Sairon faz?",
         "text": [
           "Lâminas cortaram o ar. Uma figura de moletom colegial e máscara pálida de presas e expressão triste, pele escura e viscosa como petróleo, com um orbe flutuando ao redor: metade orgânico, metade mecânico, rachado e antigo.",
           "— Solte-o, ou sofrerá as consequências. Minha missão é clara. E, se necessário, você vai morrer. As lâminas, contra a pele rochosa, eram como cócegas. O Zeflyn golpeou o ar e lançou o mascarado como inseto — mas o orbe ativou uma defesa, e ele não se feriu."
@@ -1075,12 +1075,12 @@ window.CAMPAIGN = [
           [
             "O mascarado foge",
             "Abandonar Sairon na mão.",
-            "Esse não é o caminho do livro. No cânone, o mascarado enfrenta o Zeflyn — missão clara: soltar Sairon. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Sairon se solta sozinho",
             "Escapar sem ajuda.",
-            "Esse não é o caminho do livro. No cânone, o mascarado enfrenta o Zeflyn — missão clara: soltar Sairon. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -1095,7 +1095,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Rogharum",
         "art": "scene-smoke",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Sairon faz?",
         "text": [
           "Aura verde e azul envolveu o mascarado, que alterou a trajetória no meio da queda e subiu em linha reta. As adagas brilharam verde neon e azul neon, alimentadas pelo orbe que se quebrava.",
           "Ele atingiu um olho do Zeflyn: sangue verde neon jorrou. Pela primeira vez, o Zeflyn sangrava — ninguém jamais o havia ferido. No movimento brusco, esqueceu Sairon e o lançou para longe."
@@ -1104,12 +1104,12 @@ window.CAMPAIGN = [
           [
             "Mirar no coração",
             "Tentar matar o colosso.",
-            "Esse não é o caminho do livro. No cânone, ferir o olho do Zeflyn — sairon é lançado para longe. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Recuar com Sairon",
             "Salvar e fugir juntos.",
-            "Esse não é o caminho do livro. No cânone, ferir o olho do Zeflyn — sairon é lançado para longe. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Ferir o olho do Zeflyn",
@@ -1129,7 +1129,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Rogharum",
         "art": "scene-broken",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Sairon faz?",
         "text": [
           "O Zeflyn arrancou uma árvore como arma. A máscara do mascarado mudou para um sorriso: — Nada que fizer vai me parar. Então percebeu que Sairon havia desaparecido.",
           "— Criatura imunda... o que você fez com ele? Sua sentença é a morte. Uma vida por uma vida. A aura falhou, o corpo despencou pesando toneladas, e antes do solo o orbe explodiu como mecanismo: ele desapareceu, e os estilhaços perfuraram o Zeflyn."
@@ -1143,12 +1143,12 @@ window.CAMPAIGN = [
           [
             "Procurar Sairon na floresta",
             "Descer e buscar o garoto.",
-            "Esse não é o caminho do livro. No cânone, sentenciar e desaparecer — o orbe explode; o mascarado some. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Matar o Zeflyn",
             "Terminar o serviço.",
-            "Esse não é o caminho do livro. No cânone, sentenciar e desaparecer — o orbe explode; o mascarado some. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -1163,7 +1163,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Rogharum",
         "art": "scene-fog",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Sairon faz?",
         "text": [
           "Algo havia mudado: o equilíbrio fora rompido e a gravidade ficou imprevisível, capaz de puxar toneladas ou fazer flutuar como pena. Pedras colidiam contra o chão como machados contra troncos.",
           "Enquanto isso, Ino lutava contra a correnteza, crânio latejando, cachoeira se aproximando, grito engolido pela água. E então ele parou. No ar. Flutuando diante da queda d'água."
@@ -1172,7 +1172,7 @@ window.CAMPAIGN = [
           [
             "Cair na cachoeira",
             "Ser levado pela correnteza.",
-            "Esse não é o caminho do livro. No cânone, parar no ar — flutuar diante da cachoeira. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Parar no ar",
@@ -1182,7 +1182,7 @@ window.CAMPAIGN = [
           [
             "Nadar contra a corrente",
             "Voltar rio acima.",
-            "Esse não é o caminho do livro. No cânone, parar no ar — flutuar diante da cachoeira. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 1
@@ -1206,7 +1206,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Neve · Ponte das Luzes",
         "art": "scene-river",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Sairon caiu num local nevado, distante de Rogharum: galhos rasgaram a pele, sangue azul-escuro manchando o branco, frio penetrando ossos, veias e pensamentos. A mente estava em branco — memórias de Ino e do passado apagadas. Era só instinto e sobrevivência.",
           "Avistou um coelho rápido, adaptado à neve. Ao abocanhá-lo, dentes caíram na força da mordida; meio banguelo, quebrou o animal e se alimentou. Pensamentos lógicos eram supérfluos: apenas a fome guiava."
@@ -1220,12 +1220,12 @@ window.CAMPAIGN = [
           [
             "Procurar Ino",
             "Lembrar do amigo e voltar.",
-            "Esse não é o caminho do livro. No cânone, comer o coelho na neve — sobrevivência instintiva, sem memória. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Esperar resgate",
             "Ficar parado na neve.",
-            "Esse não é o caminho do livro. No cânone, comer o coelho na neve — sobrevivência instintiva, sem memória. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -1240,7 +1240,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Neve · Ponte das Luzes",
         "art": "scene-smoke",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Ino despertou sobre uma pedra, como se algo tivesse limpado sua mente e levado pedaços dela. Avistou a placa — dessa vez não conseguia ler: as letras se movimentavam e os números escondiam um código estranho.",
           "— Eu voltei no tempo? Ele decidiu seguir pelo caminho central em busca de Trakam, a rota mais perigosa. A fome não o atormentava: a mente sofrera um reset, restando instinto de busca e curiosidade. O mundo parecia normal demais, cada passo ensaiado, e ainda assim algo estava errado."
@@ -1249,12 +1249,12 @@ window.CAMPAIGN = [
           [
             "Seguir pela esquerda",
             "A rota segura.",
-            "Esse não é o caminho do livro. No cânone, seguir pelo caminho central — a rota mais perigosa, atrás de Trakam. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Ficar na pedra",
             "Esperar a memória voltar.",
-            "Esse não é o caminho do livro. No cânone, seguir pelo caminho central — a rota mais perigosa, atrás de Trakam. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Seguir pelo caminho central",
@@ -1274,7 +1274,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Neve · Ponte das Luzes",
         "art": "scene-broken",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Uma luz intensa piscou diante dele. Então algo o tocou: viscoso, gélido e gosmento, agonia em cada nervo. O maior terror não era a criatura — ele nem a via — mas a impossibilidade de escapar.",
           "E ainda assim lembrou de algo bom: um irmão de consideração, Tilt, criança mais velha e vulnerável que Ino tentara proteger. Noites brincando com sombras sem poder se aproximar, a dor de vê-lo voltar sem um braço, o berço caindo quando Ino, bebê, deu o primeiro passo para alcançá-lo."
@@ -1283,7 +1283,7 @@ window.CAMPAIGN = [
           [
             "Esquecer Tilt de vez",
             "Apagar o irmão de consideração.",
-            "Esse não é o caminho do livro. No cânone, lembrar de Tilt criança — a memória boa no meio do terror. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Lembrar de Tilt criança",
@@ -1293,7 +1293,7 @@ window.CAMPAIGN = [
           [
             "Lutar contra o toque",
             "Arrancar a criatura de si.",
-            "Esse não é o caminho do livro. No cânone, lembrar de Tilt criança — a memória boa no meio do terror. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 1
@@ -1308,7 +1308,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Neve · Ponte das Luzes",
         "art": "scene-fog",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Uma luz branca atravessou a realidade e Ino se viu teletransportado às margens de um rio. No reflexo, não viu só a si mesmo: Tilt estava lá, mais velho, marcado pelos experimentos. Ino passou a mão na cabeça: não havia cabelo.",
           "O reflexo escureceu e Tilt emergiu da água, vinhas negras no rosto, pele queimada e apodrecendo, lábios como costurados: — Irmão... por que... demorou... tanto? Os cientistas destruíram minha vida. Você fugiu, mas eu fui levado a Cybergrad como cobaia. Tudo que sobrou foi minha alma... e agora vou atrás de você, IN-0."
@@ -1322,12 +1322,12 @@ window.CAMPAIGN = [
           [
             "Mergulhar atrás dele",
             "Entrar na água escura.",
-            "Esse não é o caminho do livro. No cânone, ouvir Tilt emergir do rio — a alma dele veio cobrar Ino. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Negar que é Tilt",
             "Chamar de alucinação e sair.",
-            "Esse não é o caminho do livro. No cânone, ouvir Tilt emergir do rio — a alma dele veio cobrar Ino. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -1342,7 +1342,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Neve · Ponte das Luzes",
         "art": "bridge-scene",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "O poder recém-despertado de Ino se manifestara involuntariamente: o fragmento maligno, tomando forma com cada memória, recriou Tilt diante dele. Mas o fragmento bondoso o levara à Ponte das Luzes, onde tudo se reconstruía sob a vontade dos sonhos dele.",
           "Uma bolha protetora se formou, a ponte inteira, o domo como cerca elétrica. Tilt desistiu de quebrá-la: — Eu volto. E, quando eu voltar, vou buscar sua alma, Ino. Até o pilar do equilíbrio pode se desequilibrar. Então a bolha explodiu, Ino bateu a cabeça na ponte e apagou."
@@ -1351,12 +1351,12 @@ window.CAMPAIGN = [
           [
             "Sair da bolha",
             "Enfrentar Tilt ali mesmo.",
-            "Esse não é o caminho do livro. No cânone, ser protegido pela bolha — o fragmento bondoso guarda Ino. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Entregar a alma",
             "Aceitar a cobrança.",
-            "Esse não é o caminho do livro. No cânone, ser protegido pela bolha — o fragmento bondoso guarda Ino. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Ser protegido pela bolha",
@@ -1376,7 +1376,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Neve · Ponte das Luzes",
         "art": "scene-river",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "O rio permanecia opaco e escuro. Ino decidiu não agir de forma impulsiva: passou dias estudando, refletindo, treinando o corpo e a mente em busca de entendimento."
         ],
@@ -1389,12 +1389,12 @@ window.CAMPAIGN = [
           [
             "Partir impulsivamente",
             "Sair sem entender nada.",
-            "Esse não é o caminho do livro. No cânone, estudar e treinar na ponte — dias de reflexão antes de agir. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Abandonar a ponte",
             "Nunca mais voltar ali.",
-            "Esse não é o caminho do livro. No cânone, estudar e treinar na ponte — dias de reflexão antes de agir. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -1418,7 +1418,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Neve azul",
         "art": "scene-smoke",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Sairon faz?",
         "text": [
           "Enquanto Ino se refugiava na Ponte das Luzes, Sairon sentia a neve queimar mãos e braços, respiração virando vapor azulado. O frio vivia dentro dele, nos ossos e nos pensamentos, como se a realidade quisesse expulsá-lo.",
           "Achou abrigo entre pedras de gelo, mas um som distante, quase sussurro no vento, dizia que ele não estava sozinho. A presença que caçava Ino percebera sua ausência e procurava novo alvo: um fio silencioso arrastava o perigo para Sairon."
@@ -1427,7 +1427,7 @@ window.CAMPAIGN = [
           [
             "Gritar por ajuda",
             "Revelar a posição.",
-            "Esse não é o caminho do livro. No cânone, esconder-se entre as pedras — instinto diz: não está sozinho. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Esconder-se entre as pedras",
@@ -1437,7 +1437,7 @@ window.CAMPAIGN = [
           [
             "Voltar a Rogharum",
             "Refazer o caminho.",
-            "Esse não é o caminho do livro. No cânone, esconder-se entre as pedras — instinto diz: não está sozinho. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 1
@@ -1452,7 +1452,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Neve azul",
         "art": "scene-broken",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Sairon faz?",
         "text": [
           "BANG! O estampido reverberou entre as árvores e Sairon se encolheu. Mais tiros, mais próximos, estilhaços de neve voando. Ele se jogou para o lado, pedra raspando a costela, escapando por pouco.",
           "O medo falou mais alto: fugir. A mente esquecera até a existência de armas, como se aquele perigo pertencesse a outro mundo."
@@ -1466,12 +1466,12 @@ window.CAMPAIGN = [
           [
             "Enfrentar o atirador",
             "Avançar contra os disparos.",
-            "Esse não é o caminho do livro. No cânone, fugir dos tiros — instinto puro: movimente-se ou morra. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Ficar imóvel na neve",
             "Esperar passar.",
-            "Esse não é o caminho do livro. No cânone, fugir dos tiros — instinto puro: movimente-se ou morra. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -1486,7 +1486,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Neve azul",
         "art": "scene-fog",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Sairon faz?",
         "text": [
           "BANG! O disparo cortou o silêncio e arrancou um gemido de Sairon. Ele se jogou para o lado, mas ao olhar o peito viu o horror: sangue quente escorrendo, pintando a neve de azul.",
           "O mundo perdeu forma. Restava o instinto: correr, escapar, viver. Entre neve e visão turva, uma silhueta surgia, som metálico e brilho azul cortando a noite."
@@ -1500,12 +1500,12 @@ window.CAMPAIGN = [
           [
             "TRIGGER",
             "placeholder",
-            "Esse não é o caminho do livro. No cânone, continuar correndo ferido — sangue azul sobre a neve. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Parar e se render",
             "Entregar-se ao caçador.",
-            "Esse não é o caminho do livro. No cânone, continuar correndo ferido — sangue azul sobre a neve. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -1520,7 +1520,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Neve azul",
         "art": "bridge-scene",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Sairon faz?",
         "text": [
           "A figura se aproximava com precisão quase inumana: presas corroídas, focinho, corpo robusto de javali enorme que se movia como humano, jaleco branco e cinza com placas pulsando luz azul, óculos rachados e um olho vermelho injetado de sangue. Cinto de frascos e arma futurista de tubos azuis e mira verde.",
           "Sairon escorregou por uma descida, rolou entre pedras e neve e tentou se arrastar para longe, sangue tingindo a neve de azul-escuro. Um brilho vermelho atravessou a névoa: a criatura o havia encontrado."
@@ -1529,12 +1529,12 @@ window.CAMPAIGN = [
           [
             "Atacar o caçador",
             "Pular no javali de jaleco.",
-            "Esse não é o caminho do livro. No cânone, arrastar-se para longe — corpo exausto contra o medo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Pedir piedade",
             "Falar com a figura.",
-            "Esse não é o caminho do livro. No cânone, arrastar-se para longe — corpo exausto contra o medo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Arrastar-se para longe",
@@ -1554,7 +1554,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Neve azul",
         "art": "scene-river",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Sairon faz?",
         "text": [
           "— Sairon?!... Não... isso não tá acontecendo... A voz cortava a névoa da consciência dele, familiar e estranha, tentando estancar o sangramento. A pele perdeu a cor, o coração silenciou, a respiração cessou.",
           "— Não faz isso comigo, Sairon... Eu te amo, meu irmãozinho. Eu não queria que fosse assim. Me perdoa... Eu nunca quis te machucar. Não consegui encontrar Ino... e ainda acabei te matando. Se separar naquele dia foi a nossa pior escolha.",
@@ -1569,12 +1569,12 @@ window.CAMPAIGN = [
           [
             "Trakam foge da cena",
             "Não olhar para o corpo.",
-            "Esse não é o caminho do livro. No cânone, trakam chora sobre o irmão — culpa, neve azul e sangue. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Ino abandona os livros",
             "Parar de estudar Cybergrad.",
-            "Esse não é o caminho do livro. No cânone, trakam chora sobre o irmão — culpa, neve azul e sangue. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -1598,7 +1598,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Ponte das Luzes",
         "art": "scene-broken",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Ino passou os dedos entre páginas frágeis, rasgadas e manchadas. Entre diagramas antigos e relatos apagados, algo dobrado chamou atenção: um pedaço de pergaminho escondido entre as páginas.",
           "Torres de vigia. Celas de confinamento. Trilhos subterrâneos. Nomes escritos às pressas. Um mapa. Um mapa de cativeiro."
@@ -1607,7 +1607,7 @@ window.CAMPAIGN = [
           [
             "Fechar o livro",
             "Não ver o que está escondido.",
-            "Esse não é o caminho do livro. No cânone, puxar o pergaminho do livro — o mapa de cativeiro de Cybergrad. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Puxar o pergaminho do livro",
@@ -1617,7 +1617,7 @@ window.CAMPAIGN = [
           [
             "Queimar o pergaminho",
             "Destruir a prova.",
-            "Esse não é o caminho do livro. No cânone, puxar o pergaminho do livro — o mapa de cativeiro de Cybergrad. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 1
@@ -1632,7 +1632,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Ponte das Luzes",
         "art": "scene-fog",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Algo dentro de Ino reagiu como impulso: um feixe de luz irrompeu dele, cortando o ar e atravessando os céus como rasgo na realidade. A ponte vibrou, as páginas se agitaram.",
           "— Então... no fim... o que diziam sobre Cybergrad ser um lugar ruim... era verdade. Aquilo não era apenas poder: era uma resposta."
@@ -1646,12 +1646,12 @@ window.CAMPAIGN = [
           [
             "Conter a luz",
             "Segurar o poder dentro.",
-            "Esse não é o caminho do livro. No cânone, o feixe de luz irrompe — poder como resposta à verdade. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "TRIGGER",
             "placeholder",
-            "Esse não é o caminho do livro. No cânone, o feixe de luz irrompe — poder como resposta à verdade. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -1666,7 +1666,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Ponte das Luzes",
         "art": "bridge-scene",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Cybergrad não apenas governava: aprisionava pessoas de Riwonda. Não como punição, não como justiça — como sistema. E aquilo não era passado: ainda acontecia.",
           "Perder Trakam e Sairon fora o ponto de ruptura; a dor virou propósito. Ino fechou o mapa com direção nos olhos: não buscava mais respostas, buscava confronto — entender Cybergrad por completo e ajudar aquele povo que, de alguma forma, já era seu. A ponte já não era refúgio: era o começo da jornada."
@@ -1675,12 +1675,12 @@ window.CAMPAIGN = [
           [
             "Esquecer o mapa",
             "Voltar à vida de antes.",
-            "Esse não é o caminho do livro. No cânone, escolher o confronto — justiça pelo povo de Riwonda. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Entregar o mapa a Cybergrad",
             "Colaborar com o sistema.",
-            "Esse não é o caminho do livro. No cânone, escolher o confronto — justiça pelo povo de Riwonda. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Escolher o confronto",
@@ -1700,7 +1700,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Ponte das Luzes",
         "art": "scene-river",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Um som metálico quebrou o silêncio: passos lentos, precisos, como se cada movimento já estivesse decidido. Das sombras emergiu o focinho alongado, o corpo robusto, o jaleco branco e cinza com placas de luz azul, os óculos rachados e o olho vermelho analisando.",
           "— Ino... Eu... eu falhei... A pulsação já não existe há horas... E eu não consegui largar ele naquela neve gelada..."
@@ -1714,12 +1714,12 @@ window.CAMPAIGN = [
           [
             "Fugir de Trakam",
             "Não ouvir a notícia.",
-            "Esse não é o caminho do livro. No cânone, ouvir Trakam chegar — ele carrega o irmão nas costas. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Atacar a figura",
             "Tratar como inimigo.",
-            "Esse não é o caminho do livro. No cânone, ouvir Trakam chegar — ele carrega o irmão nas costas. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -1743,7 +1743,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Ponte das Luzes",
         "art": "scene-fog",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Trakam parou, olhos vermelhos brilhando, soluço rasgando a garganta: — Ino... eu não consegui... não pude... Então avançou e o abraçou como quem tenta fundir dor e lembrança num instante.",
           "Os joelhos dos dois afundaram na pedra fria. Choraram sem palavras, só respirações cortadas e soluços misturados ao vento gélido da ponte."
@@ -1752,7 +1752,7 @@ window.CAMPAIGN = [
           [
             "Afastar Trakam",
             "Não tocar em quem falhou.",
-            "Esse não é o caminho do livro. No cânone, abraçar Trakam — chorar junto na pedra fria. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Abraçar Trakam",
@@ -1762,7 +1762,7 @@ window.CAMPAIGN = [
           [
             "Perguntar pelo Bump",
             "Cobrar antes de consolar.",
-            "Esse não é o caminho do livro. No cânone, abraçar Trakam — chorar junto na pedra fria. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 1
@@ -1777,7 +1777,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Ponte das Luzes",
         "art": "bridge-scene",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "No meio do abraço, a mão de Ino tocou Sairon, ainda preso às costas de Trakam. O corpo começou a brilhar com luz azul etérea, bordas translúcidas, partículas escapando como pequenas constelações.",
           "Sairon não se desfazia: se transformava. Cada centelha carregava risos, gritos e abraços, sussurrando que ainda estavam juntos, ainda existiam. As partículas subiram até desaparecer entre as estrelas. Ele se tornara luz — e a luz, como tudo que é verdadeiro, permanece."
@@ -1791,12 +1791,12 @@ window.CAMPAIGN = [
           [
             "Impedir a transformação",
             "Segurar o corpo como estava.",
-            "Esse não é o caminho do livro. No cânone, tocar Sairon e vê-lo virar luz — ele se transforma, não se desfaz. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Enterrar o corpo na neve",
             "Dar um túmulo comum.",
-            "Esse não é o caminho do livro. No cânone, tocar Sairon e vê-lo virar luz — ele se transforma, não se desfaz. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -1811,7 +1811,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Ponte das Luzes",
         "art": "scene-river",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "— Eu vou fazer você lembrar de mim e do meu irmão. Ele foi uma pessoa incrível. Ino estendeu a mão: — Vamos fazer algo por ele.",
           "Aproximaram-se de uma pedra da ponte e Ino começou a escrever com uma pedra menor. — Como era o nome mesmo? Trakam hesitou: — S... Sarion? O erro estava escrito, e os olhos dele se encheram de lágrimas."
@@ -1820,12 +1820,12 @@ window.CAMPAIGN = [
           [
             "Não gravar nada",
             "Deixar a ponte sem marca.",
-            "Esse não é o caminho do livro. No cânone, escrever o nome na pedra — ino grava; Trakam hesita no nome. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Gravar só um símbolo",
             "Sem nome, sem memória.",
-            "Esse não é o caminho do livro. No cânone, escrever o nome na pedra — ino grava; Trakam hesita no nome. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Escrever o nome na pedra",
@@ -1845,7 +1845,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Ponte das Luzes",
         "art": "scene-smoke",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "— Não... não é assim... é Sairon. — Desculpa... eu só queria que ele fosse lembrado. Trakam pediu a pedra e riscou o nome errado com força, transformando o erro num X, e escreveu Sairon corretamente.",
           "Naquele X havia mais que correção: lembrança viva, homenagem e luto. A ponte guardaria o nome errado e tudo que ele representava — e a promessa de que Sairon nunca seria esquecido."
@@ -1859,12 +1859,12 @@ window.CAMPAIGN = [
           [
             "Apagar tudo da pedra",
             "Começar do zero, sem erro.",
-            "Esse não é o caminho do livro. No cânone, riscar o erro e gravar Sairon — o X vira homenagem e promessa. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Deixar Sarion",
             "Aceitar o nome errado.",
-            "Esse não é o caminho do livro. No cânone, riscar o erro e gravar Sairon — o X vira homenagem e promessa. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -1879,7 +1879,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Ponte das Luzes",
         "art": "scene-broken",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Ino olhou o mapa fechado nas mãos: — Eu vi o que fizeram ao seu povo. As celas, os trilhos, os nomes escritos às pressas, como se cada vida fosse só um número. Isso não é justiça nem punição: é um sistema que se alimenta de medo e sofrimento.",
           "— Vamos juntos nessa? Eu vou entender cada torre, cada prisão, cada mentira, descobrir o que mantém Cybergrad de pé e derrubar isso. Por Sairon e pelos que seguem presos, esquecidos, invisíveis. Eles não vão continuar invisíveis.",
@@ -1889,7 +1889,7 @@ window.CAMPAIGN = [
           [
             "Ficar na ponte",
             "Luto sem ação.",
-            "Esse não é o caminho do livro. No cânone, partir juntos contra Cybergrad — por Sairon e pelos invisíveis. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Partir juntos contra Cybergrad",
@@ -1899,7 +1899,7 @@ window.CAMPAIGN = [
           [
             "Ir sozinho",
             "Deixar Trakam para trás.",
-            "Esse não é o caminho do livro. No cânone, partir juntos contra Cybergrad — por Sairon e pelos invisíveis. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 1
@@ -1923,7 +1923,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Rogharum · Neval Walts",
         "art": "bridge-scene",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Horas de viagem depois, pelo mapa de Ino eles precisariam atravessar Rogharum de novo e passar por Neval Walts, a rota mais segura. Ino tremia, dentes batendo: a mente se recusava a lembrar. Não era só um lugar — era uma ferida.",
           "— Eu conheço Neval Walts como a palma da minha mão. Quando eu pensei que morreria, a criatura de sangue me levou até lá. E quando eu acordei, um dos meus olhos já não era mais meu."
@@ -1937,12 +1937,12 @@ window.CAMPAIGN = [
           [
             "Desviar da rota",
             "Evitar Neval Walts a qualquer custo.",
-            "Esse não é o caminho do livro. No cânone, ouvir Trakam sobre Neval Walts — o olho que já não era dele. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Ir sozinho na frente",
             "Não ouvir a história.",
-            "Esse não é o caminho do livro. No cânone, ouvir Trakam sobre Neval Walts — o olho que já não era dele. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -1957,7 +1957,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Rogharum · Neval Walts",
         "art": "scene-river",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "— A criatura corria atrás de mim e cada toque era pior do que morrer. Eu morri. E depois morri de novo. E de novo. Ela manipulava minha visão até a neve virar sangue, tudo vermelho. Eu comecei a enlouquecer. Aquela coisa se divertia: não importava para onde eu corria, ela já estava lá.",
           "— Até que encontrei um centro de pesquisas. Eu ainda tinha minha mochila de vinhas, improvisei um estilingue e ataquei um dos olhos dela. Foi ali que eu me adaptei: parei de fugir."
@@ -1966,12 +1966,12 @@ window.CAMPAIGN = [
           [
             "Não acreditar",
             "Chamar de exagero.",
-            "Esse não é o caminho do livro. No cânone, ouvir como ele sobreviveu — estilingue, olho da criatura, adaptação. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Mudar de assunto",
             "Falar do mapa.",
-            "Esse não é o caminho do livro. No cânone, ouvir como ele sobreviveu — estilingue, olho da criatura, adaptação. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Ouvir como ele sobreviveu",
@@ -1991,7 +1991,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Rogharum · Neval Walts",
         "art": "scene-smoke",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "— Quando eu acertei, a pele dela começou a corroer. Não era sangue normal, era algo mais escuro, mais errado. A mistura do frasco com o sangue exalava um odor terrível. Ela fugiu.",
           "— E eu tomei aquele lugar. Tudo que restou era meu. Eu não tive escolha... só sobrevivi. Seguiram-se minutos de dor e silêncio."
@@ -2000,7 +2000,7 @@ window.CAMPAIGN = [
           [
             "Cobrar detalhes",
             "Perguntar de cada morte.",
-            "Esse não é o caminho do livro. No cânone, silêncio depois da confissão — só sobreviveu: nada mais a dizer. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Silêncio depois da confissão",
@@ -2010,7 +2010,7 @@ window.CAMPAIGN = [
           [
             "Julgar Trakam",
             "Culpar pelo que fez.",
-            "Esse não é o caminho do livro. No cânone, silêncio depois da confissão — só sobreviveu: nada mais a dizer. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 1
@@ -2025,7 +2025,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Rogharum · Neval Walts",
         "art": "scene-broken",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Ino apontou: — Chegamos... Antes de terminar, Trakam já estava em movimento com dois frascos, um vermelho e outro azul. Saltou e lançou os dois no centro da formação rochosa.",
           "A pedra escureceu, pulsou como se estivesse viva, a mistura escorrendo como veias cavadas à força, cheiro ácido, podre e quente. — Pedra não respira. A pedra cedeu, afundando em si mesma, som úmido e orgânico, como suspiro ou grito abafado. Restou uma abertura irregular e escura, corroída de dentro para fora.",
@@ -2040,12 +2040,12 @@ window.CAMPAIGN = [
           [
             "Contornar a formação",
             "Procurar outra passagem.",
-            "Esse não é o caminho do livro. No cânone, trakam corrói a pedra — frascos vermelho e azul abrem caminho. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Ino joga os frascos",
             "Trocar quem age.",
-            "Esse não é o caminho do livro. No cânone, trakam corrói a pedra — frascos vermelho e azul abrem caminho. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -2060,7 +2060,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Rogharum · Neval Walts",
         "art": "scene-fog",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Minutos depois, a placa. — Você ainda consegue ler aquela placa? — Como você sabe que eu já li ela antes? — Eu e Sairon estávamos ao seu lado, Ino.",
           "A escrita era diferente e os números haviam mudado: Rorgahum, 10±4. Não era assim que se escrevia. Vozes internas questionavam se Trakam era confiável. Ino mentiu que não conseguiu ler, levou a mão à testa com dor e disse lembrar de algo como 7-3. — Talvez seja um código secreto."
@@ -2069,12 +2069,12 @@ window.CAMPAIGN = [
           [
             "Contar tudo a Trakam",
             "Mostrar a leitura inteira.",
-            "Esse não é o caminho do livro. No cânone, mentir sobre a placa — esconder que leu 10±4. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Arrancar a placa",
             "Levar consigo.",
-            "Esse não é o caminho do livro. No cânone, mentir sobre a placa — esconder que leu 10±4. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Mentir sobre a placa",
@@ -2094,7 +2094,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Rogharum · Neval Walts",
         "art": "bridge-scene",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Seguiram pela direita, juntos. O dia passava rápido demais: dois dias como uma tarde de verão, cansaço constante e dor profunda. A neblina se dissipou e não havia mais horizonte.",
           "Trakam fez uma corda improvisada com cipós para se manterem unidos. Ino agarrou com força, como única esperança: — Obrigado."
@@ -2108,12 +2108,12 @@ window.CAMPAIGN = [
           [
             "Andar sem corda",
             "Cada um por si.",
-            "Esse não é o caminho do livro. No cânone, segurar a corda de cipós — unidos na neblina sem horizonte. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Parar e acampar",
             "Esperar a neblina passar.",
-            "Esse não é o caminho do livro. No cânone, segurar a corda de cipós — unidos na neblina sem horizonte. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -2128,7 +2128,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Rogharum · Neval Walts",
         "art": "scene-river",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "— Você já esteve aqui antes, não esteve? Trakam não respondeu. O som agudo voltou, mais fino e próximo. — Não importa, disse seco. Dor atravessou a cabeça de Ino e uma voz interna afirmou: ELE SABE.",
           "— Você sabia da placa, sabia que eu já tinha visto, e eu não lembro. Isso não te incomoda? O que mais você não tá me dizendo? — Você não está bem. — Não muda de assunto! — Eu não escondi nada, Ino. — Sabia sim! O que aqueles números significam? — Eu não sei nada sobre a placa. Você foi o único que conseguiu ler.",
@@ -2138,7 +2138,7 @@ window.CAMPAIGN = [
           [
             "Engolir a dúvida",
             "Seguir calado.",
-            "Esse não é o caminho do livro. No cânone, confrontar Trakam — a memória que falta explode. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Confrontar Trakam",
@@ -2148,7 +2148,7 @@ window.CAMPAIGN = [
           [
             "Soltar a corda e fugir",
             "Correr na neblina.",
-            "Esse não é o caminho do livro. No cânone, confrontar Trakam — a memória que falta explode. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 1
@@ -2163,7 +2163,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Rogharum · Neval Walts",
         "art": "scene-smoke",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Ino soltou a corda: — Ou você tá escondendo coisa... ou você faz parte disso. A neblina e o som agudo pararam de repente. O olho de Trakam ardeu, vermelho como tocha corrosiva: — Cuidado com o que você fala.",
           "— Se eu te contar, você não vai continuar andando. Se eu quisesse te matar, você já teria parado de andar. — Me manter vivo? Ou me manter ignorante? A dor explodiu, a visão falhou por um segundo — e Ino viu Tilt parado no mesmo lugar, coberto de sangue, imóvel, encarando-o. Piscou: Trakam continuava ali. — Você viu também... não viu?"
@@ -2177,12 +2177,12 @@ window.CAMPAIGN = [
           [
             "Negar a visão",
             "Dizer que não viu nada.",
-            "Esse não é o caminho do livro. No cânone, ver Tilt ensanguentado — um segundo de visão; Trakam pergunta. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Atacar Trakam",
             "Tratar como inimigo.",
-            "Esse não é o caminho do livro. No cânone, ver Tilt ensanguentado — um segundo de visão; Trakam pergunta. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -2206,7 +2206,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Rogharum · o buraco",
         "art": "scene-river",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "A neblina abriu como uma ferida e algo se moveu lá embaixo. Vozes de todos os lados comentavam que foi algum deles, que a quantidade de pilares está instável e que eles discutiam sobre a placa.",
           "Ino sussurrou, voz falhando: — Trakam, eu vou assumir que fui eu. Trakam deu um passo à frente olhando a silhueta: — Não fomos nós. O som voltou como carne arrastada contra pedra, a neblina pulsou duas vezes e, ao abrir, havia muitos olhos observando. — Isso é o que sobra quando um sobrevivente tenta mentir para uma divindade."
@@ -2215,12 +2215,12 @@ window.CAMPAIGN = [
           [
             "Fugir da neblina",
             "Correr dos olhos.",
-            "Esse não é o caminho do livro. No cânone, assumir a culpa diante das vozes — ino se oferece; Trakam nega. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Atacar a silhueta",
             "Avançar contra o desconhecido.",
-            "Esse não é o caminho do livro. No cânone, assumir a culpa diante das vozes — ino se oferece; Trakam nega. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Assumir a culpa diante das vozes",
@@ -2240,7 +2240,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Rogharum · o buraco",
         "art": "scene-smoke",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "O chão cedeu e os dois ficaram presos num buraco — mas o idoso não caiu: flutuava, com cheiro fermentado ao redor, e a neblina evitava tocá-lo.",
           "Dentro do buraco, Ino sussurrou que o idoso não era normal. Trakam olhou para cima: — E para que ele precisa de bump? O ar distorceu como se tivesse ouvido, e a neblina recuou do idoso instintivamente. Os olhos dele não tinham brilho nem cor definida — mas pareciam ver demais."
@@ -2254,12 +2254,12 @@ window.CAMPAIGN = [
           [
             "Escalar o buraco",
             "Sair sem falar com ele.",
-            "Esse não é o caminho do livro. No cânone, observar o idoso flutuando — a neblina evita tocá-lo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Jogar pedra no idoso",
             "Testar se é real.",
-            "Esse não é o caminho do livro. No cânone, observar o idoso flutuando — a neblina evita tocá-lo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -2274,7 +2274,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Rogharum · o buraco",
         "art": "scene-broken",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "O mundo silenciou por dentro e Ino se sentiu acima, nos céus, onde a neblina não escondia nada. Uma voz clara e direta o chamou de Lucky e apresentou três opções: eliminar um dos pilares malignos; fazer o pilar do equilíbrio gerar um pilar benigno; ou matar o pilar do equilíbrio e substituí-lo.",
           "Na terceira, a voz hesitou e o céu tremeu. E um detalhe errado: a divindade não olhava para o mundo, olhava para ele. — Você já fez isso antes."
@@ -2283,7 +2283,7 @@ window.CAMPAIGN = [
           [
             "Escolher na hora",
             "Decidir sem entender.",
-            "Esse não é o caminho do livro. No cânone, ouvir as três opções — eliminar, criar ou substituir. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Ouvir as três opções",
@@ -2293,7 +2293,7 @@ window.CAMPAIGN = [
           [
             "Recusar ouvir",
             "Tapar os ouvidos nos céus.",
-            "Esse não é o caminho do livro. No cânone, ouvir as três opções — eliminar, criar ou substituir. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 1
@@ -2308,7 +2308,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Rogharum · o buraco",
         "art": "scene-fog",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "O som voltou brutal e Ino respirou como quem se afogava. O idoso desceu alguns centímetros sem esforço: — Você vai fingir até quando? Todos os olhos desapareceram de uma vez, como dispensados.",
           "— Três opções... Vocês sempre param na primeira. É tão difícil se equilibrar? Eliminar. Criar. Substituir. Cada palavra pesada demais para existir. Trakam perguntou o que ele sabia sobre os pilares; o idoso, sem olhar para ele: — Eu estava lá."
@@ -2322,12 +2322,12 @@ window.CAMPAIGN = [
           [
             "Interromper o idoso",
             "Não deixar terminar.",
-            "Esse não é o caminho do livro. No cânone, ouvir o idoso repetir as opções — ele estava lá, desde o começo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Aceitar a primeira opção",
             "Eliminar, como sempre param.",
-            "Esse não é o caminho do livro. No cânone, ouvir o idoso repetir as opções — ele estava lá, desde o começo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -2342,7 +2342,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Rogharum · o buraco",
         "art": "bridge-scene",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Ino deu um passo à frente: — O que você é? O idoso sorriu com a sensação: não existe dentro da realidade, existe quando ela falha. A neblina ao redor deixou de existir, algo mais profundo que o chão tremeu. Ino entendeu: não era prisão, era contenção.",
           "— Senhor, eu não vou participar disso. — Você não tem escolha. Ou participa das escolhas, ou sua existência estará comprometida."
@@ -2351,12 +2351,12 @@ window.CAMPAIGN = [
           [
             "Aceitar participar",
             "Obedecer ao idoso.",
-            "Esse não é o caminho do livro. No cânone, recusar participar — mesmo sob ameaça à existência. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Perguntar o preço",
             "Negociar a participação.",
-            "Esse não é o caminho do livro. No cânone, recusar participar — mesmo sob ameaça à existência. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Recusar participar",
@@ -2376,7 +2376,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Rogharum · o buraco",
         "art": "scene-river",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Trakam deu murros no chão, indignado: o que fizeram para merecer isso, ele mesmo fora caçado em loop. — Escolhas não são sentenças, são continuidade. Você nunca fez parte.",
           "— Você acha que eu não sou capaz de conseguir um pouco de bump? Não deveria julgar quem sobreviveu ao pior. — Se for sozinho, certamente morrerá. Trakam pulou para acertá-lo e atravessou o idoso: a matéria dele era imprevisível. — Bump nunca foi o problema. Não se intrometa, ou te apago da existência agora mesmo.",
@@ -2392,12 +2392,12 @@ window.CAMPAIGN = [
           [
             "Trakam se ajoelha",
             "Pedir perdão ao idoso.",
-            "Esse não é o caminho do livro. No cânone, trakam enfrenta o idoso — pedra na cabeça; suspenso no ar. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Trakam foge",
             "Deixar Ino sozinho.",
-            "Esse não é o caminho do livro. No cânone, trakam enfrenta o idoso — pedra na cabeça; suspenso no ar. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -2412,7 +2412,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Rogharum · o buraco",
         "art": "scene-smoke",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Ino se lembrou: a visão dos três elementos era o nascimento do novo pilar do equilíbrio. Aproximou-se firme: — Fui eu. O pilar... fui eu que criei.",
           "— Você quer saber as consequências da sua criação ou vai continuar fingindo que ainda é humano? — Eu já escolhi isso antes, não foi? — Escolhas não acabam quando são feitas: continuam nas consequências. Você não criou um pilar, criou um erro. Tilt não deveria existir mais: ele morreu há muito tempo.",
@@ -2422,7 +2422,7 @@ window.CAMPAIGN = [
           [
             "Negar a criação",
             "Dizer que não foi ele.",
-            "Esse não é o caminho do livro. No cânone, assumir a criação do pilar do chaos — tilt é o erro que Ino criou. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Assumir a criação do pilar do chaos",
@@ -2432,7 +2432,7 @@ window.CAMPAIGN = [
           [
             "Culpar Trakam",
             "Empurrar a culpa.",
-            "Esse não é o caminho do livro. No cânone, assumir a criação do pilar do chaos — tilt é o erro que Ino criou. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 1
@@ -2447,7 +2447,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Rogharum · o buraco",
         "art": "scene-broken",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Trakam forçou o corpo, o espaço estalou como vidro: — Então conserta! Você disse que pode apagar qualquer coisa! O idoso olhou para ele pela primeira vez: — Posso. Mas o erro não está no mundo: está na origem.",
           "— Você quer que eu me apague? — Eu quero ver se você entende o que criou. Trakam caiu, respirou pesado e pediu baixo: — Não escuta ele. A gente dá um jeito.",
@@ -2462,12 +2462,12 @@ window.CAMPAIGN = [
           [
             "Escolher substituir",
             "Aceitar se apagar.",
-            "Esse não é o caminho do livro. No cânone, ouvir a contagem — eliminar, criar, substituir — dor no peito. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Fugir do buraco",
             "Escapar da contagem.",
-            "Esse não é o caminho do livro. No cânone, ouvir a contagem — eliminar, criar, substituir — dor no peito. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -2491,7 +2491,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Submundo",
         "art": "scene-smoke",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Ino caiu de joelhos: o peso passou a medir existência, não massa. O corpo perdeu definição antes de tocar o chão e a terra não o segurou — aceitou. Como fantasma, atravessou o chão transparente, vendo-se afastar do idoso e de Trakam.",
           "O espaço cedeu em validade: prestes a ser apagado, sem resistência possível. O peso não mudou: foi o mundo que deixou de validá-lo."
@@ -2505,12 +2505,12 @@ window.CAMPAIGN = [
           [
             "TRIGGER",
             "placeholder",
-            "Esse não é o caminho do livro. No cânone, ser apagado pelo mundo — o chão aceita Ino como fantasma. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Agarrar-se a Trakam",
             "Segurar o amigo para não cair.",
-            "Esse não é o caminho do livro. No cânone, ser apagado pelo mundo — o chão aceita Ino como fantasma. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -2525,7 +2525,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Submundo",
         "art": "scene-broken",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Na visão de Trakam, Ino se desmaterializou em pontos de luz e o idoso reuniu aquilo num frasco, como quem organiza possibilidades: — Que destino Ino merece?",
           "— Você não tem o direito! Então Sairon era apenas um frasco pra você também!? Primeiro meu irmão, depois o único que ficou. Você trata a existência como editável? Por que me manteve vivo?",
@@ -2535,12 +2535,12 @@ window.CAMPAIGN = [
           [
             "Trakam aceita o frasco",
             "Confiar no idoso.",
-            "Esse não é o caminho do livro. No cânone, trakam protesta pelo frasco — existência não é editável. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Trakam quebra o frasco",
             "Libertar os pontos de luz.",
-            "Esse não é o caminho do livro. No cânone, trakam protesta pelo frasco — existência não é editável. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Trakam protesta pelo frasco",
@@ -2560,7 +2560,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Submundo",
         "art": "scene-fog",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Ino continuava caindo dentro da terra e encontrou uma criatura enorme, de duas cabeças e corpo avermelhado, falando sem mover as bocas: aquilo não deveria estar ali de novo; pelos feitos dele, não fazia parte do submundo e sua data de morte estava errada.",
           "— Eu morri? — Sim, mas não deveria. Uma voz firme ordenou: tragam-no até mim agora. A criatura hesitou e tentou esconder Ino entre as pernas: — Não tem ninguém, chefe."
@@ -2569,7 +2569,7 @@ window.CAMPAIGN = [
           [
             "Entregar-se ao chefe",
             "Ir até a voz firme.",
-            "Esse não é o caminho do livro. No cânone, ser escondido pela criatura — o chefe do submundo procura Ino. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Ser escondido pela criatura",
@@ -2579,7 +2579,7 @@ window.CAMPAIGN = [
           [
             "Atacar a criatura",
             "Lutar com as duas cabeças.",
-            "Esse não é o caminho do livro. No cânone, ser escondido pela criatura — o chefe do submundo procura Ino. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 1
@@ -2594,7 +2594,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Submundo",
         "art": "bridge-scene",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "O submundo reagiu como erro de continuidade: o sistema tentou classificar Ino — vivo rejeitado, morto inválido. Ele virou falha ativa que o sistema não sabia corrigir, como apagado sem confirmação.",
           "As frases se repetiam, o submundo corrigindo a própria fala rejeitada. Conclusão: Ino não estava preso ali, estava incompleto em todos os lugares ao mesmo tempo. O submundo falhou em corrigi-lo."
@@ -2608,12 +2608,12 @@ window.CAMPAIGN = [
           [
             "Aceitar ser classificado",
             "Virar morto oficial.",
-            "Esse não é o caminho do livro. No cânone, ser falha que o sistema não corrige — vivo rejeitado, morto inválido. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Voltar à vida na hora",
             "Forçar a saída.",
-            "Esse não é o caminho do livro. No cânone, ser falha que o sistema não corrige — vivo rejeitado, morto inválido. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -2628,7 +2628,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Submundo",
         "art": "scene-river",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "A escuridão se acumulou no erro até ganhar forma: Tilt, perguntando se Ino lembrava dele, se esquecera de novo — ele sempre esquece. Sombras cercaram Ino num domo e tentáculos avançaram; Ino pulou, abaixou, o chão rejeitou a ação no meio do movimento.",
           "— Eu disse que iria atrás de você, mas no fim você veio até mim. — Eu não te devo nada, Tilt. Éramos apenas crianças e te trazer de volta não foi escolha minha. Tilt moldou uma lâmina no tentáculo: — Mas te matar é a minha escolha. A lâmina perfurou Ino profundamente e os fragmentos saíram: o benigno tentou teleportar — Não morre."
@@ -2637,12 +2637,12 @@ window.CAMPAIGN = [
           [
             "Entregar-se a Tilt",
             "Aceitar a morte ali.",
-            "Esse não é o caminho do livro. No cânone, enfrentar Tilt no submundo — a lâmina perfura; fragmentos saem. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Pedir perdão a Tilt",
             "Tentar apaziguar.",
-            "Esse não é o caminho do livro. No cânone, enfrentar Tilt no submundo — a lâmina perfura; fragmentos saem. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Enfrentar Tilt no submundo",
@@ -2662,7 +2662,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Submundo",
         "art": "scene-smoke",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "A escuridão se fechou como isolamento: dentro do domo, habilidades externas não eram reconhecidas, nem teleporte nem interferência. O fragmento maligno riu: o benigno não podia fazer nada e estava em desvantagem.",
           "Ino parou como algo que o mundo decidiu não precisar mais. Tilt baixou o domo: esperara o suficiente para Ino deixar de ser necessário. O teleporte aconteceu incompleto, o destino rejeitou a chegada, o espaço travou e foi corrigido à força. A luz substituiu a escuridão — e alguém já estava ali."
@@ -2676,12 +2676,12 @@ window.CAMPAIGN = [
           [
             "Ficar no domo",
             "Aceitar o isolamento.",
-            "Esse não é o caminho do livro. No cânone, teleporte corrigido à força — alguém já esperava do outro lado. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Fragmento maligno vence",
             "Deixar o maligno mandar.",
-            "Esse não é o caminho do livro. No cânone, teleporte corrigido à força — alguém já esperava do outro lado. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -2696,7 +2696,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Submundo",
         "art": "scene-broken",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Surgiu um ser de cabelos brancos, olhos azuis, segurando uma lanterna azul: — Quem permitiu que algo como você continuasse existindo? E por que tem alguém vivo aqui?",
           "Tilt e o fragmento maligno seguraram o benigno como refém. O ser voou à frente, forma humana só o suficiente para ser compreendido: não tinha medo, sentimentos nem empatia, apenas funções. Ino estava fora de especificação. Apontou a lanterna para Tilt: ele não deveria estar ali. Magia sombria não era reconhecida naquele plano, os tentáculos se desfizeram e Tilt foi repelido.",
@@ -2706,7 +2706,7 @@ window.CAMPAIGN = [
           [
             "Tilt vence Akane",
             "A escuridão domina o plano.",
-            "Esse não é o caminho do livro. No cânone, akane repele Tilt — lanterna azul; fragmentos voltam. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Akane repele Tilt",
@@ -2716,7 +2716,7 @@ window.CAMPAIGN = [
           [
             "Ino fica sem fragmentos",
             "Perder benigno e maligno.",
-            "Esse não é o caminho do livro. No cânone, akane repele Tilt — lanterna azul; fragmentos voltam. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 1
@@ -2731,7 +2731,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Submundo",
         "art": "scene-fog",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Ino voltou à realidade, chão sólido sob os pés — mas Trakam não estava lá, só ele e o idoso. Um pedaço da pele do braço do idoso caiu: — Não posso te substituir. Restam duas escolhas: eliminar ou criar. Um pilar precisa cair ou outro precisa nascer. Substituir já não é opção. E você está no meio disso.",
           "— Eu não quero fazer parte disso. Você só está testando o que funciona. Eu não sou uma variável sua. Pare de agir como se pudesse me reescrever. O idoso ficou imóvel e nada respondeu: nem o mundo, nem o sistema, nem o erro."
@@ -2745,12 +2745,12 @@ window.CAMPAIGN = [
           [
             "Aceitar eliminar",
             "Escolher um pilar para cair.",
-            "Esse não é o caminho do livro. No cânone, recusar ser variável — ino enfrenta o idoso de volta. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Aceitar criar",
             "Fazer nascer outro pilar.",
-            "Esse não é o caminho do livro. No cânone, recusar ser variável — ino enfrenta o idoso de volta. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -2774,7 +2774,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Cybergrad",
         "art": "scene-broken",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "— Cadê Trakam? O que você fez com ele!? A raiva corrompia Ino por dentro: pele obscura e cinzenta, olhos vazios, só ódio. O passo aconteceu depois, fios de cabelo tocando o chão e estremecendo a realidade.",
           "O idoso criou uma poça de água flutuando diante dele. — O quê? Eu tô careca? Os dedos demoraram meio segundo para fechar, como se precisassem de permissão. A voz saiu depois da fala: — Por que minha pele tá cinza?"
@@ -2783,7 +2783,7 @@ window.CAMPAIGN = [
           [
             "Ignorar o próprio corpo",
             "Só cobrar Trakam.",
-            "Esse não é o caminho do livro. No cânone, ver-se cinzento na poça — careca, desalinhado, pele cinza. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Ver-se cinzento na poça",
@@ -2793,7 +2793,7 @@ window.CAMPAIGN = [
           [
             "Atacar o idoso",
             "Partir para cima dele.",
-            "Esse não é o caminho do livro. No cânone, ver-se cinzento na poça — careca, desalinhado, pele cinza. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 1
@@ -2808,7 +2808,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Cybergrad",
         "art": "scene-fog",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "— Seu amigo foi buscar o bump, lembra? Ele disse que conseguia sozinho. O máximo que pode acontecer é ele morrer.",
           "Ino não se segurou: — Eu mesmo te mato se ele morrer. A voz veio desalinhada, primeiro o eco, depois a fala."
@@ -2822,12 +2822,12 @@ window.CAMPAIGN = [
           [
             "Aceitar a ida de Trakam",
             "Confiar que ele volta.",
-            "Esse não é o caminho do livro. No cânone, ameaçar o idoso — se Trakam morrer, Ino mata. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Ir atrás de Trakam",
             "Deixar o idoso ali.",
-            "Esse não é o caminho do livro. No cânone, ameaçar o idoso — se Trakam morrer, Ino mata. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -2842,7 +2842,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Cybergrad",
         "art": "bridge-scene",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "— Você não devia dizer coisas assim. O idoso ergueu a mão e uma luz se formou nos dedos, organizando-se. Não atravessou o espaço: apareceu direto no rosto de Ino. Sem impacto, sem dor, só ausência — a boca deixou de existir, não apagada, ignorada.",
           "Ino tentou falar e nada saiu. O idoso observou com calma: — Como o silêncio é bom, não é? — Agora eu posso explicar sem suas interrupções. Você deve eliminar— (corte) — Você vai pagar. A voz saiu errada, grave e arrastada, como vinda de lugar que não precisa de boca. A luz falhou, oscilou e se desfez como se nunca tivesse sido válida.",
@@ -2852,12 +2852,12 @@ window.CAMPAIGN = [
           [
             "Aceitar o silêncio",
             "Ouvir a explicação calado.",
-            "Esse não é o caminho do livro. No cânone, quebrar o silêncio imposto — a voz volta sem precisar de boca. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Fugir sem boca",
             "Correr do idoso.",
-            "Esse não é o caminho do livro. No cânone, quebrar o silêncio imposto — a voz volta sem precisar de boca. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Quebrar o silêncio imposto",
@@ -2877,7 +2877,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Cybergrad",
         "art": "scene-river",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "O gesto do idoso já tinha sido feito, só o resultado não chegara: o chão sob Ino acendeu no final atrasado do evento. O corpo tremeu de desalinhamento, cada parte chegando em momento diferente; ele já estava um metro à frente antes de decidir andar, a visão quebrada em pedaços.",
           "— Duas opções. Ou você resiste de novo e continua quebrando até não sobrar nada — o chão esquerdo escureceu, pesado e instável. Ou você aprende a funcionar, mesmo deixando de ser humano — o lado direito leve, quase opcional. Prédios imensos ao redor; o olho do idoso refletia intenção, não luz.",
@@ -2893,12 +2893,12 @@ window.CAMPAIGN = [
           [
             "Resistir e quebrar",
             "Escolher o lado escuro.",
-            "Esse não é o caminho do livro. No cânone, pedir para aprender — por Trakam, aceitar a lição forçada. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Recusar as duas opções",
             "Não jogar o jogo dele.",
-            "Esse não é o caminho do livro. No cânone, pedir para aprender — por Trakam, aceitar a lição forçada. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -2913,7 +2913,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Cybergrad",
         "art": "scene-smoke",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "O chão desapareceu sem cair nem sumir: só deixou de ser chão. Ino não caiu nem ficou de pé, sem referência. — Você já não tem escolha: ou mata ou morre. Espaço em branco muito abaixo dos pés.",
           "— Primeira lição: pare de confiar no que acontece. Comece a confiar no que já aconteceu. Num piscar, estavam no espaço em branco. Ino viu, não com os olhos, um movimento que ainda não tinha acontecido vindo direto nele. Entre árvores brancas, algo puxava o que vem antes do corpo: linhas retas, ângulos perfeitos, frio, errado. Piscou e viu um homem parado."
@@ -2922,7 +2922,7 @@ window.CAMPAIGN = [
           [
             "Confiar só no presente",
             "Ignorar o movimento futuro.",
-            "Esse não é o caminho do livro. No cânone, ver antes de acontecer — a primeira lição no espaço branco. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Ver antes de acontecer",
@@ -2932,7 +2932,7 @@ window.CAMPAIGN = [
           [
             "Fechar os olhos",
             "Não ver as árvores brancas.",
-            "Esse não é o caminho do livro. No cânone, ver antes de acontecer — a primeira lição no espaço branco. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 1
@@ -2947,7 +2947,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Cybergrad",
         "art": "scene-broken",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Piscou: nada. O homem saiu entre as árvores como se sempre estivesse ali, farda familiar, nada novo, só esquecido do jeito errado. — Você fugiu da área de contenção? Arma colada na cabeça de Ino: é fisicamente impossível ser híbrido naturalmente. — Você agora é propriedade de Cybergrad.",
           "Ino caiu, coração disparado: — Não, isso é um engano. — Você está preso, e se tentar resistir será um homem morto. A palavra saiu pura resistência: — Não. — Bem, eu avisei. O soldado atirou. E por um segundo que ainda não havia acontecido, Ino viu a mesma cena da silhueta."
@@ -2961,12 +2961,12 @@ window.CAMPAIGN = [
           [
             "Render-se a Cybergrad",
             "Aceitar ser propriedade.",
-            "Esse não é o caminho do livro. No cânone, resistir ao soldado — dizer não e levar o tiro. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Atacar o soldado",
             "Lutar desarmado.",
-            "Esse não é o caminho do livro. No cânone, resistir ao soldado — dizer não e levar o tiro. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -2981,7 +2981,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Cybergrad",
         "art": "scene-fog",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "— Então eu voltei no tempo. Ino apertava as mãos tentando ativar algum poder: — Vai, funciona, por favor! O soldado apareceu de novo, sem aviso: — Você fugiu da área de contenção?",
           "Ino recuou: — Não, eu vim a visita. — Visita pra quem? Ele travou, o calafrio voltou, as palavras não saíram — e ele correu. Mas o corpo não acompanhava a intenção: cada passo fora de ordem, primeiro o impacto, depois o movimento, depois a decisão. O chão branco rachava onde ele ainda nem tinha pisado."
@@ -2990,12 +2990,12 @@ window.CAMPAIGN = [
           [
             "Responder a visita",
             "Inventar um nome.",
-            "Esse não é o caminho do livro. No cânone, correr desalinhado — impacto, movimento, decisão — fora de ordem. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Ativar o poder",
             "Forçar a habilidade a funcionar.",
-            "Esse não é o caminho do livro. No cânone, correr desalinhado — impacto, movimento, decisão — fora de ordem. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Correr desalinhado",
@@ -3024,7 +3024,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Never Lands",
         "art": "scene-fog",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Trakam faz?",
         "text": [
           "O vento era seco e a raiva de Trakam não cedia: — Aquele velho transformou o Ino num frasco e ainda quer que eu busque o Bump pra ele. A lembrança veio cortada: se você conseguir, eu trago o Sairon de volta.",
           "Sentado na pedra fria, pensou: posso ir atrás do Bump, mas não encontrei civilização e o mapa de Cybergrad ficou com Ino. Ou descobrir a receita — mas preciso de um alquimista. — Eu não posso voltar sem isso. É uma questão de honra. Eu não preciso de ajuda pra isso. E seguiu sem rumo, sem companhia, sem apoio."
@@ -3038,12 +3038,12 @@ window.CAMPAIGN = [
           [
             "Voltar para Ino",
             "Desistir da busca.",
-            "Esse não é o caminho do livro. No cânone, seguir sozinho pelo Bump — honra: não voltar sem ele. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Procurar um alquimista",
             "Descobrir a receita primeiro.",
-            "Esse não é o caminho do livro. No cânone, seguir sozinho pelo Bump — honra: não voltar sem ele. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -3058,7 +3058,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Never Lands",
         "art": "bridge-scene",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Trakam faz?",
         "text": [
           "As montanhas se estendiam como vazio sólido e um rio cortava o caminho. Trakam viu um papel preso na lama, encharcado, letras quase dissolvidas: o verdadeiro herói escolhe ficar entre o perigo.",
           "— Isso é ridículo. Ia rasgar, mas não rasgou. Ficou parado tempo demais, como se esperasse aquilo mudar sozinho. O vento puxou o papel e ele segurou com mais força: — Quem escreveu isso? O silêncio não era do mundo: era dentro dele. — Eu preciso encontrar o Bump... não por mim. O vento bateu forte e, pela primeira vez, ele não respondeu com raiva. Só continuou andando."
@@ -3067,7 +3067,7 @@ window.CAMPAIGN = [
           [
             "Rasgar o papel",
             "Destruir a frase ridícula.",
-            "Esse não é o caminho do livro. No cânone, guardar o papel — a frase incompleta fica com ele. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Guardar o papel",
@@ -3077,7 +3077,7 @@ window.CAMPAIGN = [
           [
             "Largar o papel no rio",
             "Deixar a água levar.",
-            "Esse não é o caminho do livro. No cânone, guardar o papel — a frase incompleta fica com ele. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 1
@@ -3092,7 +3092,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Never Lands",
         "art": "scene-river",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Trakam faz?",
         "text": [
           "Os dias passaram sem forma, o corpo pesava e Trakam parou de contar — não por esquecer, mas porque não importava. Ele subia. Só isso. Três semanas, mãos sangrando contra a pedra, unhas que já não existiam.",
           "Encostou a testa na rocha: — Eu ainda tô subindo. Lá embaixo só havia vazio e distância; por um segundo, cair pareceu mais simples. Mas ele não caiu: subiu mais um metro. Algo mudou nele: não havia mais prova nem orgulho, só um motivo simples demais para ser bonito — não deixar mais ninguém cair naquele vazio."
@@ -3101,12 +3101,12 @@ window.CAMPAIGN = [
           [
             "Descer a montanha",
             "Voltar ao rio.",
-            "Esse não é o caminho do livro. No cânone, continuar subindo — três semanas; não deixar ninguém cair. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Desistir no topo",
             "Parar onde está.",
-            "Esse não é o caminho do livro. No cânone, continuar subindo — três semanas; não deixar ninguém cair. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Continuar subindo",
@@ -3126,7 +3126,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Never Lands",
         "art": "scene-smoke",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Trakam faz?",
         "text": [
           "Próximo ao topo, uma caverna surgiu entre as rochas. Pernas tremendo, braços queimando, ar pesado. A escuridão era absoluta — mas não para ele: o olho vermelho via uma luz distante.",
           "Então ele viu uma figura. Antes que ela reagisse, Trakam avançou e a mão fechou no pescoço dela: — Quem é você? E onde nós estamos? A criatura tinha aparência quebrada, como gesso rachado, pó caindo do rosto como se estivesse se desfazendo."
@@ -3140,12 +3140,12 @@ window.CAMPAIGN = [
           [
             "Observar escondido",
             "Não se revelar.",
-            "Esse não é o caminho do livro. No cânone, agarrar a figura pelo pescoço — exigir respostas na caverna. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Fugir da caverna",
             "Voltar à montanha.",
-            "Esse não é o caminho do livro. No cânone, agarrar a figura pelo pescoço — exigir respostas na caverna. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -3160,7 +3160,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Never Lands",
         "art": "scene-broken",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Trakam faz?",
         "text": [
           "Ela hesitou, não por medo, por escolha: — Eu sou um Cyberlander. E não cumpri minha missão. Trakam soltou um pouco o aperto: — Então você é um dos heróis lendários? Apertou de novo: — Não mente pra mim! Se fosse um Cyberlander, não seria tão fraco.",
           "— Não é sobre você. Eu devia acompanhar seu amigo. O silêncio mudou. — Então você também é como o idoso! O soco veio seco, ecoando na caverna. O corpo caiu, mas a frase ficou no ar: o verdadeiro herói fica entre o perigo e quem não pode se defender."
@@ -3169,7 +3169,7 @@ window.CAMPAIGN = [
           [
             "Soltar e ouvir",
             "Deixar a figura explicar.",
-            "Esse não é o caminho do livro. No cânone, socar o Cyberlander — a frase do papel se completa na queda. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Socar o Cyberlander",
@@ -3179,7 +3179,7 @@ window.CAMPAIGN = [
           [
             "Pedir ajuda a ele",
             "Usar o herói lendário.",
-            "Esse não é o caminho do livro. No cânone, socar o Cyberlander — a frase do papel se completa na queda. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 1
@@ -3194,7 +3194,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Never Lands",
         "art": "scene-fog",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Trakam faz?",
         "text": [
           "— Eu pensava que Cyberlanders fossem heróis. Não se aproxima do Ino. Nem de mim. O corpo no chão ainda tentava falar: — Encontre os outros. Leve-os até Ino. É a única forma de quebrar o destino.",
           "— Como você sabe a frase do papel? O corpo já não respondia. A máscara caiu: um rosto escuro, sem nariz. — Acorda. Mas não havia mais resposta.",
@@ -3209,12 +3209,12 @@ window.CAMPAIGN = [
           [
             "Ficar com o corpo",
             "Esperar ele acordar.",
-            "Esse não é o caminho do livro. No cânone, seguir o rastro vermelho — enxofre, fumaça e respostas. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Enterrar o Cyberlander",
             "Dar um fim digno ali.",
-            "Esse não é o caminho do livro. No cânone, seguir o rastro vermelho — enxofre, fumaça e respostas. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -3238,7 +3238,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Never Lands",
         "art": "bridge-scene",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Trakam faz?",
         "text": [
           "O silêncio caminhava junto deles: não era paz, era espera. Trakam seguia atrás do homem, mão ainda tensa: — Você não respondeu à minha pergunta. — Respondi. — Não. Você só falou em códigos.",
           "— Isso não é algo que se explica direito. Só se reconhece depois. — Então explica pra mim. O homem parou, o vento também, tudo imóvel por alguns segundos. — Você quer saber o que ele é. — Quero saber o que aquilo faz com suas vítimas.",
@@ -3248,12 +3248,12 @@ window.CAMPAIGN = [
           [
             "Andar em silêncio",
             "Não perguntar nada.",
-            "Esse não é o caminho do livro. No cânone, cobrar respostas do homem — códigos não bastam para Trakam. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Abandonar o homem",
             "Seguir sozinho de novo.",
-            "Esse não é o caminho do livro. No cânone, cobrar respostas do homem — códigos não bastam para Trakam. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Cobrar respostas do homem",
@@ -3273,7 +3273,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Never Lands",
         "art": "scene-river",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Trakam faz?",
         "text": [
           "— Explica o suficiente pra você entender que seu olho te mudou. — Meu olho me mudou. — Mudou, sim. Você só ainda não viu como.",
           "— Quando você encontrou aquilo na floresta, você não foi atacado. Você foi lido. — Lido? Como se eu fosse um livro? — Mas não um livro inteiro. Só algumas páginas. E o que acontece quando alguém lê só parte de um livro? Ele começa a imaginar o resto.",
@@ -3288,12 +3288,12 @@ window.CAMPAIGN = [
           [
             "Negar a leitura",
             "Chamar de mentira.",
-            "Esse não é o caminho do livro. No cânone, entender que foi lido — só algumas páginas; o resto é imaginação. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Pedir para ser lido inteiro",
             "Querer o livro completo.",
-            "Esse não é o caminho do livro. No cânone, entender que foi lido — só algumas páginas; o resto é imaginação. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -3308,7 +3308,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Never Lands",
         "art": "scene-smoke",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Trakam faz?",
         "text": [
           "O chão parecia mais atento, reagindo aos passos. — Você falou ele antes. Isso não é um monstro comum. — Não. É uma condição. — Condição de quê? — De existência incompleta.",
           "— Você está dizendo que isso transforma pessoas? — Não transforma. Ele expõe o que já estava quebrado. E depois disso você nunca mais volta a ser inteiro do mesmo jeito.",
@@ -3318,7 +3318,7 @@ window.CAMPAIGN = [
           [
             "Exigir cura",
             "Pedir para voltar a ser inteiro.",
-            "Esse não é o caminho do livro. No cânone, ouvir a verdade — vivo porque não foi entendido por completo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Ouvir a verdade",
@@ -3328,7 +3328,7 @@ window.CAMPAIGN = [
           [
             "Negar o que está quebrado",
             "Dizer que está inteiro.",
-            "Esse não é o caminho do livro. No cânone, ouvir a verdade — vivo porque não foi entendido por completo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 1
@@ -3343,7 +3343,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Never Lands",
         "art": "scene-broken",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Trakam faz?",
         "text": [
           "Um som distante ecoou pela montanha, algo lembrando. Pressão atrás dos olhos de Trakam; piscou e o mundo pareceu duplicar, e sumiu. — Você sentiu isso? O homem fechou os olhos: — Sim.",
           "— Ele está perto de novo? — Ele não volta. Ele continua. — Então isso vai acontecer de novo? O homem se sentou sob uma pedra, calmo demais: — Não de novo. Mais fundo."
@@ -3357,12 +3357,12 @@ window.CAMPAIGN = [
           [
             "Correr da montanha",
             "Fugir do som.",
-            "Esse não é o caminho do livro. No cânone, sentir a presença continuar — não volta: continua, mais fundo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Ignorar a pressão",
             "Fingir que não sentiu.",
-            "Esse não é o caminho do livro. No cânone, sentir a presença continuar — não volta: continua, mais fundo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -3377,7 +3377,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Never Lands",
         "art": "scene-fog",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Trakam faz?",
         "text": [
           "Algo aconteceu no corpo de Trakam: incômodo no olho direito, como tocado por dentro. — Ele tá aqui. Você acabou de ser lembrado. — Lembrado? — Ele veio buscar o olho sanguíneo.",
           "O vento carregava múltiplas direções. — Então isso não acabou. — Não. Só começou. A montanha respondeu com tremor leve. — Feche os olhos. Ele se conecta por eles.",
@@ -3387,12 +3387,12 @@ window.CAMPAIGN = [
           [
             "Abrir os olhos",
             "Encarar a criatura.",
-            "Esse não é o caminho do livro. No cânone, fechar os olhos — não ser lido por completo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Arrancar o olho",
             "Tirar o olho sanguíneo.",
-            "Esse não é o caminho do livro. No cânone, fechar os olhos — não ser lido por completo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Fechar os olhos",
@@ -3412,7 +3412,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Never Lands",
         "art": "bridge-scene",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Trakam faz?",
         "text": [
           "Cheiro de sangue com enxofre, calor distorcendo a montanha. — Parece que estamos cercados. Me dê a mão, guerreiro javali. Trakam segurou.",
           "— Como você sabia disso? Fechar os olhos poderia ter evitado tudo o que eu passei. A dor explodiu e o olho vermelho se abriu sozinho. O homem soltou a mão: — Ele encontrou um ponto de abertura.",
@@ -3427,12 +3427,12 @@ window.CAMPAIGN = [
           [
             "Olhar para a criatura",
             "Abrir os olhos para ela.",
-            "Esse não é o caminho do livro. No cânone, ficar atrás das chamas — a leitura falha dentro do fogo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Sair da barreira",
             "Correr para fora do fogo.",
-            "Esse não é o caminho do livro. No cânone, ficar atrás das chamas — a leitura falha dentro do fogo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -3447,7 +3447,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Never Lands",
         "art": "scene-river",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Trakam faz?",
         "text": [
           "O homem avançou dentro das chamas: — Agora. Essa foi sua pior escolha. Sinta a dor. O fogo alcançou os braços dele: não queimava o alvo, quebrava a sincronização entre percepção e presença. A aura perdeu a cor, cinza estável e perigosa.",
           "Pedras caíam da montanha, o fogo desestabilizava tudo e a presença perdeu o foco por um instante. O homem abriu os olhos: a presença avançava sem forma, focada, observando. Shidda não recuou: levantou a mão, travou o olhar no vazio à frente de Trakam. — Achei. Deu um passo e atacou um ponto exato no ar. Impacto."
@@ -3456,7 +3456,7 @@ window.CAMPAIGN = [
           [
             "Shidda recua",
             "Não enfrentar a presença.",
-            "Esse não é o caminho do livro. No cânone, shidda ataca o ponto no ar — o golpe acerta o vazio exato. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Shidda ataca o ponto no ar",
@@ -3466,7 +3466,7 @@ window.CAMPAIGN = [
           [
             "Trakam ataca",
             "Avançar de olhos abertos.",
-            "Esse não é o caminho do livro. No cânone, shidda ataca o ponto no ar — o golpe acerta o vazio exato. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 1
@@ -3490,7 +3490,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Cybergrad",
         "art": "scene-river",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "O mundo não voltou ao normal: escolheu uma versão estável por alguns segundos. Ino não se moveu porque, pela primeira vez, percebeu que se movia antes de decidir. O nome Trakam ainda estava ali, mas não encaixava, como palavra repetida até perder o sentido.",
           "Ino fechou os olhos e viu: não era visão, era antecipação. Fragmentos: Trakam caindo sob fogo azul, olhos no vazio, algo observando através dele. Abriu os olhos, respiração desalinhada: tem alguma coisa atrás dele."
@@ -3504,12 +3504,12 @@ window.CAMPAIGN = [
           [
             "Não fechar os olhos",
             "Recusar os fragmentos.",
-            "Esse não é o caminho do livro. No cânone, ver a antecipação — trakam caindo, fogo azul, olhos no vazio. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Chamar por Trakam",
             "Gritar o nome que não encaixa.",
-            "Esse não é o caminho do livro. No cânone, ver a antecipação — trakam caindo, fogo azul, olhos no vazio. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -3524,7 +3524,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Cybergrad",
         "art": "scene-smoke",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "— Ainda não percebeu? O mundo está desequilibrado. O espaço vibrou como se algo fosse ativado ou lembrado. — Segunda lição. O idoso ergueu a mão, mas dessa vez Ino viu antes e recuou no tempo errado; o ataque passou por onde ele estaria. — Melhor.",
           "O corpo tremia de excesso: informação demais, tempo fora de controle, possibilidades se sobrepondo. — Eu não consigo segurar isso. Vejo coisas que não existem e é difícil saber o que é real ou alucinatório. — Esse é o ponto."
@@ -3533,12 +3533,12 @@ window.CAMPAIGN = [
           [
             "Ficar parado",
             "Receber o golpe da lição.",
-            "Esse não é o caminho do livro. No cânone, recuar antes do ataque — ver antes e sair no tempo errado. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Contra-atacar o idoso",
             "Devolver o ataque.",
-            "Esse não é o caminho do livro. No cânone, recuar antes do ataque — ver antes e sair no tempo errado. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Recuar antes do ataque",
@@ -3558,7 +3558,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Cybergrad",
         "art": "scene-broken",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "O mundo falhou e tudo parou: até o idoso, até o som, até o tempo. No vazio, Ino viu não futuro nem passado, mas escolha: um ponto único, pequeno, fixo e imutável enquanto o resto colapsava em possibilidades.",
           "Ele respirou fundo e, pela primeira vez, não tentou prever: escolheu. Os olhos se abriram, o mundo voltou e o idoso voltou atrasado, como se perdesse um fragmento do próprio tempo. — Você viu. — Eu escolhi. — Então já passou da primeira barreira."
@@ -3567,7 +3567,7 @@ window.CAMPAIGN = [
           [
             "Prever tudo",
             "Segurar todas as possibilidades.",
-            "Esse não é o caminho do livro. No cânone, escolher em vez de prever — o ponto fixo no meio do colapso. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Escolher em vez de prever",
@@ -3577,7 +3577,7 @@ window.CAMPAIGN = [
           [
             "Não escolher nada",
             "Ficar no vazio parado.",
-            "Esse não é o caminho do livro. No cânone, escolher em vez de prever — o ponto fixo no meio do colapso. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 1
@@ -3592,7 +3592,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Cybergrad",
         "art": "scene-fog",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "O mundo rasgou sem aviso e sem som: Cybergrad destruída no chão, torres partidas como ossos expostos, céu errado e fogo azul consumindo tudo. Ino estava lá sem estar, fora do tempo, observando e sentindo.",
           "Trakam caindo, corpo atravessado por algo que não deveria existir, olhos vazios mas não mortos — pior: observados. Algo olhava através dele como por uma janela, algo que não pertencia àquele mundo. Aquilo continua atrás dele."
@@ -3606,12 +3606,12 @@ window.CAMPAIGN = [
           [
             "Fechar os olhos na visão",
             "Não ver o futuro.",
-            "Esse não é o caminho do livro. No cânone, ver Cybergrad destruída — trakam como janela para algo errado. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Entrar na visão",
             "Tentar salvar Trakam ali.",
-            "Esse não é o caminho do livro. No cânone, ver Cybergrad destruída — trakam como janela para algo errado. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -3626,7 +3626,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Cybergrad",
         "art": "bridge-scene",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "A visão quebrou e Ino caiu de joelhos no presente: — Onde ele está? Você mandou ele! Você sabia! Ele não podia ir sozinho! O ar distorceu. — Eu podia mandar você também. Mas qual seria a graça?",
           "— Ele foi buscar o Bump enquanto você tentava sair do fluxo. — Bump... Você consegue cuidar da realidade?! Por que enviou ele?! O idoso hesitou, algo incomum: — Porque ele escolheu ir.",
@@ -3636,12 +3636,12 @@ window.CAMPAIGN = [
           [
             "Aceitar em silêncio",
             "Não cobrar nada.",
-            "Esse não é o caminho do livro. No cânone, cobrar o idoso por Trakam — ele foi porque escolheu ir. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Ir atrás de Trakam",
             "Partir na hora.",
-            "Esse não é o caminho do livro. No cânone, cobrar o idoso por Trakam — ele foi porque escolheu ir. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Cobrar o idoso por Trakam",
@@ -3661,7 +3661,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Cybergrad",
         "art": "scene-river",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "— Fala. — Eu não vejo ele. — Como assim não vê? — O Bump distorce o rastro, limita alguns dos meus poderes e reescreve a presença. Para mortais é só mais uma coisa; para algo como nós, ele começa a apagar. É como se nunca estivesse num lugar só, porque ele não larga. E agora está espalhado.",
           "— Então você não consegue ver ele porque ele achou o Bump? — Não. Eu não consigo ver ele porque, enquanto você estava fora do tempo, eu materializei o Bump. Eu só vejo sangue."
@@ -3675,12 +3675,12 @@ window.CAMPAIGN = [
           [
             "Não acreditar",
             "Exigir outra explicação.",
-            "Esse não é o caminho do livro. No cânone, ouvir que só há sangue — o Bump materializado apaga o rastro. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Pedir o Bump",
             "Querer materializar também.",
-            "Esse não é o caminho do livro. No cânone, ouvir que só há sangue — o Bump materializado apaga o rastro. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -3695,7 +3695,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Cybergrad",
         "art": "scene-smoke",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Algo dentro de Ino quebrou como desalinhamento e outra coisa começou a observar de volta. A voz saiu mais grave e funda, como se não viesse só dele: — Você podia.",
           "— Escolher isso não tem volta. Os olhos dele estavam menos instáveis, mais definidos: — Eu tô escolhendo parar. O espaço se alinhou a ele. — Você deixou ele ir. Você me prometeu ajuda. Você podia impedir. Então você faz parte disso.",
@@ -3705,7 +3705,7 @@ window.CAMPAIGN = [
           [
             "Desistir da eliminação",
             "Baixar a mão.",
-            "Esse não é o caminho do livro. No cânone, escolher eliminar — aprender enquanto apaga. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Escolher eliminar",
@@ -3715,7 +3715,7 @@ window.CAMPAIGN = [
           [
             "Eliminar Trakam",
             "Apagar o amigo do rastro.",
-            "Esse não é o caminho do livro. No cânone, escolher eliminar — aprender enquanto apaga. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 1
@@ -3730,7 +3730,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Cybergrad",
         "art": "scene-broken",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "O ar se partiu e uma fissura lateral, errada, abriu fora da lógica do confronto. — Eu não sou o problema. O que você quer eliminar ainda está dentro de você: seu maior trauma encarnado. O pilar do caos, um pedaço seu replicado, aquilo que você empurrou para fora e voltou com forma própria.",
           "Algo em Ino reagiu errado e profundo, abrindo caminho. O espaço rasgou e Tilt surgiu: instável, quebrado, corpo falhando entre presença e ausência, olhos sem emoção nem julgamento, só execução. — Sai. Não era pedido, era comando. Tilt já estava na frente dele: impacto seco e direto, Ino lançado para trás, dor antes da queda."
@@ -3744,12 +3744,12 @@ window.CAMPAIGN = [
           [
             "Fugir da fissura",
             "Não olhar para Tilt.",
-            "Esse não é o caminho do livro. No cânone, enfrentar Tilt que surge — o trauma com forma própria. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Abraçar Tilt",
             "Tratar como irmão.",
-            "Esse não é o caminho do livro. No cânone, enfrentar Tilt que surge — o trauma com forma própria. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -3764,7 +3764,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Cybergrad",
         "art": "scene-fog",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Ino tentou ver e prever, mas não havia múltiplos caminhos: Tilt não criava possibilidades, encerrava. Outro ataque direto no torso, sem variação; o braço levantou tarde e o golpe atravessou a defesa e a percepção. O ponto de escolha sumiu.",
           "O mundo deixou de oferecer escolha. Ino caiu de joelhos, Tilt se aproximando passo a passo, sem erro. Ele não estava ali para lutar, estava para corrigir. O último impacto veio sem anúncio e Ino não viu, não escolheu, não evitou: só recebeu. O corpo cedeu, o mundo estabilizou e Ino perdeu."
@@ -3773,12 +3773,12 @@ window.CAMPAIGN = [
           [
             "Vencer Tilt na antecipação",
             "Prever cada golpe.",
-            "Esse não é o caminho do livro. No cânone, perder para Tilt — sem escolha, sem previsão, só impacto. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Eliminar Tilt ali",
             "Apagar o pilar do chaos.",
-            "Esse não é o caminho do livro. No cânone, perder para Tilt — sem escolha, sem previsão, só impacto. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Perder para Tilt",
@@ -3798,7 +3798,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Cybergrad",
         "art": "bridge-scene",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "O idoso se aproximou: — Última parte da lição. Quem você escolhe ser quando não existe mais o mesmo você? Mundo escuro total, sem forma, direção ou tempo. Nenhuma memória confiável, só decisão.",
           "Ino forçou não a lembrar, mas a escolher. A voz saiu estável pela primeira vez: — Eu escolho ficar. Um puxão violento no peito: Tilt o agarrava como parte do mesmo ponto de existência. O vento voltou frio e real, e Ino só decidiu ficar de pé — e ficou, sem atraso nem falha. Por um instante ele funcionou, e isso era muito mais perigoso."
@@ -3807,7 +3807,7 @@ window.CAMPAIGN = [
           [
             "Escolher sumir",
             "Não ficar de pé.",
-            "Esse não é o caminho do livro. No cânone, escolher ficar — decidir existir mesmo sem ser o mesmo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Escolher ficar",
@@ -3817,7 +3817,7 @@ window.CAMPAIGN = [
           [
             "Escolher ser Tilt",
             "Trocar de lugar com ele.",
-            "Esse não é o caminho do livro. No cânone, escolher ficar — decidir existir mesmo sem ser o mesmo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 1
@@ -3832,7 +3832,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Cybergrad",
         "art": "scene-river",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Tilt aumentou a força. O idoso se teleportou à frente: — Prepare-se. Isso não é apenas uma conexão, é um confronto. Se você não o eliminar, só restará uma escolha.",
           "O mundo tremeu em resposta, como se algo tivesse ouvido e aceitado. Explosão de força: Tilt empurrou Ino sob prédios de Cybergrad. A queda veio primeiro, a dor depois. Três prédios derrubados, um deles em cima de Ino. E o silêncio foi o que restou."
@@ -3846,12 +3846,12 @@ window.CAMPAIGN = [
           [
             "Eliminar Tilt antes",
             "Cumprir a eliminação.",
-            "Esse não é o caminho do livro. No cânone, ser soterrado em Cybergrad — três prédios; um sobre Ino. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Fugir do confronto",
             "Sair de Cybergrad.",
-            "Esse não é o caminho do livro. No cânone, ser soterrado em Cybergrad — três prédios; um sobre Ino. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -3875,7 +3875,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Cybergrad",
         "art": "scene-smoke",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "O silêncio se rompeu. O idoso fechou os olhos e uma aura se formou, tentando verificar se Ino estava vivo — não funcionou. — Por hoje, é melhor eu parar com o Bump. Vai ter que ser na moda antiga.",
           "Foi até o prédio: não havia sangue nem sinais de Tilt. Então uma visão apareceu: Lupyter, o Observador."
@@ -3884,12 +3884,12 @@ window.CAMPAIGN = [
           [
             "Usar o Bump de novo",
             "Forçar a verificação.",
-            "Esse não é o caminho do livro. No cânone, procurar Ino nos escombros — sem sangue, sem Tilt. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Abandonar a busca",
             "Ir embora de Cybergrad.",
-            "Esse não é o caminho do livro. No cânone, procurar Ino nos escombros — sem sangue, sem Tilt. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Procurar Ino nos escombros",
@@ -3909,7 +3909,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Cybergrad",
         "art": "scene-broken",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "— Lucky, onde estão os pilares? Ino devia eliminar o Tilt, não morrer. O corpo do idoso falhou: não era forma verdadeira. A pele de idoso sumia enquanto luz intensa surgia e o espaço se curvava por hierarquia. Lupyter havia chegado.",
           "— Lucky, você deveria ser um corretor de bugs. Como corrige algo sem saber onde está o erro? Você não andou tomando Bump por aí, né? — N... não, chefe."
@@ -3923,12 +3923,12 @@ window.CAMPAIGN = [
           [
             "TRIGGER",
             "placeholder",
-            "Esse não é o caminho do livro. No cânone, ser cobrado por Lupyter — o idoso é Lucky, corretor de bugs. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Negar ser Lucky",
             "Fingir ser só um idoso.",
-            "Esse não é o caminho do livro. No cânone, ser cobrado por Lupyter — o idoso é Lucky, corretor de bugs. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -3943,7 +3943,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Cybergrad",
         "art": "scene-fog",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Lupyter criou uma garrafa de Bump concentrado e jogou aos pés de Lucky: — Eu sei o que você faz. O Bump não enfraquece você, interfere em como a realidade responde aos seus poderes. Os pés de Lucky corroíam.",
           "— Por que você é tão viciado na sua única fraqueza? — Eu consigo parar quando quiser. — Para humanos é apenas uma bebida; para seres como nós, é veneno. Você bebe porque sente falta de ser alguém comum, que sente medo, alegria e arrependimento. Não procura força: tenta lembrar como era existir. Você nunca esteve viciado no Bump, Lucky. Está viciado na versão de você que aparece quando bebe."
@@ -3957,12 +3957,12 @@ window.CAMPAIGN = [
           [
             "TRIGGER",
             "placeholder",
-            "Esse não é o caminho do livro. No cânone, ouvir a verdade sobre o vício — viciado na versão que bebe. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Jogar a garrafa longe",
             "Recusar o Bump ali.",
-            "Esse não é o caminho do livro. No cânone, ouvir a verdade sobre o vício — viciado na versão que bebe. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -3977,7 +3977,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Cybergrad",
         "art": "bridge-scene",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Lupyter tocou Lucky, pegando os machucados para si e regenerando: — Sabe por que eu nunca te apaguei da existência? Porque eu corrijo antes que o erro vire realidade. E você está começando a falhar nisso.",
           "Trocou o véu dele pelo que o idoso vestia: — Use meu véu espiritual. Mas se você não conseguir corrigir na terceira opção, certamente morrerá."
@@ -3986,7 +3986,7 @@ window.CAMPAIGN = [
           [
             "Recusar o véu",
             "Não aceitar a troca.",
-            "Esse não é o caminho do livro. No cânone, receber o véu de Lupyter — corrigir na terceira opção ou morrer. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Receber o véu de Lupyter",
@@ -3996,7 +3996,7 @@ window.CAMPAIGN = [
           [
             "Pedir mais poder",
             "Querer força em vez de véu.",
-            "Esse não é o caminho do livro. No cânone, receber o véu de Lupyter — corrigir na terceira opção ou morrer. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 1
@@ -4011,7 +4011,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Cybergrad",
         "art": "scene-river",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Um estrondo rasgou o ar, fumaça e luzes engoliram Cybergrad até virar nevoeiro sem forma. Ino estava soterrado, ossos quebrados, corpo imóvel entre destroços. Lucky avançou: — Ei, Ino! Sou eu, o idoso.",
           "Algo surgiu na neblina: não luz, ausência dela. Um vazio que apagava espaço e arrastava o tempo. — Não se esconde. Você não vai fugir de mim. O chão tremeu, a realidade cedia, e Tilt surgiu encarando a pupila de Lucky: — Ser divino, eu sei que você estava com ele. Se não colaborar, estrago a vida de Ino e o seu trabalho."
@@ -4025,12 +4025,12 @@ window.CAMPAIGN = [
           [
             "Lucky entrega Ino",
             "Colaborar com Tilt.",
-            "Esse não é o caminho do livro. No cânone, tilt confronta Lucky — ameaça ao trabalho do corretor. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Lucky foge da neblina",
             "Abandonar os escombros.",
-            "Esse não é o caminho do livro. No cânone, tilt confronta Lucky — ameaça ao trabalho do corretor. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -4045,7 +4045,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Cybergrad",
         "art": "scene-smoke",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "— Tilt, você não é especial. Pilares não são indivíduos, são funções. Eu já lidei com erros desse tipo. — Se você é tão forte, por que ainda não me apagou da realidade? Então é isso: eu sou o erro. Se você não fizer nada, eu faço.",
           "Tilt levantou as mãos, escuridão se espalhando pelo chão até os prédios, que começaram a afundar como apagados da existência. — Ele morre hoje, e eu quero ter essa certeza.",
@@ -4055,12 +4055,12 @@ window.CAMPAIGN = [
           [
             "Lucky apaga Tilt",
             "Corrigir o erro na hora.",
-            "Esse não é o caminho do livro. No cânone, tilt apaga prédios e viaturas — a polícia não entende o que enfrenta. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "A polícia prende Tilt",
             "A rendição funciona.",
-            "Esse não é o caminho do livro. No cânone, tilt apaga prédios e viaturas — a polícia não entende o que enfrenta. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Tilt apaga prédios e viaturas",
@@ -4080,7 +4080,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Cybergrad",
         "art": "scene-broken",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Lucky fechou os olhos e tentou usar o poder: falhou. A realidade travou em glitch, o chão piscou e não era possível encontrar Ino. Tilt sorriu: — O Bump já te quebrou por dentro, não é mesmo? Você não está corrigindo mais nada, porque você virou o erro.",
           "Tilt se aproximou gargalhando: — Não teve terceira opção, Lucky. Sua escolha é a morte. Então algo se moveu sob os destroços, lento e arrastado: — Lucky? A voz desalinhada, dita depois de acontecer. Lucky congelou, não feliz, preocupado: era a primeira vez que não reconhecia um pilar com facilidade."
@@ -4089,7 +4089,7 @@ window.CAMPAIGN = [
           [
             "Ino continua soterrado",
             "Nada se move.",
-            "Esse não é o caminho do livro. No cânone, ino chama dos escombros — voz desalinhada sob os destroços. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Ino chama dos escombros",
@@ -4099,7 +4099,7 @@ window.CAMPAIGN = [
           [
             "Lucky encontra Ino fácil",
             "O poder funciona.",
-            "Esse não é o caminho do livro. No cânone, ino chama dos escombros — voz desalinhada sob os destroços. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 1
@@ -4114,7 +4114,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Cybergrad",
         "art": "scene-fog",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "O corpo de Ino se ergueu sem continuidade, partes vindo antes e outras atrasando, como pedaços em tempos diferentes. Pele cinza que a luz tocava e não voltava, traços falhando, cabelos caindo apagados antes de tocar o chão, olhos vazios sem profundidade nem vida.",
           "A sombra não acompanhava: permanecia parada um, dois segundos e tentava alcançar, sempre desalinhada. A manga falhou, desapareceu e voltou diferente. Tilt observava sem sorrir nem debochar, só analisando: — Isso não é uma sobrevivência. Isso é uma falha. Pela primeira vez, Tilt não avançou: analisava algo sem resposta, e isso era impossível.",
@@ -4129,12 +4129,12 @@ window.CAMPAIGN = [
           [
             "Emergir curado",
             "Voltar inteiro dos escombros.",
-            "Esse não é o caminho do livro. No cânone, emergir como falha — cinzento, sombra atrasada, olhos vazios. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Não emergir",
             "Ficar sob o prédio.",
-            "Esse não é o caminho do livro. No cânone, emergir como falha — cinzento, sombra atrasada, olhos vazios. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -4149,7 +4149,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Cybergrad",
         "art": "bridge-scene",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Ino olhou para Lucky demorando, como lembrando como fazer aquilo: — Eu lembro de você. Mas não sei por quê. As memórias não voltavam em ordem; pessoas existiam como nomes sem significado.",
           "O chão sob os pés tremeu sem quebrar, esperando confirmação, como o mundo inteiro indeciso sobre se Ino ainda deveria existir. Ninguém respondeu: nem o mundo, nem Tilt, nem Ino.",
@@ -4159,12 +4159,12 @@ window.CAMPAIGN = [
           [
             "Cair de novo",
             "Não sustentar o corpo.",
-            "Esse não é o caminho do livro. No cânone, ficar de pé diante de Tilt — erro suficiente para travar o mundo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Atacar Tilt",
             "Partir para o confronto.",
-            "Esse não é o caminho do livro. No cânone, ficar de pé diante de Tilt — erro suficiente para travar o mundo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Ficar de pé diante de Tilt",
@@ -4193,7 +4193,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Vazio",
         "art": "scene-broken",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Lucky se aproximou: — Você não tem mais escolha. Segurou Ino e os dois levitaram, subindo lentamente com o vento passando pelos corpos. — Olhe para baixo, Ino.",
           "Muito abaixo, dois javalis humanoides lutavam sob uma ponte, cenário distante como lembrança perdida. — Por que você está me mostrando isso? — Porque você estava lá, Ino. Você não se lembra? A ponte começou a ruir, a madeira se abriu e um dos javalis caiu no buraco."
@@ -4207,12 +4207,12 @@ window.CAMPAIGN = [
           [
             "Não olhar para baixo",
             "Recusar a cena.",
-            "Esse não é o caminho do livro. No cânone, ver a ponte do alto — a lembrança que Ino não reconhece. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Descer até a ponte",
             "Entrar na lembrança.",
-            "Esse não é o caminho do livro. No cânone, ver a ponte do alto — a lembrança que Ino não reconhece. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -4227,7 +4227,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Vazio",
         "art": "scene-fog",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Ino arregalou os olhos: — Não... Eu não sou um Porkideo, moço. Lucky olhou para o céu: — Seu efeito colateral é pesado. Suas memórias se misturam e desaparecem cada vez que você usa seus poderes.",
           "Aproximaram-se da cena: — Você não reconhece ninguém? Por alguns segundos nada, até o corpo de Ino recuar bruscamente, respiração pesada: — Já faz tanto tempo... Ele morreu. Uma lembrança atravessou: Sairon, sangue, o chão. — Eu me lembro. Ele estava sangrando no chão. Um dia eu fiz amizade com ele. Foi nessa ponte. Ele foi o único que ficou enquanto o outro..."
@@ -4236,7 +4236,7 @@ window.CAMPAIGN = [
           [
             "Continuar sem lembrar",
             "Nada atravessa a mente.",
-            "Esse não é o caminho do livro. No cânone, lembrar de Sairon — sangue, ponte e amizade voltando. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Lembrar de Sairon",
@@ -4246,7 +4246,7 @@ window.CAMPAIGN = [
           [
             "Lembrar de tudo de uma vez",
             "Memória completa e limpa.",
-            "Esse não é o caminho do livro. No cânone, lembrar de Sairon — sangue, ponte e amizade voltando. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 1
@@ -4261,7 +4261,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Vazio",
         "art": "bridge-scene",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "— Ino. Lucky interrompeu: os olhos dele estavam completamente brancos. — Suas memórias estão instáveis. É melhor você não terminar essa memória.",
           "Antes da resposta, Lucky teleportou os dois: sem chão, céu ou horizonte, apenas vazio completamente escuro onde flutuavam."
@@ -4270,12 +4270,12 @@ window.CAMPAIGN = [
           [
             "Terminar a memória",
             "Ver até o fim.",
-            "Esse não é o caminho do livro. No cânone, ser levado ao vazio — memória interrompida a tempo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Fugir de Lucky",
             "Sair do voo.",
-            "Esse não é o caminho do livro. No cânone, ser levado ao vazio — memória interrompida a tempo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Ser levado ao vazio",
@@ -4295,7 +4295,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Vazio",
         "art": "scene-river",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "— Você se lembra de algum pilar? Ino tentou lembrar e o vazio mudou: uma pequena estrutura surgiu, um único pilar cinza e vazio. Lucky se aproximou: — Qual caminho você quer que ele leve? Bom, ruim ou equilibrado?",
           "— Não faz diferença. É apenas um pilar. Ele não tem sentimentos. Olha: ele é vazio. A realidade parou, tudo imóvel por um instante — então tudo quebrou."
@@ -4309,12 +4309,12 @@ window.CAMPAIGN = [
           [
             "Escolher equilibrado",
             "Dar caminho ao pilar.",
-            "Esse não é o caminho do livro. No cânone, dizer que o pilar é vazio — sem sentimentos, sem diferença. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Escolher bom",
             "Dar caminho ao pilar.",
-            "Esse não é o caminho do livro. No cânone, dizer que o pilar é vazio — sem sentimentos, sem diferença. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -4329,7 +4329,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Vazio",
         "art": "scene-smoke",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "O espaço escuro desapareceu e cinco pilares surgiram ao redor. A realidade falhava: paredes atravessando o chão, teto surgindo e sumindo, partes do ambiente deixando de existir, o mundo como sequência de erros.",
           "Ino caiu inconsciente e Lucky o segurou antes do chão. No mesmo instante, desapareceram e o espaço voltou ao redor, flutuando na escuridão."
@@ -4338,7 +4338,7 @@ window.CAMPAIGN = [
           [
             "Controlar os pilares",
             "Dominar o espaço.",
-            "Esse não é o caminho do livro. No cânone, desmaiar entre cinco pilares — a realidade vira sequência de erros. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Desmaiar entre cinco pilares",
@@ -4348,7 +4348,7 @@ window.CAMPAIGN = [
           [
             "Contar os pilares",
             "Estudar cada um.",
-            "Esse não é o caminho do livro. No cânone, desmaiar entre cinco pilares — a realidade vira sequência de erros. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 1
@@ -4363,7 +4363,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Vazio",
         "art": "scene-broken",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "Lucky olhou para cima: — Lupyter está muito ocupado agora? Nenhuma resposta. Respirou fundo e gritou: — LUPTYER! Eu preciso de ajuda! O protocolo falhou!",
           "Uma voz fria e distante cortou o silêncio: — Você falhou. Um raio atingiu as mãos de Lucky, energia percorrendo os braços enquanto segurava Ino. Outra voz do alto: — Bump vale sua vida, Lucky? A gravidade aumentou, Ino despencou como pedra ao mar sem sinal de ferimento, e Lucky começou a perder partes da própria matéria, fragmentos se desfazendo no ar."
@@ -4377,12 +4377,12 @@ window.CAMPAIGN = [
           [
             "Resolver sozinho",
             "Não chamar o chefe.",
-            "Esse não é o caminho do livro. No cânone, pedir ajuda a Lupyter — o protocolo falhou; raio nas mãos. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Soltar Ino",
             "Largar o garoto no vazio.",
-            "Esse não é o caminho do livro. No cânone, pedir ajuda a Lupyter — o protocolo falhou; raio nas mãos. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -4397,7 +4397,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Vazio",
         "art": "scene-fog",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Ino faz?",
         "text": [
           "— Não faz isso! Eu tentei as três opções! Mas ele criou uma quarta! Um estrondo atravessou o vazio e Lupyter surgiu num impulso rápido como trovão: — Eu não irei lhe dar mais poder. Você usou o poder que recebeu para coisas fúteis.",
           "Lucky começou a cair sem cair: corpo travando no ar, movimento e parada, como erro tentando ser corrigido. — A culpa não foi minha, cara. Lupyter permaneceu acima, céus se fechando, rosto cada vez menos visível: — Sua imunidade acabou, Lucky.",
@@ -4407,12 +4407,12 @@ window.CAMPAIGN = [
           [
             "Receber mais poder",
             "Lupyter concede força.",
-            "Esse não é o caminho do livro. No cânone, ouvir o fim da imunidade — ino criou a quarta escolha; véu rasga. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Culpar Ino",
             "Empurrar a falha.",
-            "Esse não é o caminho do livro. No cânone, ouvir o fim da imunidade — ino criou a quarta escolha; véu rasga. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Ouvir o fim da imunidade",
@@ -4441,7 +4441,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Never Lands",
         "art": "scene-fog",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Trakam faz?",
         "text": [
           "Então uma montanha começou a descer. Duas. O universo perdeu a contagem e a realidade parecia não aceitar montanhas. Isso chegou a Never Lands, onde Trakam e Shidda estavam saindo.",
           "— Shidda, você não me falou que tinha esses poderes. Trakam tropeçou, arrastado a um muro de terra na lateral da montanha. Shidda segurava vinhas do chão e gritou: — Eu não tenho! Trakam bateu a cabeça no muro e Shidda queimou uma pedra ao lado, transformando-a em skate sem rodas para descer como rampa: — Aguenta firme, mano."
@@ -4455,12 +4455,12 @@ window.CAMPAIGN = [
           [
             "Subir de volta",
             "Contra a montanha.",
-            "Esse não é o caminho do livro. No cânone, descer a montanha que cai — pedra-skate e muro de terra. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Ficar parado",
             "Esperar a realidade aceitar.",
-            "Esse não é o caminho do livro. No cânone, descer a montanha que cai — pedra-skate e muro de terra. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -4475,7 +4475,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Never Lands",
         "art": "bridge-scene",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Trakam faz?",
         "text": [
           "Trakam sangrava, sangue azul pintando a cabeça e cobrindo os olhos, sem parecer afetado. Shidda bateu numa pedra ao pousar e feriu um braço: — Tá bem, mano? O que aconteceu com você? E que líquido azul é esse?",
           "Trakam só levantou um polegar. Shidda apertou a cabeça dele perto do corte: — Isso é sangue! Você tá bem, mano? Trakam o empurrou para longe: — Tô bem. Só tô com a visão embaçada. — Mano, eu é forte, modera essa força aí, Lek. Podia ter me machucado.",
@@ -4485,7 +4485,7 @@ window.CAMPAIGN = [
           [
             "Trakam ataca Shidda",
             "Confundir com a criatura.",
-            "Esse não é o caminho do livro. No cânone, shidda segura a mão dele — os dois veem a mesma coisa. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Shidda segura a mão dele",
@@ -4495,7 +4495,7 @@ window.CAMPAIGN = [
           [
             "Esconder o sangue",
             "Não deixar Shidda ver.",
-            "Esse não é o caminho do livro. No cânone, shidda segura a mão dele — os dois veem a mesma coisa. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 1
@@ -4510,7 +4510,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Never Lands",
         "art": "scene-river",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Trakam faz?",
         "text": [
           "Trakam respirou fundo, lágrima escorrendo: — Então a gente não vai conseguir chegar a nenhuma civilização... Eu não vou conseguir, Shidda. Eu não vou conseguir o bump.",
           "Shidda apertava a mão dele: — Aí, estamos juntos nessa. Não precisa carregar isso sozinho. O céu havia mudado drasticamente, nada climático, e Trakam levantou causando tremor no chão ao redor."
@@ -4519,12 +4519,12 @@ window.CAMPAIGN = [
           [
             "Recusar a ajuda",
             "Carregar sozinho mesmo.",
-            "Esse não é o caminho do livro. No cânone, ouvir que não está sozinho — juntos nessa, sem carregar tudo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Desistir do Bump ali",
             "Aceitar o fracasso.",
-            "Esse não é o caminho do livro. No cânone, ouvir que não está sozinho — juntos nessa, sem carregar tudo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Ouvir que não está sozinho",
@@ -4544,7 +4544,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Never Lands",
         "art": "scene-smoke",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Trakam faz?",
         "text": [
           "— Você não tem nada a perder. Agora eu... eu perdi tudo. Lágrimas caíram, uma depois duas. Trakam caiu de joelhos, rosto encharcado: — Eu não consegui salvar ninguém. A minha inutilidade me machuca.",
           "Socava o chão sem parar, montanha tremendo, pedrinhas caindo: — Tudo isso por causa daquele velho. Eu nunca devia ter ido atrás desse bump. Um pedaço do dedo voou e ele nem percebeu, mas Shidda sim: — Para com isso, Trakam, você está se machucando!"
@@ -4558,12 +4558,12 @@ window.CAMPAIGN = [
           [
             "Aceitar a perda calmo",
             "Respirar e seguir.",
-            "Esse não é o caminho do livro. No cânone, socar o chão em lágrimas — inutilidade, culpa e o dedo perdido. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Culpar Shidda",
             "Descontar no companheiro.",
-            "Esse não é o caminho do livro. No cânone, socar o chão em lágrimas — inutilidade, culpa e o dedo perdido. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -4578,7 +4578,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Never Lands",
         "art": "scene-broken",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Trakam faz?",
         "text": [
           "Um empurrão: — Você não me entende! Não se aproxime! O olho vermelho brilhava como neon: — Você com certeza só tá comigo pela minha força. — Você não sabe o que diz.",
           "O grito saiu estranho, voz sombria, brilho dos olhos diferente, corpo escapando do normal. Shidda virou as costas e Trakam gritou: — OLHA PRA MIM! O corpo duplicava de tamanho e as roupas rasgavam: — VOCÊ ACHA QUE EU ESCOLHI ISSO!? Shidda, calmo: — Nossas escolhas não definem nosso destino. Os cabelos dele esquentaram e o poder veio à tona: — Me escuta, Trakam, isso não precisa virar uma briga."
@@ -4587,7 +4587,7 @@ window.CAMPAIGN = [
           [
             "Acalmar-se com as palavras",
             "Voltar ao normal.",
-            "Esse não é o caminho do livro. No cânone, transformar-se diante de Shidda — corpo duplica, roupas rasgam. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Transformar-se diante de Shidda",
@@ -4597,7 +4597,7 @@ window.CAMPAIGN = [
           [
             "Fugir de Shidda",
             "Correr montanha abaixo.",
-            "Esse não é o caminho do livro. No cânone, transformar-se diante de Shidda — corpo duplica, roupas rasgam. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 1
@@ -4612,7 +4612,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Never Lands",
         "art": "scene-fog",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Trakam faz?",
         "text": [
           "Trakam arrancou um pedaço das paredes: — Já é uma briga, Shidda. Você estava me guiando todo esse tempo. O pedregulho voou: — Nem você sabe pra onde está indo! A pedra quebrou e queimou antes de atingir Shidda, virando cinzas no calor das chamas do cabelo dele: — Tenta se acalmar!",
           "Trakam esmurrava a parede gritando se Shidda pelo menos sabia para onde ia. Algo estranho: ele não se machucava, e o pedaço do dedo lançado simplesmente se recuperou. Fez um buraco com terra sobre a cabeça e arrancou esse pedaço da parede."
@@ -4621,12 +4621,12 @@ window.CAMPAIGN = [
           [
             "Parar a briga",
             "Ouvir Shidda.",
-            "Esse não é o caminho do livro. No cânone, arrancar a parede — dedo regenerado, força sem ferida. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Pedir desculpas",
             "Reconhecer o descontrole.",
-            "Esse não é o caminho do livro. No cânone, arrancar a parede — dedo regenerado, força sem ferida. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Arrancar a parede",
@@ -4646,7 +4646,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Never Lands",
         "art": "bridge-scene",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Trakam faz?",
         "text": [
           "— Ou você sai ou eu vou te machucar, Shidda. Voz forte e ardente, garganta queimada. Shidda se aproximou: — Então faça. Se torne o monstro que te infectou. A frase parecia provocação, mas tinha sentimentos e lembranças.",
           "— Você que pediu. Trakam jogou o pedaço de teto imenso e a força fez o fogo não ter efeito; a pedra se dividiu em dois, cheiro de queimado subindo. — Aí, cuidado, man, quase me acertou.",
@@ -4661,12 +4661,12 @@ window.CAMPAIGN = [
           [
             "Recuar da provocação",
             "Não virar o monstro.",
-            "Esse não é o caminho do livro. No cânone, atacar Shidda transformado — pedra imensa, presas e terremotos. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Abraçar Shidda",
             "Chorar no ombro dele.",
-            "Esse não é o caminho do livro. No cânone, atacar Shidda transformado — pedra imensa, presas e terremotos. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -4681,7 +4681,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Never Lands",
         "art": "scene-river",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Trakam faz?",
         "text": [
           "Shidda não atacou de forma fatal: lançou para cima uma enorme bola de fogo. — Eu falei, Trakam: não quero brigar com você. Por favor, para. A vegetação próxima torrava e os cabelos dele perdiam força, o fogo das mãos falhando.",
           "— Como? Você não tá do meu lado. Trakam pulou: — Eu não vou deixar você usar esse poder contra mim. Shidda, fraco e quase sem poder, sorriu e estalou os dedos: toda a bola de fogo se tornou água e ele ficou inconsciente no chão.",
@@ -4691,7 +4691,7 @@ window.CAMPAIGN = [
           [
             "Shidda queima Trakam",
             "Usar a bola de fogo nele.",
-            "Esse não é o caminho do livro. No cânone, shidda transforma fogo em água — apaga inconsciente; Trakam volta ao normal. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Shidda transforma fogo em água",
@@ -4701,7 +4701,7 @@ window.CAMPAIGN = [
           [
             "Trakam vence a briga",
             "Derrubar Shidda à força.",
-            "Esse não é o caminho do livro. No cânone, shidda transforma fogo em água — apaga inconsciente; Trakam volta ao normal. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 1
@@ -4716,7 +4716,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Never Lands",
         "art": "scene-smoke",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Trakam faz?",
         "text": [
           "Ao aterrissar na água, a visão era outra: enorme rio e terras à frente. Trakam tentava se manter acima da água, mas nunca lhe ensinaram a nadar. Um corpo flutuava perto: Shidda. Ele o segurou e usou como boia.",
           "Os ventos levaram os dois a uma ponta onde parte da água havia congelado. Trakam colocou Shidda no gelo e tentou subir; o gelo quebrou, Shidda acordou assustado: — Para, Trakam. Isso não é pra vo... Silêncio: apagou de novo.",
@@ -4731,12 +4731,12 @@ window.CAMPAIGN = [
           [
             "Nadar até a margem",
             "Sair da água sozinho.",
-            "Esse não é o caminho do livro. No cânone, ouvir a voz desconhecida — no gelo, abraçado a Shidda. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Largar Shidda",
             "Salvar só a si mesmo.",
-            "Esse não é o caminho do livro. No cânone, ouvir a voz desconhecida — no gelo, abraçado a Shidda. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -4760,7 +4760,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Águas congeladas",
         "art": "bridge-scene",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Trakam faz?",
         "text": [
           "O vento atravessava a superfície congelada, arrastando partículas de neve sobre as águas. Ao longe, uma figura pairava e deslizava sem tocar o gelo, pés com propulsores mantendo o corpo suspenso: — Você é o sobrevivente.",
           "Pele pálida refletindo no gelo, máscara numa das mãos, rosto oculto fora do alcance da visão. Trakam não reagiu, só observou. — Você quebrou essa máscara, se lembra? Você acha que a violência resolve alguma coisa? Trakam continuava em silêncio, inquieto com aquela silhueta familiar."
@@ -4769,12 +4769,12 @@ window.CAMPAIGN = [
           [
             "Responder na hora",
             "Explicar a máscara quebrada.",
-            "Esse não é o caminho do livro. No cânone, ouvir a figura sobre a máscara — violência resolve alguma coisa? Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Atacar a figura",
             "Avançar no gelo.",
-            "Esse não é o caminho do livro. No cânone, ouvir a figura sobre a máscara — violência resolve alguma coisa? Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Ouvir a figura sobre a máscara",
@@ -4794,7 +4794,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Águas congeladas",
         "art": "scene-river",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Trakam faz?",
         "text": [
           "— A violência... hum. O corpo amoleceu, o pescoço abaixou, a máscara fixa nas mãos, palavras sem sair: ele estava dormindo em pé, aproximando-se devagar quase como um jabuti.",
           "Trakam se inquietou: esse cara eu já vi antes. — Não se aproxima! O homem pulou assustado, perdeu o equilíbrio e parte do gelo perto de Trakam derreteu pela energia. — Ele tá dormindo? Ei! A violência? Mais um susto, dessa vez se equilibrando: — Que?",
@@ -4809,12 +4809,12 @@ window.CAMPAIGN = [
           [
             "Aproveitar o sono e fugir",
             "Remar para longe.",
-            "Esse não é o caminho do livro. No cânone, reconhecer o cyberlander falso — sono em pé, sustos e gelo derretendo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Acordar o homem",
             "Chamar pelo nome.",
-            "Esse não é o caminho do livro. No cânone, reconhecer o cyberlander falso — sono em pé, sustos e gelo derretendo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -4829,7 +4829,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Águas congeladas",
         "art": "scene-smoke",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Trakam faz?",
         "text": [
           "O corpo sonolento ficou imóvel e, numa fração de segundo, Letharg avançou com o punho no maxilar de Trakam: — O que você fez? Um murro. — Seu porkideo de merda. — Me fala! Outro murro na garganta, deixando Trakam sem ar e sem palavras.",
           "A violência não resolve nada — um murro parou no ar. Trakam, respiração voltando: — E quem é você pra me falar de violência? — Apenas alguém que aprendeu com ela.",
@@ -4839,7 +4839,7 @@ window.CAMPAIGN = [
           [
             "Revide em Letharg",
             "Lutar de volta no gelo.",
-            "Esse não é o caminho do livro. No cânone, apanhar de Letharg — maxilar, garganta e três murros na cabeça. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Apanhar de Letharg",
@@ -4849,7 +4849,7 @@ window.CAMPAIGN = [
           [
             "Explicar Shidda",
             "Contar tudo entre murros.",
-            "Esse não é o caminho do livro. No cânone, apanhar de Letharg — maxilar, garganta e três murros na cabeça. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 1
@@ -4864,7 +4864,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Águas congeladas",
         "art": "scene-broken",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Trakam faz?",
         "text": [
           "Shidda acordou com o impacto dos socos, mas Trakam já não conseguia abrir a boca: — Ah, merda, o que tá acontecendo aqui? Por que o Trakam tá em cima de mim? E quem é você, maluco?",
           "O homem ficou inquieto: — Eu sou Letharg. E você, da trancinha? Shidda tentou se levantar, peso de Trakam impedindo: — Sou Shidda, o exilado. Conhece não? Olhando direto o rosto de Letharg: olhos vazios, pupila quase inexistente, olheiras estranhamente naturais.",
@@ -4879,12 +4879,12 @@ window.CAMPAIGN = [
           [
             "Esconder quem é",
             "Não dizer o nome.",
-            "Esse não é o caminho do livro. No cânone, apresentar-se como exilado — a palavra apaga Letharg de novo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Atacar Letharg acordado",
             "Aproveitar a apresentação.",
-            "Esse não é o caminho do livro. No cânone, apresentar-se como exilado — a palavra apaga Letharg de novo. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 0
@@ -4899,7 +4899,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Águas congeladas",
         "art": "scene-fog",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Trakam faz?",
         "text": [
           "Shidda tentou ativar o fogo, mas ao encostar na água tudo virava fumaça. Vou ter que improvisar: continuou gerando fumaça enquanto falava com Trakam, sussurrando quem era aquele Letharg. Da boca de Trakam só saía sangue.",
           "— Trakam, me escuta: a gente só tem uma chance. Eu preciso que você reme com os braços. Trakam assentiu tentando sorrir, mas o sangue impediu. Ganharam distância do gelo e de Letharg. — Merda, eu não sei pra onde a gente tá indo. Eu só queria entender o que tá acontecendo aqui."
@@ -4908,12 +4908,12 @@ window.CAMPAIGN = [
           [
             "Ficar e lutar",
             "Enfrentar Letharg na água.",
-            "Esse não é o caminho do livro. No cânone, remar sob a fumaça — uma chance: braços de Trakam, cobertura de Shidda. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Gritar por socorro",
             "Chamar quem estiver perto.",
-            "Esse não é o caminho do livro. No cânone, remar sob a fumaça — uma chance: braços de Trakam, cobertura de Shidda. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Remar sob a fumaça",
@@ -4933,7 +4933,7 @@ window.CAMPAIGN = [
         "group": "Jornada de Ino",
         "condition": "16 anos · Águas congeladas",
         "art": "bridge-scene",
-        "prompt": "O que acontece a seguir, no cânone?",
+        "prompt": "O que Trakam faz?",
         "text": [
           "Horas se passaram, Trakam cada vez mais fraco, sangue deixando rastros na água, sem saída nem lugar seguro. A fraqueza tomou conta e a capacidade de remar desapareceu. Ele tentou falar e Shidda cortou: — Não fica falando, você não tá em condições.",
           "Shidda olhou o horizonte: só água e montanhas distorcidas. — A gente não pode morrer aqui. Não dessa maneira. Nó na garganta, chuva começando, lágrimas caindo do rosto de Trakam — enquanto uma luz verde se destacava entre a fumaça e o sangue azul da água."
@@ -4942,7 +4942,7 @@ window.CAMPAIGN = [
           [
             "Desistir de remar",
             "Deixar a água levar.",
-            "Esse não é o caminho do livro. No cânone, ver a luz verde — entre fumaça, chuva e sangue azul. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ],
           [
             "Ver a luz verde",
@@ -4952,7 +4952,7 @@ window.CAMPAIGN = [
           [
             "Voltar ao gelo",
             "Procurar Letharg de novo.",
-            "Esse não é o caminho do livro. No cânone, ver a luz verde — entre fumaça, chuva e sangue azul. Escolher isto abriria um desvio da história, então a rota canônica não avança por aqui."
+            "Esse caminho não se abre. Algo puxa a cena de volta, como se a própria história recusasse o desvio — e o momento continua esperando a escolha certa."
           ]
         ],
         "correct": 1

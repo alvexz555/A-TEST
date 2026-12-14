@@ -53,10 +53,10 @@ function startChapter(){log.innerHTML='';render();const c=chapter();
  window.scrollTo({top:0,behavior:'smooth'})}
 
 const TRIGGERS={
- '1:1:2':{ending:'capitao',flag:'capitao',title:'Aceitar a convocação',desc:'Lutar contra a própria cidade em troca de ser capitão.',msg:'Desvio registrado: Ino aceitou a convocação. A rota canônica continua — por enquanto.'},
+ '1:1:2':{ending:'capitao',flag:'capitao',title:'Aceitar a convocação',desc:'Lutar contra a própria cidade em troca de ser capitão.',msg:'Desvio registrado: Ino aceitou a convocação. A história continua — por enquanto.'},
  '9:1:2':{ending:'capitao',needs:'capitao',title:'Esconder o pergaminho e obedecer',desc:'Guardar o segredo do cativeiro e cumprir ordens.',msg:'Sem ter aceitado a convocação, esconder o pergaminho não abre caminho nenhum.'},
  '8:2:1':{ending:'corretor',title:'O tiro passa raspando',desc:'A silhueta se aproxima e Trakam reconhece o irmão antes do segundo tiro.'},
- '18:2:1':{ending:'bump',flag:'bump',title:'Pegar a garrafa',desc:'Guardar o Bump concentrado que Lupyter jogou aos pés de Lucky.',msg:'Desvio registrado: Ino pegou a garrafa. A rota canônica continua — por enquanto.'},
+ '18:2:1':{ending:'bump',flag:'bump',title:'Pegar a garrafa',desc:'Guardar o Bump concentrado que Lupyter jogou aos pés de Lucky.',msg:'Desvio registrado: Ino pegou a garrafa. A história continua — por enquanto.'},
  '19:2:1':{ending:'bump',needs:'bump',title:'Beber pra lembrar',desc:'Beber o Bump buscando as memórias que o poder apagou.',msg:'Sem a garrafa, não há o que beber. O caminho continua fechado.'},
  '18:1:1':{ending:'tilt',title:'Aceitar a ordem do Observador',desc:'Eliminar o Tilt, como Lupyter disse que devia ser.'},
  '13:0:1':{ending:'frasco',title:'Não resistir',desc:'Ficar no frasco, onde ninguém rejeita um ponto de luz.'},
@@ -69,7 +69,7 @@ function renderRoute(){const e=ENDINGS[route],s=e.scenes[routeIndex];
  $('#chapter-title').textContent=e.title;$('#scene-meta').textContent='FINAL ALTERNATIVO · '+e.theme.toUpperCase();
  $('#scene-tag').textContent=s.tag;$('#scene-kicker').textContent=s.kicker;$('#scene-heading').textContent=s.heading;
  $('#scene-art').className='scene-art '+s.art;
- $('#choice-prompt').textContent='Final alternativo — fora da rota canônica';
+ $('#choice-prompt').textContent='Final alternativo — um caminho que não aconteceu';
  $('#choice-count').textContent='CENA '+(routeIndex+1)+' DE '+e.scenes.length;
  const en=entry('FINAL ALTERNATIVO · '+e.title.toUpperCase(),'CENA '+(routeIndex+1),s.text);
  choices.innerHTML='';
@@ -79,7 +79,7 @@ function renderRoute(){const e=ENDINGS[route],s=e.scenes[routeIndex];
    const b=document.createElement('button');b.className='choice-button';b.type='button';
    b.innerHTML='<span class="choice-number">0'+(i+1)+'</span><span class="choice-copy"><strong></strong><small></small></span><span class="choice-arrow">↗</span>';
    b.querySelector('strong').textContent=c[0];b.querySelector('small').textContent=c[1];
-   b.addEventListener('click',()=>{if(i===0){routeIndex++;renderRoute()}else{route=null;startChapter();toast('Ino voltou atrás. A rota canônica continua.')}});
+   b.addEventListener('click',()=>{if(i===0){routeIndex++;renderRoute()}else{route=null;startChapter();toast('Ino voltou atrás. A história continua.')}});
    choices.append(b)});return}
  const b=document.createElement('button');b.className='send-btn';b.type='button';
  b.textContent=last?'ENCERRAR ESTE FINAL ✦':'CONTINUAR ↗';
@@ -102,13 +102,13 @@ function choose(i){const c=chapter(),s=c.scenes[sceneIndex],ch=s.choices[i];
  if(typeof s.correct==='number'&&i!==s.correct){
   history.push({chapter:c.label,scene:sceneIndex+1,choice:'Caminho errado: '+ch[0]});save();
   entry('CAMINHO ERRADO','FORA DA ROTA CANÔNICA',[ch[0]+'. '+ch[2],'Este caminho não é o que o livro confirma — por enquanto ele termina aqui. No futuro, as opções erradas vão abrir finais diferentes.'],'!');
-  toast('Opção errada. A rota canônica continua esperando.');return}
+  toast('Opção errada. A rota história continua esperando.');return}
  history.push({chapter:c.label,scene:sceneIndex+1,choice:ch[0]});
  entry('ESCOLHA DE INO',c.label.toUpperCase()+' · CENA '+(sceneIndex+1),[ch[0]+'. '+ch[1]],'I');
  entry('NARRAÇÃO · MYTHIRION RISE','CONSEQUÊNCIA',[ch[2]]);
  sceneIndex++;
  if(sceneIndex<c.scenes.length){save();render();const e=entry('NARRAÇÃO · MYTHIRION RISE','CENA '+(sceneIndex+1),c.scenes[sceneIndex].text);
-  e.scrollIntoView({behavior:'smooth',block:'center'});toast('Cena concluída. A rota canônica continua.')}
+  e.scrollIntoView({behavior:'smooth',block:'center'});toast('Cena concluída. A história continua.')}
  else finishChapter()}
 function finishChapter(){const c=chapter();const last=chapterIndex>=CAMPAIGN.length-1;
  save();
@@ -118,7 +118,7 @@ function finishChapter(){const c=chapter();const last=chapterIndex>=CAMPAIGN.len
  choices.querySelector('h3').textContent=last?'Você chegou ao último capítulo publicado.':c.label+' concluído.';
  choices.querySelector('p').textContent=last
   ?'Capítulo 20 — MÁSCARA QUEBRADA é o último postado no Wattpad. A jornada continua quando o livro continuar.'
-  :'A rota canônica foi preservada. Suas escolhas ficaram registradas no diário.';
+  :'A rota história foi preservada. Suas escolhas ficaram registradas no diário.';
  $('#choice-prompt').textContent=last?'Fim do conteúdo publicado':'Capítulo concluído';
  $('#choice-count').textContent=(chapterIndex+1)+' DE '+CAMPAIGN.length+' CAPÍTULOS';
  const nb=$('#next-chapter');if(nb)nb.addEventListener('click',()=>{chapterIndex++;sceneIndex=0;save();startChapter()});
@@ -129,7 +129,7 @@ $('#send-action').addEventListener('click',()=>{const f=$('#player-action'),v=f.
  if(!v){f.focus();toast('Escreva uma ação ou pensamento de Ino.');return}
  history.push({chapter:chapter().label,scene:sceneIndex+1,choice:'Ação livre: '+v});save();
  entry('AÇÃO LIVRE DE INO','REGISTRO NO DIÁRIO',[v],'I');f.value='';
- toast('Ação registrada no diário. O cânone segue preservado.')});
+ toast('Ação registrada no diário. O história segue preservada.')});
 $('#sheet-open').addEventListener('click',()=>$('#sheet-modal').classList.add('open'));
 $('#sheet-close').addEventListener('click',()=>$('#sheet-modal').classList.remove('open'));
 $('#sheet-modal').addEventListener('click',e=>{if(e.target.id==='sheet-modal')e.currentTarget.classList.remove('open')});
@@ -139,7 +139,7 @@ document.querySelectorAll('.nav-item').forEach(btn=>btn.addEventListener('click'
  if(t==='character')$('#sheet-modal').classList.add('open');
  else if(t==='journal')toast(history.length?history.slice(-6).map(h=>h.chapter+' cena '+h.scene+': '+h.choice).join(' · '):'As escolhas aparecerão no diário conforme a jornada avançar.');
  else if(t==='inventory')toast('Inventário narrativo: os itens aparecem conforme o livro os confirma.');
- else toast('Você está acompanhando a rota canônica de Ino.')}));
+ else toast('Você está acompanhando a rota história de Ino.')}));
 $('#new-session').addEventListener('click',()=>{if(confirm('Recomeçar a jornada desde o prólogo? O progresso salvo será apagado.')){
  chapterIndex=0;sceneIndex=0;history=[];save();startChapter()}});
 document.addEventListener('click',e=>{const b=e.target.closest('#powers-toggle');if(!b)return;
@@ -148,5 +148,5 @@ document.addEventListener('click',e=>{const b=e.target.closest('#powers-toggle')
 const start=$('#start-canon');
 if(start){if(chapterIndex>0||sceneIndex>0)start.querySelector('span').textContent='CONTINUAR A JORNADA DE INO';
  start.addEventListener('click',()=>{$('#campaign-intro').hidden=true;$('#game-workspace').hidden=false;
-  startChapter();toast('Rota canônica: prólogo ao capítulo 20, último postado no Wattpad.')})}
+  startChapter();toast('Rota prólogo ao capítulo 21, último postado no Wattpad.')})}
 })();
