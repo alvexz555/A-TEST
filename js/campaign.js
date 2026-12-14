@@ -1,10 +1,10 @@
 (()=>{const $=s=>document.querySelector(s);
 const SAVE='mythirion-rise-save-v1';
-let chapterIndex=0,sceneIndex=0,history=[];
-try{const s=JSON.parse(localStorage.getItem(SAVE)||'null');if(s){chapterIndex=Math.min(s.chapter||0,CAMPAIGN.length-1);sceneIndex=s.scene||0;history=s.history||[]}}catch(e){}
+let chapterIndex=0,sceneIndex=0,history=[],flags={},unlocked=[],route=null,routeIndex=0;
+try{const s=JSON.parse(localStorage.getItem(SAVE)||'null');if(s){chapterIndex=Math.min(s.chapter||0,CAMPAIGN.length-1);sceneIndex=s.scene||0;history=s.history||[];flags=s.flags||{};unlocked=s.unlocked||[]}}catch(e){}
 const log=$('#action-log'),choices=$('#choice-list');
 let toastTimer;const toast=m=>{const el=$('#toast');el.textContent=m;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2800)};
-function save(){try{localStorage.setItem(SAVE,JSON.stringify({chapter:chapterIndex,scene:sceneIndex,history}))}catch(e){}}
+function save(){try{localStorage.setItem(SAVE,JSON.stringify({chapter:chapterIndex,scene:sceneIndex,history,flags,unlocked}))}catch(e){}}
 function entry(title,sub,paras,kind='M'){const a=document.createElement('article');a.className='panel narrative narrative-entry';
  const top=document.createElement('div');top.className='narrative-top';
  const ic=document.createElement('div');ic.className='narrator-icon';ic.textContent=kind;
@@ -33,12 +33,59 @@ function render(){const c=chapter(),s=c.scenes[sceneIndex];
  choices.innerHTML='';
  s.choices.forEach((ch,i)=>{const b=document.createElement('button');b.className='choice-button';b.type='button';
   b.innerHTML='<span class="choice-number">0'+(i+1)+'</span><span class="choice-copy"><strong></strong><small></small></span><span class="choice-arrow">↗</span>';
-  b.querySelector('strong').textContent=ch[0];b.querySelector('small').textContent=ch[1];
+  const tr=triggerFor(i);b.querySelector('strong').textContent=tr?tr.title:ch[0];b.querySelector('small').textContent=tr?tr.desc:ch[1];
   b.addEventListener('click',()=>choose(i));choices.append(b)})}
 function startChapter(){log.innerHTML='';render();const c=chapter();
  entry('NARRAÇÃO · MYTHIRION RISE',c.label.toUpperCase()+' · CENA 1',c.scenes[0].text);
  window.scrollTo({top:0,behavior:'smooth'})}
+
+const TRIGGERS={
+ '1:1:2':{ending:'capitao',flag:'capitao',title:'Aceitar a convocação',desc:'Lutar contra a própria cidade em troca de ser capitão.',msg:'Desvio registrado: Ino aceitou a convocação. A rota canônica continua — por enquanto.'},
+ '9:2:2':{ending:'capitao',needs:'capitao',title:'Esconder o pergaminho e obedecer',desc:'Guardar o segredo do cativeiro e cumprir ordens.',msg:'Sem ter aceitado a convocação, esconder o pergaminho não abre caminho nenhum.'},
+ '8:2:1':{ending:'corretor',title:'O tiro passa raspando',desc:'A silhueta se aproxima e Trakam reconhece o irmão antes do segundo tiro.'},
+ '18:2:1':{ending:'bump',flag:'bump',title:'Pegar a garrafa',desc:'Guardar o Bump concentrado que Lupyter jogou aos pés de Lucky.',msg:'Desvio registrado: Ino pegou a garrafa. A rota canônica continua — por enquanto.'},
+ '19:2:1':{ending:'bump',needs:'bump',title:'Beber pra lembrar',desc:'Beber o Bump buscando as memórias que o poder apagou.',msg:'Sem a garrafa, não há o que beber. O caminho continua fechado.'},
+ '18:1:1':{ending:'tilt',title:'Aceitar a ordem do Observador',desc:'Eliminar o Tilt, como Lupyter disse que devia ser.'},
+ '13:1:2':{ending:'frasco',title:'Não resistir',desc:'Ficar no frasco, onde ninguém rejeita um ponto de luz.'},
+ '2:2:0':{ending:'ponte',title:'Ficar na ponte',desc:'Não ir com os irmãos. Ficar com os pedaços do único lar que teve.'}
+};
+function triggerFor(i){return TRIGGERS[chapterIndex+':'+sceneIndex+':'+i]}
+function startRoute(id){route=id;routeIndex=0;log.innerHTML='';renderRoute();
+ toast('Rota alternativa: '+ENDINGS[id].title)}
+function renderRoute(){const e=ENDINGS[route],s=e.scenes[routeIndex];
+ $('#chapter-title').textContent=e.title;$('#scene-meta').textContent='FINAL ALTERNATIVO · '+e.theme.toUpperCase();
+ $('#scene-tag').textContent=s.tag;$('#scene-kicker').textContent=s.kicker;$('#scene-heading').textContent=s.heading;
+ $('#scene-art').className='scene-art '+s.art;
+ $('#choice-prompt').textContent='Final alternativo — fora da rota canônica';
+ $('#choice-count').textContent='CENA '+(routeIndex+1)+' DE '+e.scenes.length;
+ const en=entry('FINAL ALTERNATIVO · '+e.title.toUpperCase(),'CENA '+(routeIndex+1),s.text);
+ choices.innerHTML='';
+ const last=routeIndex>=e.scenes.length-1;
+ if(route==='tilt'&&routeIndex===1){
+  [['Matar o Tilt','Cumprir a função, depois de ouvir tudo.'],['Voltar atrás','Não cumprir a ordem do Observador.']].forEach((c,i)=>{
+   const b=document.createElement('button');b.className='choice-button';b.type='button';
+   b.innerHTML='<span class="choice-number">0'+(i+1)+'</span><span class="choice-copy"><strong></strong><small></small></span><span class="choice-arrow">↗</span>';
+   b.querySelector('strong').textContent=c[0];b.querySelector('small').textContent=c[1];
+   b.addEventListener('click',()=>{if(i===0){routeIndex++;renderRoute()}else{route=null;startChapter();toast('Ino voltou atrás. A rota canônica continua.')}});
+   choices.append(b)});return}
+ const b=document.createElement('button');b.className='send-btn';b.type='button';
+ b.textContent=last?'ENCERRAR ESTE FINAL ✦':'CONTINUAR ↗';
+ b.addEventListener('click',()=>{if(last)finishRoute();else{routeIndex++;renderRoute()}});
+ choices.append(b);en.scrollIntoView({behavior:'smooth',block:'center'})}
+function finishRoute(){const e=ENDINGS[route];
+ if(!unlocked.includes(route))unlocked.push(route);save();
+ choices.innerHTML='<div class="chapter-end"><span class="end-mark">✦</span><h3></h3><p></p><button class="send-btn" id="back-canon">VOLTAR À ROTA CANÔNICA ↺</button></div>';
+ choices.querySelector('h3').textContent='Final alternativo desbloqueado: '+e.title;
+ choices.querySelector('p').textContent='Finais desbloqueados: '+unlocked.length+' de '+Object.keys(ENDINGS).length+'. A história do livro continua esperando a escolha certa.';
+ $('#back-canon').addEventListener('click',()=>{route=null;startChapter()});
+ toast('Final desbloqueado: '+e.title)}
 function choose(i){const c=chapter(),s=c.scenes[sceneIndex],ch=s.choices[i];
+ const tr=triggerFor(i);
+ if(tr&&i!==s.correct){
+  history.push({chapter:c.label,scene:sceneIndex+1,choice:'Desvio: '+tr.title});save();
+  if(tr.flag){flags[tr.flag]=true;save();entry('DESVIO REGISTRADO','FORA DA ROTA CANÔNICA',[tr.title+'. '+tr.desc,tr.msg],'!');toast(tr.msg);return}
+  if(tr.needs&&!flags[tr.needs]){entry('CAMINHO FECHADO','FORA DA ROTA CANÔNICA',[tr.title+'. '+tr.msg],'!');toast(tr.msg);return}
+  startRoute(tr.ending);return}
  if(typeof s.correct==='number'&&i!==s.correct){
   history.push({chapter:c.label,scene:sceneIndex+1,choice:'Caminho errado: '+ch[0]});save();
   entry('CAMINHO ERRADO','FORA DA ROTA CANÔNICA',[ch[0]+'. '+ch[2],'Este caminho não é o que o livro confirma — por enquanto ele termina aqui. No futuro, as opções erradas vão abrir finais diferentes.'],'!');
