@@ -22,7 +22,7 @@ function render(){const c=chapter(),s=c.scenes[sceneIndex];
  $('#scene-art').className='scene-art '+s.art;$('#choice-prompt').textContent=s.prompt;
  $('#choice-count').textContent='CENA '+(sceneIndex+1)+' DE '+c.scenes.length;
  $('#objective-title').textContent=s.objective;$('#objective-copy').textContent=s.objectiveCopy;
- $('#home-status').textContent=s.home;$('#group-status').textContent=s.group;
+ const hs=$('#home-status');if(hs)hs.textContent=s.home;const gs=$('#group-status');if(gs)gs.textContent=s.group;
  if(s.condition)$('#ino-condition').textContent=s.condition;
  const total=CAMPAIGN.reduce((n,x)=>n+x.scenes.length,0);
  const done=CAMPAIGN.slice(0,chapterIndex).reduce((n,x)=>n+x.scenes.length,0)+sceneIndex;
