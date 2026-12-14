@@ -29,7 +29,7 @@ function render(){const c=chapter(),s=c.scenes[sceneIndex];
  $('#chapter-progress').style.width=Math.round(done/total*100)+'%';
  $('#progress-label').textContent=c.label.toUpperCase()+' · '+(chapterIndex+1)+' DE '+CAMPAIGN.length+' CAPÍTULOS';
  const age=$('.level-row span:last-child');if(age)age.textContent=c.age;
- renderChapterList();renderPowers();
+ renderChapterList();renderPowers();renderSheet();
  choices.innerHTML='';
  s.choices.forEach((ch,i)=>{const b=document.createElement('button');b.className='choice-button';b.type='button';
   b.innerHTML='<span class="choice-number">0'+(i+1)+'</span><span class="choice-copy"><strong></strong><small></small></span><span class="choice-arrow">↗</span>';
@@ -40,6 +40,14 @@ function renderPowers(){const intro=$('#powers-intro'),list=$('#power-list');if(
   list.innerHTML='<div class="power-unknown"><span class="power-lock">◉</span><span><strong>Antecipação</strong><small>Categoria: defesa · Desbloqueado no capítulo 17</small></span><span class="power-status">DADO EM BREVE</span></div><div class="power-unknown"><span class="power-lock">?</span><span><strong>Poder não descoberto</strong><small>Categoria: ataque · Bloqueado</small></span><span class="power-status">???</span></div>'}
  else{intro.textContent='Ino ainda não descobriu seus poderes. Novas habilidades poderão desbloquear ações especiais de ataque ou defesa.';
   list.innerHTML='<div class="power-unknown"><span class="power-lock">?</span><span><strong>Poder não descoberto</strong><small>Categoria: ataque · Bloqueado</small></span><span class="power-status">???</span></div><div class="power-unknown"><span class="power-lock">?</span><span><strong>Poder não descoberto</strong><small>Categoria: defesa · Bloqueado</small></span><span class="power-status">???</span></div>'}}
+function renderSheet(){const c=chapter();
+ const age=document.querySelector('.sheet-profile > div:nth-child(2) strong');if(age)age.textContent=c.age+' · '+c.place;
+ const tr=$('#trakam-status'),sa=$('#sairon-status');
+ if(tr)tr.textContent=chapterIndex<2?'Desconhecido':chapterIndex<10?'Companheiro':chapterIndex<15?'Companheiro · buscando o Bump':'Companheiro · Never Lands';
+ if(sa)sa.textContent=chapterIndex<2?'Desconhecido':chapterIndex<7?'Companheiro':chapterIndex<10?'Sem memória · neve azul':'Luz azul · memória viva';
+ const copy=document.querySelector('.modal-copy');
+ if(copy){const powers=[];if(chapterIndex>=9)powers.push('feixe de luz do pergaminho');if(chapterIndex>=13)powers.push('dissolução em pontos de luz');if(chapterIndex>=17)powers.push('antecipação — ver o futuro segundos antes');if(chapterIndex>=19)powers.push('preço: cada uso apaga memórias');
+  copy.textContent=powers.length?'Poderes confirmados até aqui: '+powers.join('; ')+'.':'Nenhum poder confirmado até este capítulo do livro.'}}
 function startChapter(){log.innerHTML='';render();const c=chapter();
  entry('NARRAÇÃO · MYTHIRION RISE',c.label.toUpperCase()+' · CENA 1',c.scenes[0].text);
  window.scrollTo({top:0,behavior:'smooth'})}
