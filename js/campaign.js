@@ -111,12 +111,12 @@ function choose(i){const c=chapter(),s=c.scenes[sceneIndex],ch=s.choices[i];
  const tr=triggerFor(i);
  if(tr&&i!==s.correct){
   history.push({chapter:c.label,scene:sceneIndex+1,choice:'Desvio: '+tr.title});save();
-  if(tr.flag){flags[tr.flag]=true;save();entry('DESVIO REGISTRADO','FORA DA ROTA CANÔNICA',[tr.title+'. '+tr.desc,tr.msg],'!');toast(tr.msg);return}
-  if(tr.needs&&!flags[tr.needs]){entry('CAMINHO FECHADO','FORA DA ROTA CANÔNICA',[tr.title+'. '+tr.msg],'!');toast(tr.msg);return}
+  if(tr.flag){flags[tr.flag]=true;save();entry('E SE FOSSE ASSIM?','UM CAMINHO QUE NÃO ACONTECEU',[tr.title+'. '+tr.desc,tr.msg],'!');toast(tr.msg);return}
+  if(tr.needs&&!flags[tr.needs]){entry('E SE FOSSE ASSIM?','UM CAMINHO QUE NÃO ACONTECEU',[tr.title+'. '+tr.msg],'!');toast(tr.msg);return}
   startRoute(tr.ending);return}
  if(typeof s.correct==='number'&&i!==s.correct){
   history.push({chapter:c.label,scene:sceneIndex+1,choice:'Caminho errado: '+ch[0]});save();
-  entry('CAMINHO ERRADO','FORA DA ROTA CANÔNICA',[ch[0]+'. '+ch[2],'Este caminho não é o que o livro confirma — por enquanto ele termina aqui. No futuro, as opções erradas vão abrir finais diferentes.'],'!');
+  entry('E SE FOSSE ASSIM?','UM CAMINHO QUE NÃO ACONTECEU',[ch[0]+'. '+ch[2],'Esse caminho não se abre. A história continua esperando a escolha certa.'],'!');
   toast('Opção errada. A rota história continua esperando.');return}
  history.push({chapter:c.label,scene:sceneIndex+1,choice:ch[0]});
  entry('ESCOLHA DE INO',c.label.toUpperCase()+' · CENA '+(sceneIndex+1),[ch[0]+'. '+ch[1]],'I');
@@ -132,7 +132,7 @@ function finishChapter(){const c=chapter();const last=chapterIndex>=CAMPAIGN.len
        :'<button class="send-btn" id="next-chapter">PRÓXIMO CAPÍTULO ↗</button>')+'</div>';
  choices.querySelector('h3').textContent=last?'Você chegou ao último capítulo publicado.':c.label+' concluído.';
  choices.querySelector('p').textContent=last
-  ?'Capítulo 20 — MÁSCARA QUEBRADA é o último postado no Wattpad. A jornada continua quando o livro continuar.'
+  ?'Capítulo 21 — CORES FRIAS é o último postado no Wattpad. A jornada continua quando o livro continuar.'
   :'A rota história foi preservada. Suas escolhas ficaram registradas no diário.';
  $('#choice-prompt').textContent=last?'Fim do conteúdo publicado':'Capítulo concluído';
  $('#choice-count').textContent=(chapterIndex+1)+' DE '+CAMPAIGN.length+' CAPÍTULOS';
