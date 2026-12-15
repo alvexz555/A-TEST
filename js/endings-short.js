@@ -1,5 +1,5 @@
 // Mythirion Rise — versões curtas e sem spoiler dos finais alternativos.
-// Lidas durante o jogo; a versão completa (endings.js) desbloqueia ao zerar a campanha.
+// Lidas durante o jogo; a versão completa (js/endings.js) desbloqueia ao zerar a campanha.
 window.ENDINGS_SHORT = {
   "acolhido": {
     "scenes": [
@@ -501,6 +501,30 @@ window.ENDINGS_SHORT = {
         "text": [
           "A luta no gelo foi curta e injusta. Os dois ficaram imóveis no gelo quebrado, o sangue azul se misturando no vermelho na água.",
           "E Letharg dormia em pé ao lado deles, como se nada tivesse acontecido."
+        ]
+      }
+    ]
+  },
+  "substituir": {
+    "scenes": [
+      {
+        "tag": "NEBLINA · A TERCEIRA OPÇÃO",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "A terceira opção",
+        "art": "scene-fog",
+        "text": [
+          "Ino escolheu substituir. Não houve dor, nem luz, nem despedida: ele simplesmente deixou de estar ali, como se nunca tivesse estado.",
+          "O mundo seguiu de pé em volta do espaço vazio que ele ocupava."
+        ]
+      },
+      {
+        "tag": "NEBLINA · SOZINHO",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "O nome que não alcança",
+        "art": "scene-fog",
+        "text": [
+          "Trakam ficou parado na neblina com a sensação de ter perdido alguém cujo nome não alcançava.",
+          "Ele seguiu viagem sozinho, olhando de vez em quando para o lado, como quem espera um passo que nunca vem."
         ]
       }
     ]

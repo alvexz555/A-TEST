@@ -255,566 +255,612 @@ window.ENDINGS = {
       }
     ]
   },
-"acolhido": {
-  "title": "Acolhido",
-  "theme": "Família",
-  "scenes": [
-    {
-      "tag": "RIWONDA · CASA",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "Colo",
-      "art": "scene-fog",
-      "text": [
-        "A família ficou. O nariz regenerou, o focinho apareceu uma semana depois — mas dessa vez tinha colo, nome chamado com carinho e uma casa esperando.",
-        "Ino cresceu sabendo que era diferente. Só nunca soube o que era ser descartado."
-      ]
-    },
-    {
-      "tag": "RIWONDA · 14 ANOS",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "O céu se abriu",
-      "art": "scene-smoke",
-      "text": [
-        "Aos 14, o céu se abriu igual: luzes verdes e azuis, explosões, toxinas. Mas esse Ino tinha o que perder, e protegeu a família em vez de vagar sozinho.",
-        "Nunca dormiu na Ponte das Luzes. Sem ponte, sem pão caído, sem Trakam e Sairon."
-      ]
-    },
-    {
-      "tag": "RIWONDA · ANOS DEPOIS",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "O mundo se ajeita sem ele",
-      "art": "bridge-scene",
-      "text": [
-        "Tilt nunca existiu. Ino, feliz e comum, nunca ativou poder nenhum.",
-        "O universo continuou desequilibrado, mas Lucky encontrou outro candidato a pilar do equilíbrio: o próprio mascarado, que nessa linha nunca morreu. Trakam e Sairon, vivos, viraram soldados de Riwonda depois de irem à guerra ainda crianças.",
-        "O cargo de pilar do equilíbrio foi passado ao mascarado. E Ino viveu uma vida inteira sem saber que um dia foi a peça que faltava."
-      ]
-    }
-  ]
-},
-"ladrao": {
-  "title": "Ladrão de Riwonda",
-  "theme": "Fome",
-  "scenes": [
-    {
-      "tag": "SHOPPING PLANT CENTER",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "A fruta de uma casa",
-      "art": "scene-smoke",
-      "text": [
-        "Ino roubou a fruta mutante que custava uma casa e comeu como nunca tinha comido. Mas as câmeras pegaram o rosto dele.",
-        "No dia seguinte, o focinho estava em cartaz no centro inteiro."
-      ]
-    },
-    {
-      "tag": "PONTE DAS LUZES",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "Esconderijo",
-      "art": "bridge-scene",
-      "text": [
-        "Sem poder voltar ao centro, Ino virou o que era na infância, só que pior: furtando, escondido, procurado. A ponte deixou de ser lar e virou esconderijo.",
-        "Quando dois porkideos apareceram brigando por um pão, ele não ficou pra ver. Fugiu antes, com medo de ser reconhecido."
-      ]
-    },
-    {
-      "tag": "RIWONDA · PROCURADO",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "Barriga cheia, nome sujo",
-      "art": "scene-fog",
-      "text": [
-        "Ele conseguiu comida. Perdeu a única chance de ter amigos.",
-        "E Cybergrad, que já observava ele, agora tinha um motivo oficial pra caçar."
-      ]
-    },
-    {
-      "tag": "CATIVEIRO DE CYBERGRAD",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "Sem acordo",
-      "art": "scene-broken",
-      "text": [
-        "Quando a Imperatriz o encontrou, não houve acordo. Ino foi preso e passou o resto dos dias no cativeiro, usado como arma de guerra.",
-        "Uma mera ferramenta, guardada entre as celas do mapa que ele nunca chegou a ler."
-      ]
-    }
-  ]
-},
-"pao": {
-  "title": "O pão roubado",
-  "theme": "Solidão",
-  "scenes": [
-    {
-      "tag": "PONTE DAS LUZES",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "Gosto de nada",
-      "art": "bridge-scene",
-      "text": [
-        "Ino pegou o pão no meio da briga e correu. Comeu escondido embaixo da ponte, inteiro, sozinho.",
-        "Primeira refeição de verdade em cinco dias. Tinha gosto de nada."
-      ]
-    },
-    {
-      "tag": "EMBAIXO DA PONTE",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "Perseguido",
-      "art": "scene-river",
-      "text": [
-        "Trakam e Sairon foram atrás dele, gritando pelo pão roubado. Ino se encolheu embaixo da ponte, segurando a respiração, até os passos sumirem.",
-        "A amizade que nasceria ali morreu antes de nascer."
-      ]
-    },
-    {
-      "tag": "PONTE DAS LUZES · SOZINHO",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "O rio",
-      "art": "scene-river",
-      "text": [
-        "Ino terminou sozinho na ponte, sem amigos, solitário, olhando o buraco no centro dela por dias.",
-        "Não aguentou. Se jogou no rio e morreu ao bater a cabeça numa pedra. A ponte ficou. Ele, não."
-      ]
-    }
-  ]
-},
-"esquerda": {
-  "title": "O caminho da esquerda",
-  "theme": "Vida comum",
-  "scenes": [
-    {
-      "tag": "ROGHARUM · ESQUERDA",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "Normal demais",
-      "art": "scene-fog",
-      "text": [
-        "Ino não limpou o musgo. Os três pegaram a esquerda e a floresta foi ficando normal demais: sem cubos de gelo, sem alucinação, sem olho invisível.",
-        "Rogharum soltou eles como se nunca tivessem entrado."
-      ]
-    },
-    {
-      "tag": "RIWONDA",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "Sem respostas",
-      "art": "bridge-scene",
-      "text": [
-        "Voltaram vivos e juntos, mas sem respostas. Ino nunca viu os fundamentos, nunca despertou nada.",
-        "A amizade continuou, só que pequena: três crianças procurando comida numa cidade que não queria eles."
-      ]
-    },
-    {
-      "tag": "RIWONDA · ANOS DEPOIS",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "Sobreviveram",
-      "art": "scene-smoke",
-      "text": [
-        "Anos depois, o trio continuava junto e ainda pobre, enquanto os pilares seguiam instáveis e Cybergrad seguia prendendo gente. Ino nunca ativou os poderes, e o pilar do equilíbrio se tornou o mascarado.",
-        "Eles sobreviveram. Só não mudaram nada."
-      ]
-    }
-  ]
-},
-"triangulo": {
-  "title": "Um triângulo só",
-  "theme": "Ameaça",
-  "scenes": [
-    {
-      "tag": "ROGHARUM · A VISÃO",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "A mão estendida",
-      "art": "scene-broken",
-      "text": [
-        "Diante do Olho sem pupila, Ino estendeu a mão pro triângulo obscuro, o que absorve. Não por maldade: porque era o que parecia com ele, o rejeitado.",
-        "O triângulo aceitou."
-      ]
-    },
-    {
-      "tag": "ROGHARUM",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "Afunda",
-      "art": "scene-fog",
-      "text": [
-        "O equilíbrio perdeu o peso de vez. Ino voltou ao chão diferente: não flutuava, afundava. A presença dele passou a puxar luz, som e proporção das coisas ao redor.",
-        "Os irmãos chamavam de longe e a voz chegava distorcida, como se ele estivesse dentro de um buraco. Ele gostou da sensação de finalmente pesar alguma coisa no mundo."
-      ]
-    },
-    {
-      "tag": "GRANDE GUERRA · RIWONDA × CYBERGRAD",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "Apagado",
-      "art": "scene-smoke",
-      "text": [
-        "Ino se tornou a ameaça: um pilar maligno por escolha própria. E o mascarado se tornou o pilar do equilíbrio.",
-        "Foi o mascarado quem escolheu apagar Ino. A última cena é Trakam e Sairon, no meio da grande guerra de Riwonda contra Cybergrad, vendo Ino deixar de existir diante deles."
-      ]
-    }
-  ]
-},
-"blord": {
-  "title": "Lido por completo",
-  "theme": "Infecção",
-  "scenes": [
-    {
-      "tag": "ROGHARUM · CAMINHO CENTRAL",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "Encostar é ser lido",
-      "art": "scene-broken",
-      "text": [
-        "Trakam avançou com os punhos. A criatura não recuou: os olhos espalhados pelo corpo se abriram todos ao mesmo tempo.",
-        "Atacar era encostar. E encostar era ser lido inteiro, página por página, sem faltar nenhuma."
-      ]
-    },
-    {
-      "tag": "ROGHARUM",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "Não é mais Trakam",
-      "art": "scene-fog",
-      "text": [
-        "Trakam se tornou um Blord. Não era mais Trakam: buscava seres vivos pra infectar, andando pela floresta com o corpo do irmão mais velho.",
-        "Sairon e Ino não o reconheceram quando ele voltou."
-      ]
-    },
-    {
-      "tag": "FLORESTA · ANOS DEPOIS",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "O imperador sozinho",
-      "art": "scene-smoke",
-      "text": [
-        "A história seguiu parecida com o que seria, mas Sairon não morreu e Shidda nunca foi encontrado. Sairon se perdeu na floresta quando perdeu a consciência.",
-        "Time skip: Ino virou imperador de Riwonda, sozinho, sem amigos, sem rumo, sem nem saber por que fez isso. Resolveu todos os conflitos com acordos favoráveis aos dois lados — quando Cybergrad precisou de cobaias, Ino entregou cobaias por um tratado de paz.",
-        "Morreu de velhice. Na lápide, escreveram: Ino, o herói sem exército."
-      ]
-    }
-  ]
-},
-"queda": {
-  "title": "A queda de Sairon",
-  "theme": "Culpa",
-  "scenes": [
-    {
-      "tag": "ROGHARUM · O ZEFLYN",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "O pulo",
-      "art": "scene-broken",
-      "text": [
-        "Sairon pulou da mão do Zeflyn. A queda era longa demais pra um corpo pequeno: bateu nas árvores, sumiu na névoa e o som parou de repente.",
-        "O mascarado chegou segundos depois e olhou pra baixo. A missão dele tinha falhado antes de começar."
-      ]
-    },
-    {
-      "tag": "FLORESTA",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "O corpo",
-      "art": "scene-fog",
-      "text": [
-        "O Zeflyn foi embora sem ferimento, porque ninguém feriu o olho dele nessa linha.",
-        "Trakam encontrou o corpo do irmão horas depois. Sem neve, sem tiro, sem culpa dividida: só a certeza de que Sairon escolheu pular."
-      ]
-    },
-    {
-      "tag": "PONTE DAS LUZES",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "Dupla",
-      "art": "bridge-scene",
-      "text": [
-        "Trakam carregou o irmão de volta e Ino esperava na ponte sem saber de nada.",
-        "O trio virou dupla antes de virar trio. E a frase 'três é melhor que dois' nunca foi dita."
-      ]
-    }
-  ]
-},
-"nome": {
-  "title": "Nome nenhum",
-  "theme": "Esquecimento",
-  "scenes": [
-    {
-      "tag": "PONTE DAS LUZES",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "A gente lembra",
-      "art": "bridge-scene",
-      "text": [
-        "Sairon virou luz igual. Mas Ino baixou a pedra: — Não precisa gravar. A gente lembra.",
-        "Trakam aceitou calado, e a ponte ficou sem marca nenhuma."
-      ]
-    },
-    {
-      "tag": "RIWONDA · ANOS DEPOIS",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "Quem era o outro irmão?",
-      "art": "scene-fog",
-      "text": [
-        "O problema era a memória de Ino: cada vez que o poder acordava, um pedaço sumia. Primeiro o rosto de Sairon, depois a voz, depois o nome.",
-        "Um dia ele perguntou quem era o outro irmão mesmo. Trakam entendeu, tarde demais, pra que servia a pedra."
-      ]
-    },
-    {
-      "tag": "PONTE DAS LUZES",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "Tarde demais",
-      "art": "bridge-scene",
-      "text": [
-        "Trakam voltou sozinho à ponte anos depois e gravou o nome com as próprias mãos.",
-        "A homenagem existe. Só não tem mais ninguém que precise dela."
-      ]
-    }
-  ]
-},
-"eliminar": {
-  "title": "Eliminar",
-  "theme": "Vazio",
-  "scenes": [
-    {
-      "tag": "ROGHARUM · O BURACO",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "A primeira opção",
-      "art": "scene-broken",
-      "text": [
-        "Ino parou de resistir e escolheu eliminar. O idoso apontou o alvo: o pilar maligno mais próximo era o que ele mesmo tinha criado.",
-        "Eliminar Tilt antes dele existir por completo."
-      ]
-    },
-    {
-      "tag": "ROGHARUM",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "Limpo e vazio",
-      "art": "scene-fog",
-      "text": [
-        "Funcionou. O chaos sumiu, o equilíbrio voltou, o céu parou de tremer.",
-        "Mas eliminar um pedaço de si tem preço: Ino perdeu junto tudo que Tilt carregava, inclusive as memórias de criança e do irmão de consideração. Ficou limpo, leve e vazio."
-      ]
-    },
-    {
-      "tag": "RIWONDA",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "O pilar perfeito",
-      "art": "scene-smoke",
-      "text": [
-        "O sistema ficou satisfeito e Ino passou a funcionar como pilar perfeito: sem trauma, sem passado, sem motivo pra lutar por Riwonda.",
-        "Trakam olhou pra ele e não reconheceu mais o amigo. O equilíbrio venceu. O Ino, não."
-      ]
-    }
-  ]
-},
-"propriedade": {
-  "title": "Propriedade",
-  "theme": "Obediência",
-  "scenes": [
-    {
-      "tag": "ESPAÇO BRANCO",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "Mãos levantadas",
-      "art": "scene-fog",
-      "text": [
-        "Ino levantou as mãos: — Tá bom. Eu sou propriedade de Cybergrad.",
-        "O soldado baixou a arma, surpreso. O loop quebrou, porque dessa vez não houve resistência. De fora, o idoso entendeu que perdeu o aluno pra lição errada."
-      ]
-    },
-    {
-      "tag": "CYBERGRAD",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "IN-0",
-      "art": "scene-smoke",
-      "text": [
-        "Cybergrad não prendeu Ino numa cela: deu farda, comida, cama e um número. IN-0 virou designação oficial.",
-        "Ele treinou, obedeceu e, pela primeira vez, pertenceu a algum lugar — mesmo que esse lugar fosse o sistema que aprisionava o povo dele."
-      ]
-    },
-    {
-      "tag": "CELAS DE CYBERGRAD",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "Continue andando",
-      "art": "scene-broken",
-      "text": [
-        "Ino, de farda, patrulhava as celas do mapa que um dia quis derrubar, passando pelos nomes escritos às pressas sem parar.",
-        "Um dos presos chamou ele pelo nome. Ele continuou andando."
-      ]
-    }
-  ]
-},
-"papel": {
-  "title": "Papel rasgado",
-  "theme": "Indiferença",
-  "scenes": [
-    {
-      "tag": "NEVER LANDS · O RIO",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "Correnteza",
-      "art": "scene-river",
-      "text": [
-        "Trakam rasgou o papel em dois e jogou no rio. A frase do herói foi embora com a correnteza.",
-        "Sem frase, sem pergunta, sem motivo pra continuar subindo. Ele sentou na pedra e decidiu que honra não enchia barriga de ninguém."
-      ]
-    },
-    {
-      "tag": "NEVER LANDS",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "Sem Shidda",
-      "art": "scene-fog",
-      "text": [
-        "Ele não subiu as três semanas, não achou a caverna, não socou Cyberlander nenhum e nunca conheceu Shidda.",
-        "Voltou pelo caminho que veio, procurando civilização como qualquer viajante."
-      ]
-    },
-    {
-      "tag": "UMA VILA QUALQUER",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "Vivo e comum",
-      "art": "scene-smoke",
-      "text": [
-        "Trakam chegou numa vila, trabalhou por comida, viveu comum. Longe dali, Ino continuava no treinamento esperando o amigo voltar com o Bump.",
-        "Ele esperou. E esperou."
-      ]
-    },
-    {
-      "tag": "A CIDADE",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "Não voltar",
-      "art": "scene-smoke",
-      "text": [
-        "Dessa vez, Trakam conseguiu o Bump na cidade. Mas não voltou.",
-        "E aparentava não se importar mais com Ino ou com Sairon."
-      ]
-    }
-  ]
-},
-"olhos": {
-  "title": "Olhos abertos",
-  "theme": "Leitura",
-  "scenes": [
-    {
-      "tag": "NEVER LANDS",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "A leitura se completa",
-      "art": "scene-broken",
-      "text": [
-        "Shidda mandou fechar. Trakam abriu.",
-        "O olho vermelho encontrou a presença de frente e a leitura, que faltava só um pedaço, se completou em segundos. A barreira de chamas nem chegou a se formar."
-      ]
-    },
-    {
-      "tag": "NEVER LANDS",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "Sobrecarga",
-      "art": "scene-smoke",
-      "text": [
-        "Shidda se sobrecarregou tentando segurar aquilo e desmaiou. Quando acordou, Trakam já não estava mais lá.",
-        "Tinha se tornado um Blord, irreconhecível."
-      ]
-    },
-    {
-      "tag": "NEVER LANDS · DEPOIS",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "Flores",
-      "art": "scene-fog",
-      "text": [
-        "Shidda se culpou, pensando que Trakam tinha morrido por culpa dele.",
-        "E levou flores a um pequeno túmulo improvisado com galhos — pra alguém que nem morreu. Só deixou de ser ele."
-      ]
-    }
-  ]
-},
-"naoficar": {
-  "title": "Não ficar",
-  "theme": "Ausência",
-  "scenes": [
-    {
-      "tag": "O ESCURO",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "Ninguém",
-      "art": "scene-broken",
-      "text": [
-        "— Quem você escolhe ser quando não existe mais o mesmo você? Ino respondeu baixo: — Ninguém.",
-        "O escuro aceitou a resposta como aceitaria qualquer outra: sem comemorar, sem impedir."
-      ]
-    },
-    {
-      "tag": "CYBERGRAD",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "Desmancha",
-      "art": "scene-fog",
-      "text": [
-        "Ele não morreu: desmanchou. Primeiro as memórias, depois o nome, depois a forma. O idoso chamou 'Ino' uma vez e a palavra não encontrou ninguém.",
-        "Tilt, que puxava o peito dele, ficou segurando o vazio. O erro perdeu o criador e, com ele, o motivo de existir."
-      ]
-    },
-    {
-      "tag": "PONTE DAS LUZES",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "Frasco vazio",
-      "art": "bridge-scene",
-      "text": [
-        "O equilíbrio se ajeitou sozinho, sem pilar do chaos e sem pilar do equilíbrio.",
-        "Trakam voltou com o Bump um dia e encontrou só o idoso esperando na ponte, com um frasco vazio na mão. — Ele escolheu não ficar."
-      ]
-    }
-  ]
-},
-"monstro": {
-  "title": "O monstro",
-  "theme": "Fúria",
-  "scenes": [
-    {
-      "tag": "NEVER LANDS",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "Não vira água",
-      "art": "scene-smoke",
-      "text": [
-        "A bola de fogo não virou água. Shidda, fraco demais, sorriu e o estalo dos dedos não fez nada.",
-        "Trakam atravessou as chamas do tamanho dobrado e o golpe acertou em cheio. O silêncio depois foi pior que o barulho da montanha caindo."
-      ]
-    },
-    {
-      "tag": "NEVER LANDS",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "Mano",
-      "art": "scene-broken",
-      "text": [
-        "O corpo de Trakam voltou ao normal aos poucos, cicatrizes de queimadura e as mãos sujas de um sangue que não era azul.",
-        "Ele chamou 'mano' algumas vezes, cada vez mais baixo. Shidda não respondeu em nenhuma."
-      ]
-    },
-    {
-      "tag": "O RIO",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "Sem boia",
-      "art": "scene-river",
-      "text": [
-        "Trakam terminou sozinho na água do rio, sem boia dessa vez, segurando o corpo do amigo pra não afundar.",
-        "Ele não virou o monstro que o infectou. Virou outro, por escolha própria, no pior segundo da vida dele."
-      ]
-    }
-  ]
-},
-"aguas": {
-  "title": "Águas frias",
-  "theme": "Gelo",
-  "scenes": [
-    {
-      "tag": "ÁGUAS CONGELADAS",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "Não foge de novo",
-      "art": "scene-river",
-      "text": [
-        "Shidda mandou remar e Trakam, sangrando, balançou a cabeça: não fugia de novo.",
-        "A fumaça baixou e Letharg acordou de verdade, olhos vazios focando nos dois. — Violência não resolve nada, repetiu, já avançando."
-      ]
-    },
-    {
-      "tag": "O GELO",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "Curta e injusta",
-      "art": "scene-broken",
-      "text": [
-        "A luta no gelo foi curta e injusta: Trakam sem conseguir abrir a boca, Shidda sem fogo que funcionasse na água.",
-        "Letharg não matou rápido. Perguntava, entre um murro e outro, o que fizeram com 'ele'. Ninguém conseguiu responder a tempo."
-      ]
-    },
-    {
-      "tag": "ÁGUAS CONGELADAS",
-      "kicker": "FINAL ALTERNATIVO",
-      "heading": "Como se nada tivesse acontecido",
-      "art": "scene-river",
-      "text": [
-        "Os dois ficaram imóveis no gelo quebrado, o sangue azul se misturando no vermelho na água.",
-        "E Letharg dormia em pé ao lado deles, como se nada tivesse acontecido."
-      ]
-    }
-  ]
-}
+  "acolhido": {
+    "title": "Acolhido",
+    "theme": "Família",
+    "scenes": [
+      {
+        "tag": "RIWONDA · CASA",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "Colo",
+        "art": "scene-fog",
+        "text": [
+          "A família ficou. O nariz regenerou, o focinho apareceu uma semana depois — mas dessa vez tinha colo, nome chamado com carinho e uma casa esperando.",
+          "Ino cresceu sabendo que era diferente. Só nunca soube o que era ser descartado."
+        ]
+      },
+      {
+        "tag": "RIWONDA · 14 ANOS",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "O céu se abriu",
+        "art": "scene-smoke",
+        "text": [
+          "Aos 14, o céu se abriu igual: luzes verdes e azuis, explosões, toxinas. Mas esse Ino tinha o que perder, e protegeu a família em vez de vagar sozinho.",
+          "Nunca dormiu na Ponte das Luzes. Sem ponte, sem pão caído, sem Trakam e Sairon."
+        ]
+      },
+      {
+        "tag": "RIWONDA · ANOS DEPOIS",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "O mundo se ajeita sem ele",
+        "art": "bridge-scene",
+        "text": [
+          "Tilt nunca existiu. Ino, feliz e comum, nunca ativou poder nenhum.",
+          "O universo continuou desequilibrado, mas Lucky encontrou outro candidato a pilar do equilíbrio: o próprio mascarado, que nessa linha nunca morreu. Trakam e Sairon, vivos, viraram soldados de Riwonda depois de irem à guerra ainda crianças.",
+          "O cargo de pilar do equilíbrio foi passado ao mascarado. E Ino viveu uma vida inteira sem saber que um dia foi a peça que faltava."
+        ]
+      }
+    ]
+  },
+  "ladrao": {
+    "title": "Ladrão de Riwonda",
+    "theme": "Fome",
+    "scenes": [
+      {
+        "tag": "SHOPPING PLANT CENTER",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "A fruta de uma casa",
+        "art": "scene-smoke",
+        "text": [
+          "Ino roubou a fruta mutante que custava uma casa e comeu como nunca tinha comido. Mas as câmeras pegaram o rosto dele.",
+          "No dia seguinte, o focinho estava em cartaz no centro inteiro."
+        ]
+      },
+      {
+        "tag": "PONTE DAS LUZES",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "Esconderijo",
+        "art": "bridge-scene",
+        "text": [
+          "Sem poder voltar ao centro, Ino virou o que era na infância, só que pior: furtando, escondido, procurado. A ponte deixou de ser lar e virou esconderijo.",
+          "Quando dois porkideos apareceram brigando por um pão, ele não ficou pra ver. Fugiu antes, com medo de ser reconhecido."
+        ]
+      },
+      {
+        "tag": "RIWONDA · PROCURADO",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "Barriga cheia, nome sujo",
+        "art": "scene-fog",
+        "text": [
+          "Ele conseguiu comida. Perdeu a única chance de ter amigos.",
+          "E Cybergrad, que já observava ele, agora tinha um motivo oficial pra caçar."
+        ]
+      },
+      {
+        "tag": "CATIVEIRO DE CYBERGRAD",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "Sem acordo",
+        "art": "scene-broken",
+        "text": [
+          "Quando a Imperatriz o encontrou, não houve acordo. Ino foi preso e passou o resto dos dias no cativeiro, usado como arma de guerra.",
+          "Uma mera ferramenta, guardada entre as celas do mapa que ele nunca chegou a ler."
+        ]
+      }
+    ]
+  },
+  "pao": {
+    "title": "O pão roubado",
+    "theme": "Solidão",
+    "scenes": [
+      {
+        "tag": "PONTE DAS LUZES",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "Gosto de nada",
+        "art": "bridge-scene",
+        "text": [
+          "Ino pegou o pão no meio da briga e correu. Comeu escondido embaixo da ponte, inteiro, sozinho.",
+          "Primeira refeição de verdade em cinco dias. Tinha gosto de nada."
+        ]
+      },
+      {
+        "tag": "EMBAIXO DA PONTE",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "Perseguido",
+        "art": "scene-river",
+        "text": [
+          "Trakam e Sairon foram atrás dele, gritando pelo pão roubado. Ino se encolheu embaixo da ponte, segurando a respiração, até os passos sumirem.",
+          "A amizade que nasceria ali morreu antes de nascer."
+        ]
+      },
+      {
+        "tag": "PONTE DAS LUZES · SOZINHO",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "O rio",
+        "art": "scene-river",
+        "text": [
+          "Ino terminou sozinho na ponte, sem amigos, solitário, olhando o buraco no centro dela por dias.",
+          "Não aguentou. Se jogou no rio e morreu ao bater a cabeça numa pedra. A ponte ficou. Ele, não."
+        ]
+      }
+    ]
+  },
+  "esquerda": {
+    "title": "O caminho da esquerda",
+    "theme": "Vida comum",
+    "scenes": [
+      {
+        "tag": "ROGHARUM · ESQUERDA",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "Normal demais",
+        "art": "scene-fog",
+        "text": [
+          "Ino não limpou o musgo. Os três pegaram a esquerda e a floresta foi ficando normal demais: sem cubos de gelo, sem alucinação, sem olho invisível.",
+          "Rogharum soltou eles como se nunca tivessem entrado."
+        ]
+      },
+      {
+        "tag": "RIWONDA",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "Sem respostas",
+        "art": "bridge-scene",
+        "text": [
+          "Voltaram vivos e juntos, mas sem respostas. Ino nunca viu os fundamentos, nunca despertou nada.",
+          "A amizade continuou, só que pequena: três crianças procurando comida numa cidade que não queria eles."
+        ]
+      },
+      {
+        "tag": "RIWONDA · ANOS DEPOIS",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "Sobreviveram",
+        "art": "scene-smoke",
+        "text": [
+          "Anos depois, o trio continuava junto e ainda pobre, enquanto os pilares seguiam instáveis e Cybergrad seguia prendendo gente. Ino nunca ativou os poderes, e o pilar do equilíbrio se tornou o mascarado.",
+          "Eles sobreviveram. Só não mudaram nada."
+        ]
+      }
+    ]
+  },
+  "triangulo": {
+    "title": "Um triângulo só",
+    "theme": "Ameaça",
+    "scenes": [
+      {
+        "tag": "ROGHARUM · A VISÃO",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "A mão estendida",
+        "art": "scene-broken",
+        "text": [
+          "Diante do Olho sem pupila, Ino estendeu a mão pro triângulo obscuro, o que absorve. Não por maldade: porque era o que parecia com ele, o rejeitado.",
+          "O triângulo aceitou."
+        ]
+      },
+      {
+        "tag": "ROGHARUM",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "Afunda",
+        "art": "scene-fog",
+        "text": [
+          "O equilíbrio perdeu o peso de vez. Ino voltou ao chão diferente: não flutuava, afundava. A presença dele passou a puxar luz, som e proporção das coisas ao redor.",
+          "Os irmãos chamavam de longe e a voz chegava distorcida, como se ele estivesse dentro de um buraco. Ele gostou da sensação de finalmente pesar alguma coisa no mundo."
+        ]
+      },
+      {
+        "tag": "GRANDE GUERRA · RIWONDA × CYBERGRAD",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "Apagado",
+        "art": "scene-smoke",
+        "text": [
+          "Ino se tornou a ameaça: um pilar maligno por escolha própria. E o mascarado se tornou o pilar do equilíbrio.",
+          "Foi o mascarado quem escolheu apagar Ino. A última cena é Trakam e Sairon, no meio da grande guerra de Riwonda contra Cybergrad, vendo Ino deixar de existir diante deles."
+        ]
+      }
+    ]
+  },
+  "blord": {
+    "title": "Lido por completo",
+    "theme": "Infecção",
+    "scenes": [
+      {
+        "tag": "ROGHARUM · CAMINHO CENTRAL",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "Encostar é ser lido",
+        "art": "scene-broken",
+        "text": [
+          "Trakam avançou com os punhos. A criatura não recuou: os olhos espalhados pelo corpo se abriram todos ao mesmo tempo.",
+          "Atacar era encostar. E encostar era ser lido inteiro, página por página, sem faltar nenhuma."
+        ]
+      },
+      {
+        "tag": "ROGHARUM",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "Não é mais Trakam",
+        "art": "scene-fog",
+        "text": [
+          "Trakam se tornou um Blord. Não era mais Trakam: buscava seres vivos pra infectar, andando pela floresta com o corpo do irmão mais velho.",
+          "Sairon e Ino não o reconheceram quando ele voltou."
+        ]
+      },
+      {
+        "tag": "FLORESTA · ANOS DEPOIS",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "O imperador sozinho",
+        "art": "scene-smoke",
+        "text": [
+          "A história seguiu parecida com o que seria, mas Sairon não morreu e Shidda nunca foi encontrado. Sairon se perdeu na floresta quando perdeu a consciência.",
+          "Time skip: Ino virou imperador de Riwonda, sozinho, sem amigos, sem rumo, sem nem saber por que fez isso. Resolveu todos os conflitos com acordos favoráveis aos dois lados — quando Cybergrad precisou de cobaias, Ino entregou cobaias por um tratado de paz.",
+          "Morreu de velhice. Na lápide, escreveram: Ino, o herói sem exército."
+        ]
+      }
+    ]
+  },
+  "queda": {
+    "title": "A queda de Sairon",
+    "theme": "Culpa",
+    "scenes": [
+      {
+        "tag": "ROGHARUM · O ZEFLYN",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "O pulo",
+        "art": "scene-broken",
+        "text": [
+          "Sairon pulou da mão do Zeflyn. A queda era longa demais pra um corpo pequeno: bateu nas árvores, sumiu na névoa e o som parou de repente.",
+          "O mascarado chegou segundos depois e olhou pra baixo. A missão dele tinha falhado antes de começar."
+        ]
+      },
+      {
+        "tag": "FLORESTA",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "O corpo",
+        "art": "scene-fog",
+        "text": [
+          "O Zeflyn foi embora sem ferimento, porque ninguém feriu o olho dele nessa linha.",
+          "Trakam encontrou o corpo do irmão horas depois. Sem neve, sem tiro, sem culpa dividida: só a certeza de que Sairon escolheu pular."
+        ]
+      },
+      {
+        "tag": "PONTE DAS LUZES",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "Dupla",
+        "art": "bridge-scene",
+        "text": [
+          "Trakam carregou o irmão de volta e Ino esperava na ponte sem saber de nada.",
+          "O trio virou dupla antes de virar trio. E a frase 'três é melhor que dois' nunca foi dita."
+        ]
+      }
+    ]
+  },
+  "nome": {
+    "title": "Nome nenhum",
+    "theme": "Esquecimento",
+    "scenes": [
+      {
+        "tag": "PONTE DAS LUZES",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "A gente lembra",
+        "art": "bridge-scene",
+        "text": [
+          "Sairon virou luz igual. Mas Ino baixou a pedra: — Não precisa gravar. A gente lembra.",
+          "Trakam aceitou calado, e a ponte ficou sem marca nenhuma."
+        ]
+      },
+      {
+        "tag": "RIWONDA · ANOS DEPOIS",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "Quem era o outro irmão?",
+        "art": "scene-fog",
+        "text": [
+          "O problema era a memória de Ino: cada vez que o poder acordava, um pedaço sumia. Primeiro o rosto de Sairon, depois a voz, depois o nome.",
+          "Um dia ele perguntou quem era o outro irmão mesmo. Trakam entendeu, tarde demais, pra que servia a pedra."
+        ]
+      },
+      {
+        "tag": "PONTE DAS LUZES",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "Tarde demais",
+        "art": "bridge-scene",
+        "text": [
+          "Trakam voltou sozinho à ponte anos depois e gravou o nome com as próprias mãos.",
+          "A homenagem existe. Só não tem mais ninguém que precise dela."
+        ]
+      }
+    ]
+  },
+  "eliminar": {
+    "title": "Eliminar",
+    "theme": "Vazio",
+    "scenes": [
+      {
+        "tag": "ROGHARUM · O BURACO",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "A primeira opção",
+        "art": "scene-broken",
+        "text": [
+          "Ino parou de resistir e escolheu eliminar. O idoso apontou o alvo: o pilar maligno mais próximo era o que ele mesmo tinha criado.",
+          "Eliminar Tilt antes dele existir por completo."
+        ]
+      },
+      {
+        "tag": "ROGHARUM",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "Limpo e vazio",
+        "art": "scene-fog",
+        "text": [
+          "Funcionou. O chaos sumiu, o equilíbrio voltou, o céu parou de tremer.",
+          "Mas eliminar um pedaço de si tem preço: Ino perdeu junto tudo que Tilt carregava, inclusive as memórias de criança e do irmão de consideração. Ficou limpo, leve e vazio."
+        ]
+      },
+      {
+        "tag": "RIWONDA",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "O pilar perfeito",
+        "art": "scene-smoke",
+        "text": [
+          "O sistema ficou satisfeito e Ino passou a funcionar como pilar perfeito: sem trauma, sem passado, sem motivo pra lutar por Riwonda.",
+          "Trakam olhou pra ele e não reconheceu mais o amigo. O equilíbrio venceu. O Ino, não."
+        ]
+      }
+    ]
+  },
+  "propriedade": {
+    "title": "Propriedade",
+    "theme": "Obediência",
+    "scenes": [
+      {
+        "tag": "ESPAÇO BRANCO",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "Mãos levantadas",
+        "art": "scene-fog",
+        "text": [
+          "Ino levantou as mãos: — Tá bom. Eu sou propriedade de Cybergrad.",
+          "O soldado baixou a arma, surpreso. O loop quebrou, porque dessa vez não houve resistência. De fora, o idoso entendeu que perdeu o aluno pra lição errada."
+        ]
+      },
+      {
+        "tag": "CYBERGRAD",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "IN-0",
+        "art": "scene-smoke",
+        "text": [
+          "Cybergrad não prendeu Ino numa cela: deu farda, comida, cama e um número. IN-0 virou designação oficial.",
+          "Ele treinou, obedeceu e, pela primeira vez, pertenceu a algum lugar — mesmo que esse lugar fosse o sistema que aprisionava o povo dele."
+        ]
+      },
+      {
+        "tag": "CELAS DE CYBERGRAD",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "Continue andando",
+        "art": "scene-broken",
+        "text": [
+          "Ino, de farda, patrulhava as celas do mapa que um dia quis derrubar, passando pelos nomes escritos às pressas sem parar.",
+          "Um dos presos chamou ele pelo nome. Ele continuou andando."
+        ]
+      }
+    ]
+  },
+  "papel": {
+    "title": "Papel rasgado",
+    "theme": "Indiferença",
+    "scenes": [
+      {
+        "tag": "NEVER LANDS · O RIO",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "Correnteza",
+        "art": "scene-river",
+        "text": [
+          "Trakam rasgou o papel em dois e jogou no rio. A frase do herói foi embora com a correnteza.",
+          "Sem frase, sem pergunta, sem motivo pra continuar subindo. Ele sentou na pedra e decidiu que honra não enchia barriga de ninguém."
+        ]
+      },
+      {
+        "tag": "NEVER LANDS",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "Sem Shidda",
+        "art": "scene-fog",
+        "text": [
+          "Ele não subiu as três semanas, não achou a caverna, não socou Cyberlander nenhum e nunca conheceu Shidda.",
+          "Voltou pelo caminho que veio, procurando civilização como qualquer viajante."
+        ]
+      },
+      {
+        "tag": "UMA VILA QUALQUER",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "Vivo e comum",
+        "art": "scene-smoke",
+        "text": [
+          "Trakam chegou numa vila, trabalhou por comida, viveu comum. Longe dali, Ino continuava no treinamento esperando o amigo voltar com o Bump.",
+          "Ele esperou. E esperou."
+        ]
+      },
+      {
+        "tag": "A CIDADE",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "Não voltar",
+        "art": "scene-smoke",
+        "text": [
+          "Dessa vez, Trakam conseguiu o Bump na cidade. Mas não voltou.",
+          "E aparentava não se importar mais com Ino ou com Sairon."
+        ]
+      }
+    ]
+  },
+  "olhos": {
+    "title": "Olhos abertos",
+    "theme": "Leitura",
+    "scenes": [
+      {
+        "tag": "NEVER LANDS",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "A leitura se completa",
+        "art": "scene-broken",
+        "text": [
+          "Shidda mandou fechar. Trakam abriu.",
+          "O olho vermelho encontrou a presença de frente e a leitura, que faltava só um pedaço, se completou em segundos. A barreira de chamas nem chegou a se formar."
+        ]
+      },
+      {
+        "tag": "NEVER LANDS",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "Sobrecarga",
+        "art": "scene-smoke",
+        "text": [
+          "Shidda se sobrecarregou tentando segurar aquilo e desmaiou. Quando acordou, Trakam já não estava mais lá.",
+          "Tinha se tornado um Blord, irreconhecível."
+        ]
+      },
+      {
+        "tag": "NEVER LANDS · DEPOIS",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "Flores",
+        "art": "scene-fog",
+        "text": [
+          "Shidda se culpou, pensando que Trakam tinha morrido por culpa dele.",
+          "E levou flores a um pequeno túmulo improvisado com galhos — pra alguém que nem morreu. Só deixou de ser ele."
+        ]
+      }
+    ]
+  },
+  "naoficar": {
+    "title": "Não ficar",
+    "theme": "Ausência",
+    "scenes": [
+      {
+        "tag": "O ESCURO",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "Ninguém",
+        "art": "scene-broken",
+        "text": [
+          "— Quem você escolhe ser quando não existe mais o mesmo você? Ino respondeu baixo: — Ninguém.",
+          "O escuro aceitou a resposta como aceitaria qualquer outra: sem comemorar, sem impedir."
+        ]
+      },
+      {
+        "tag": "CYBERGRAD",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "Desmancha",
+        "art": "scene-fog",
+        "text": [
+          "Ele não morreu: desmanchou. Primeiro as memórias, depois o nome, depois a forma. O idoso chamou 'Ino' uma vez e a palavra não encontrou ninguém.",
+          "Tilt, que puxava o peito dele, ficou segurando o vazio. O erro perdeu o criador e, com ele, o motivo de existir."
+        ]
+      },
+      {
+        "tag": "PONTE DAS LUZES",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "Frasco vazio",
+        "art": "bridge-scene",
+        "text": [
+          "O equilíbrio se ajeitou sozinho, sem pilar do chaos e sem pilar do equilíbrio.",
+          "Trakam voltou com o Bump um dia e encontrou só o idoso esperando na ponte, com um frasco vazio na mão. — Ele escolheu não ficar."
+        ]
+      }
+    ]
+  },
+  "monstro": {
+    "title": "O monstro",
+    "theme": "Fúria",
+    "scenes": [
+      {
+        "tag": "NEVER LANDS",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "Não vira água",
+        "art": "scene-smoke",
+        "text": [
+          "A bola de fogo não virou água. Shidda, fraco demais, sorriu e o estalo dos dedos não fez nada.",
+          "Trakam atravessou as chamas do tamanho dobrado e o golpe acertou em cheio. O silêncio depois foi pior que o barulho da montanha caindo."
+        ]
+      },
+      {
+        "tag": "NEVER LANDS",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "Mano",
+        "art": "scene-broken",
+        "text": [
+          "O corpo de Trakam voltou ao normal aos poucos, cicatrizes de queimadura e as mãos sujas de um sangue que não era azul.",
+          "Ele chamou 'mano' algumas vezes, cada vez mais baixo. Shidda não respondeu em nenhuma."
+        ]
+      },
+      {
+        "tag": "O RIO",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "Sem boia",
+        "art": "scene-river",
+        "text": [
+          "Trakam terminou sozinho na água do rio, sem boia dessa vez, segurando o corpo do amigo pra não afundar.",
+          "Ele não virou o monstro que o infectou. Virou outro, por escolha própria, no pior segundo da vida dele."
+        ]
+      }
+    ]
+  },
+  "aguas": {
+    "title": "Águas frias",
+    "theme": "Gelo",
+    "scenes": [
+      {
+        "tag": "ÁGUAS CONGELADAS",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "Não foge de novo",
+        "art": "scene-river",
+        "text": [
+          "Shidda mandou remar e Trakam, sangrando, balançou a cabeça: não fugia de novo.",
+          "A fumaça baixou e Letharg acordou de verdade, olhos vazios focando nos dois. — Violência não resolve nada, repetiu, já avançando."
+        ]
+      },
+      {
+        "tag": "O GELO",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "Curta e injusta",
+        "art": "scene-broken",
+        "text": [
+          "A luta no gelo foi curta e injusta: Trakam sem conseguir abrir a boca, Shidda sem fogo que funcionasse na água.",
+          "Letharg não matou rápido. Perguntava, entre um murro e outro, o que fizeram com 'ele'. Ninguém conseguiu responder a tempo."
+        ]
+      },
+      {
+        "tag": "ÁGUAS CONGELADAS",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "Como se nada tivesse acontecido",
+        "art": "scene-river",
+        "text": [
+          "Os dois ficaram imóveis no gelo quebrado, o sangue azul se misturando no vermelho na água.",
+          "E Letharg dormia em pé ao lado deles, como se nada tivesse acontecido."
+        ]
+      }
+    ]
+  },
+  "substituir": {
+    "title": "Substituir",
+    "theme": "Existência",
+    "scenes": [
+      {
+        "tag": "NEBLINA · A TERCEIRA OPÇÃO",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "A terceira opção",
+        "art": "scene-fog",
+        "text": [
+          "Ino escolheu substituir. Não houve dor, nem luz, nem despedida: a existência dele simplesmente deixou de ter sido permitida, e o mundo se corrigiu em volta do buraco.",
+          "Tilt, o fragmento que só existia para executar, herdou o lugar vazio e se tornou o novo pilar do equilíbrio. O universo seguiu de pé. Só não era mais o universo de Ino."
+        ]
+      },
+      {
+        "tag": "NEBLINA · SOZINHO",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "O nome que não alcança",
+        "art": "scene-fog",
+        "text": [
+          "Trakam ficou parado na neblina com a sensação de ter perdido alguém cujo nome não alcançava. Sem Ino, ele nunca encontrou Shidda, nem nenhum aliado. A busca pelo Bump virou só rancor guardado.",
+          "Ele seguiu sozinho, olhando de vez em quando para o lado, como quem espera um passo que nunca vem."
+        ]
+      },
+      {
+        "tag": "CYBERGRAD · A METADE TECNOLÓGICA",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "O orbe roubado",
+        "art": "scene-smoke",
+        "text": [
+          "Na busca pelo Bump, Trakam roubou a metade tecnológica do orbe de Cybergrad — e com ela adquiriu poder de verdade. Não o poder de um herói: o poder de quem só tinha vingança para gastar.",
+          "Ele foi atrás de Lucky, o idoso que o mandou buscar Bump só de zoera, e o matou."
+        ]
+      },
+      {
+        "tag": "SÉCULOS DEPOIS · O DESERTO",
+        "kicker": "FINAL ALTERNATIVO",
+        "heading": "O lugar de Lucky",
+        "art": "scene-broken",
+        "text": [
+          "Quem mata o corretor toma o lugar dele. Trakam virou o novo corretor de bugs, preso à função que odiava, corrigindo um mundo que nunca lhe deu nada.",
+          "Séculos depois, ele estava num lugar desértico, olhando o horizonte. Tinha muito poder. Não tinha Sairon. E não tinha nem as lembranças de Ino para doer."
+        ]
+      }
+    ]
+  }
 };

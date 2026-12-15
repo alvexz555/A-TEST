@@ -79,6 +79,7 @@ const TRIGGERS={
  '19:2:1':{ending:'bump',needs:'bump',title:'Beber pra lembrar',desc:'Beber o Bump buscando as memórias que o poder apagou.',msg:'Sem a garrafa, não há o que beber. O caminho continua fechado.'},
  '18:1:1':{ending:'tilt',title:'Aceitar a ordem do Observador',desc:'Eliminar o Tilt, como Lupyter disse que devia ser.'},
  '13:0:1':{ending:'frasco',title:'Não resistir',desc:'Ficar no frasco, onde ninguém rejeita um ponto de luz.'},
+ '12:7:1':{ending:'substituir',title:'Escolher substituir',desc:'Aceitar a terceira opção do idoso e deixar de existir.'},
  '2:2:1':{ending:'ponte',title:'Ficar na ponte',desc:'Não ir com os irmãos. Ficar com os pedaços do único lar que teve.'}
 };
 function triggerFor(i){return TRIGGERS[chapterIndex+':'+sceneIndex+':'+i]}
