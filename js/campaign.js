@@ -1,14 +1,14 @@
 (()=>{const $=s=>document.querySelector(s);
 const SAVE='mythirion-rise-save-v2',OLD_SAVE='mythirion-rise-save-v1';
-let chapterIndex=0,sceneIndex=0,history=[],flags={},unlocked=[],route=null,routeIndex=0;
+let chapterIndex=0,sceneIndex=0,history=[],flags={},unlocked=[],route=null,routeIndex=0,finished=false,routeFull=false;
 try{const s=JSON.parse(localStorage.getItem(SAVE)||'null');
- if(s&&s.v===2){chapterIndex=Math.min(Math.max(s.chapter||0,0),CAMPAIGN.length-1);sceneIndex=Math.min(Math.max(s.scene||0,0),CAMPAIGN[chapterIndex].scenes.length-1);history=s.history||[];flags=s.flags||{};unlocked=s.unlocked||[]}
+ if(s&&s.v===2){chapterIndex=Math.min(Math.max(s.chapter||0,0),CAMPAIGN.length-1);sceneIndex=Math.min(Math.max(s.scene||0,0),CAMPAIGN[chapterIndex].scenes.length-1);history=s.history||[];flags=s.flags||{};unlocked=s.unlocked||[];finished=!!s.finished}
  else{const o=JSON.parse(localStorage.getItem(OLD_SAVE)||'null');
-  if(o){unlocked=o.unlocked||[];history=[];flags={};chapterIndex=0;sceneIndex=0}
+  if(o){unlocked=o.unlocked||[];history=[];flags={};chapterIndex=0;sceneIndex=0;finished=false}
   localStorage.removeItem(OLD_SAVE)}}catch(e){}
 const log=$('#action-log'),choices=$('#choice-list');
 let toastTimer;const toast=m=>{const el=$('#toast');el.textContent=m;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2800)};
-function save(){try{localStorage.setItem(SAVE,JSON.stringify({v:2,chapter:chapterIndex,scene:sceneIndex,history,flags,unlocked}))}catch(e){}}
+function save(){try{localStorage.setItem(SAVE,JSON.stringify({v:2,chapter:chapterIndex,scene:sceneIndex,history,flags,unlocked,finished}))}catch(e){}}
 function entry(title,sub,paras,kind='M'){const a=document.createElement('article');a.className='panel narrative narrative-entry';
  const top=document.createElement('div');top.className='narrative-top';
  const ic=document.createElement('div');ic.className='narrator-icon';ic.textContent=kind;
@@ -82,18 +82,19 @@ const TRIGGERS={
  '2:2:1':{ending:'ponte',title:'Ficar na ponte',desc:'Não ir com os irmãos. Ficar com os pedaços do único lar que teve.'}
 };
 function triggerFor(i){return TRIGGERS[chapterIndex+':'+sceneIndex+':'+i]}
-function startRoute(id){route=id;routeIndex=0;log.innerHTML='';renderRoute();
+function routeScenes(){const full=ENDINGS[route];if(routeFull||finished||!(window.ENDINGS_SHORT&&ENDINGS_SHORT[route]))return full.scenes;return ENDINGS_SHORT[route].scenes}
+function startRoute(id,full){route=id;routeIndex=0;routeFull=!!full;log.innerHTML='';renderRoute();
  toast('Rota alternativa: '+ENDINGS[id].title)}
-function renderRoute(){const e=ENDINGS[route],s=e.scenes[routeIndex];
+function renderRoute(){const e=ENDINGS[route],scenes=routeScenes(),s=scenes[routeIndex];
  $('#chapter-title').textContent=e.title;$('#scene-meta').textContent='FINAL ALTERNATIVO · '+e.theme.toUpperCase();
  $('#scene-tag').textContent=s.tag;$('#scene-kicker').textContent=s.kicker;$('#scene-heading').textContent=s.heading;
  $('#scene-art').className='scene-art '+s.art;
  $('#choice-prompt').textContent='Final alternativo — um caminho que não aconteceu';
- $('#choice-count').textContent='CENA '+(routeIndex+1)+' DE '+e.scenes.length;
+ $('#choice-count').textContent='CENA '+(routeIndex+1)+' DE '+scenes.length;
  const en=entry('FINAL ALTERNATIVO · '+e.title.toUpperCase(),'CENA '+(routeIndex+1),s.text);
  choices.innerHTML='';
- const last=routeIndex>=e.scenes.length-1;
- if(route==='tilt'&&routeIndex===1){
+ const last=routeIndex>=scenes.length-1;
+ if(route==='tilt'&&routeIndex===1&&(routeFull||finished)){
   [['Matar o Tilt','Cumprir a função, depois de ouvir tudo.'],['Voltar atrás','Não cumprir a ordem do Observador.']].forEach((c,i)=>{
    const b=document.createElement('button');b.className='choice-button';b.type='button';
    b.innerHTML='<span class="choice-number">0'+(i+1)+'</span><span class="choice-copy"><strong></strong><small></small></span><span class="choice-arrow">↗</span>';
@@ -108,7 +109,7 @@ function finishRoute(){const e=ENDINGS[route];
  if(!unlocked.includes(route))unlocked.push(route);save();
  choices.innerHTML='<div class="chapter-end"><span class="end-mark">✦</span><h3></h3><p></p><button class="send-btn" id="back-canon">VOLTAR À HISTÓRIA ↺</button></div>';
  choices.querySelector('h3').textContent='Final alternativo desbloqueado: '+e.title;
- choices.querySelector('p').textContent='Finais desbloqueados: '+unlocked.length+' de '+Object.keys(ENDINGS).length+'. A história do livro continua esperando a escolha certa.';
+ choices.querySelector('p').textContent='Finais desbloqueados: '+unlocked.length+' de '+Object.keys(ENDINGS).length+'. '+(finished?'Versão completa liberada na aba Finais.':'Descubra o final completo: zere o jogo. A versão completa fica na aba Finais.')+' A história do livro continua esperando a escolha certa.';
  $('#back-canon').addEventListener('click',()=>{route=null;startChapter()});
  toast('Final desbloqueado: '+e.title)}
 function choose(i){const c=chapter(),s=c.scenes[sceneIndex],ch=s.choices[i];
@@ -130,13 +131,13 @@ function choose(i){const c=chapter(),s=c.scenes[sceneIndex],ch=s.choices[i];
   e.scrollIntoView({behavior:'smooth',block:'center'});toast('Cena concluída. A história continua.')}
  else finishChapter()}
 function finishChapter(){const c=chapter();const last=chapterIndex>=CAMPAIGN.length-1;
- save();
+ if(last)finished=true;save();
  choices.innerHTML='<div class="chapter-end"><span class="end-mark">✦</span><h3></h3><p></p>'+
   (last?'<button class="send-btn" id="restart-all">RECOMEÇAR A JORNADA ↺</button>'
        :'<button class="send-btn" id="next-chapter">PRÓXIMO CAPÍTULO ↗</button>')+'</div>';
  choices.querySelector('h3').textContent=last?'Você chegou ao último capítulo publicado.':c.label+' concluído.';
  choices.querySelector('p').textContent=last
-  ?'Capítulo 21 — CORES FRIAS é o último postado no Wattpad. A jornada continua quando o livro continuar.'
+  ?'Capítulo 21 — CORES FRIAS é o último postado no Wattpad. Você zerou o jogo: os finais completos foram liberados na aba Finais.'
   :'A rota história foi preservada. Suas escolhas ficaram registradas no diário.';
  $('#choice-prompt').textContent=last?'Fim do conteúdo publicado':'Capítulo concluído';
  $('#choice-count').textContent=(chapterIndex+1)+' DE '+CAMPAIGN.length+' CAPÍTULOS';
@@ -157,6 +158,7 @@ document.querySelectorAll('.nav-item').forEach(btn=>btn.addEventListener('click'
  const t=btn.dataset.target;
  if(t==='character')$('#sheet-modal').classList.add('open');
  else if(t==='journal')toast(history.length?history.slice(-6).map(h=>h.chapter+' cena '+h.scene+': '+h.choice).join(' · '):'As escolhas aparecerão no diário conforme a jornada avançar.');
+ else if(t==='endings')openEndings();
  else if(t==='inventory')toast('Inventário narrativo: os itens aparecem conforme o livro os confirma.');
  else toast('Você está acompanhando a rota história de Ino.')}));
 $('#new-session').addEventListener('click',()=>{if(confirm('Recomeçar a jornada desde o prólogo? O progresso salvo será apagado.')){
@@ -164,6 +166,20 @@ $('#new-session').addEventListener('click',()=>{if(confirm('Recomeçar a jornada
 document.addEventListener('click',e=>{const b=e.target.closest('#powers-toggle');if(!b)return;
  const c=$('#powers-content');const open=b.getAttribute('aria-expanded')==='true';
  b.setAttribute('aria-expanded',String(!open));c.hidden=open});
+
+function openEndings(){const list=$('#endings-list'),note=$('#endings-note');if(!list)return;list.innerHTML='';
+ note.textContent=finished?'Você zerou o jogo: os finais completos estão liberados. Toque num final desbloqueado para ler a versão completa.':'Finais desbloqueados: '+unlocked.length+' de '+Object.keys(ENDINGS).length+'. Durante a jornada você lê a versão sem spoiler. Descubra o final completo: zere o jogo.';
+ Object.keys(ENDINGS).forEach(id=>{const e=ENDINGS[id],got=unlocked.includes(id);
+  const d=document.createElement('div');
+  const st=document.createElement('strong'),sp=document.createElement('span');
+  st.textContent=got?e.title:'???';
+  sp.textContent=got?(finished?'Final completo liberado — toque para ler.':'Desbloqueado · versão sem spoiler — toque para reler. Final completo ao zerar o jogo.'):'Ainda não descoberto. Uma escolha errada em algum capítulo abre este caminho.';
+  d.append(st,sp);
+  if(got){d.style.cursor='pointer';d.addEventListener('click',()=>{$('#endings-modal').classList.remove('open');startRoute(id,finished)})}
+  list.append(d)});
+ $('#endings-modal').classList.add('open')}
+const ec=$('#endings-close');if(ec)ec.addEventListener('click',()=>$('#endings-modal').classList.remove('open'));
+const em=$('#endings-modal');if(em)em.addEventListener('click',e=>{if(e.target.id==='endings-modal')e.currentTarget.classList.remove('open')});
 const start=$('#start-canon'),newGame=$('#new-game'),saveNote=$('#save-note');
 function enterGame(){$('#campaign-intro').hidden=true;$('#game-workspace').hidden=false;startChapter()}
 if(start){const hasSave=chapterIndex>0||sceneIndex>0||history.length>0;
