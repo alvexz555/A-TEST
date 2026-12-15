@@ -1,14 +1,14 @@
 (()=>{const $=s=>document.querySelector(s);
 const SAVE='mythirion-rise-save-v2',OLD_SAVE='mythirion-rise-save-v1';
-let chapterIndex=0,sceneIndex=0,history=[],flags={},unlocked=[],route=null,routeIndex=0,finished=false,routeFull=false;
+let chapterIndex=0,sceneIndex=0,history=[],flags={},unlocked=[],route=null,routeIndex=0,finished=false,routeFull=false,engineState=null;
 try{const s=JSON.parse(localStorage.getItem(SAVE)||'null');
- if(s&&s.v===2){chapterIndex=Math.min(Math.max(s.chapter||0,0),CAMPAIGN.length-1);sceneIndex=Math.min(Math.max(s.scene||0,0),CAMPAIGN[chapterIndex].scenes.length-1);history=s.history||[];flags=s.flags||{};unlocked=s.unlocked||[];finished=!!s.finished}
+ if(s&&s.v===2){chapterIndex=Math.min(Math.max(s.chapter||0,0),CAMPAIGN.length-1);sceneIndex=Math.min(Math.max(s.scene||0,0),CAMPAIGN[chapterIndex].scenes.length-1);history=s.history||[];flags=s.flags||{};unlocked=s.unlocked||[];finished=!!s.finished;engineState=MR_ENGINE.createState(s.engine)}
  else{const o=JSON.parse(localStorage.getItem(OLD_SAVE)||'null');
   if(o){unlocked=o.unlocked||[];history=[];flags={};chapterIndex=0;sceneIndex=0;finished=false}
   localStorage.removeItem(OLD_SAVE)}}catch(e){}
 const log=$('#action-log'),choices=$('#choice-list');
 let toastTimer;const toast=m=>{const el=$('#toast');el.textContent=m;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2800)};
-function save(){try{localStorage.setItem(SAVE,JSON.stringify({v:2,chapter:chapterIndex,scene:sceneIndex,history,flags,unlocked,finished}))}catch(e){}}
+function save(){if(!engineState)engineState=MR_ENGINE.createState();try{localStorage.setItem(SAVE,JSON.stringify({v:2,chapter:chapterIndex,scene:sceneIndex,history,flags,unlocked,finished,engine:engineState}))}catch(e){}}
 function entry(title,sub,paras,kind='M'){const a=document.createElement('article');a.className='panel narrative narrative-entry';
  const top=document.createElement('div');top.className='narrative-top';
  const ic=document.createElement('div');ic.className='narrator-icon';ic.textContent=kind;
@@ -41,7 +41,7 @@ function render(){const c=chapter(),s=c.scenes[sceneIndex];
   b.addEventListener('click',()=>choose(i));choices.append(b)})}
 function renderPowers(){const intro=$('#powers-intro'),list=$('#power-list');if(!intro||!list)return;
  if(chapterIndex>=17){intro.textContent='A antecipação despertou no capítulo 17: Ino vê o futuro segundos antes de acontecer — um Sharingan instável. Usar poderes vai exigir girar um dado virtual: número baixo traz problema, número alto ajuda. A mecânica ativa quando a IA que dita os acontecimentos entrar no jogo.';
-  list.innerHTML='<div class="power-unknown"><span class="power-lock">◉</span><span><strong>Antecipação</strong><small>Categoria: defesa · Desbloqueado no capítulo 17</small></span><span class="power-status">DADO EM BREVE</span></div><div class="power-unknown"><span class="power-lock">?</span><span><strong>Poder não descoberto</strong><small>Categoria: ataque · Bloqueado</small></span><span class="power-status">???</span></div>'}
+  list.innerHTML='<div class="power-unknown"><span class="power-lock">◉</span><span><strong>Antecipação</strong><small>Categoria: defesa · D10 · Falhas críticas: '+(engineState?engineState.criticalFailures:0)+'/5</small></span><button class="send-btn" id="use-power" type="button">USAR 🎲</button></div><div class="power-unknown"><span class="power-lock">?</span><span><strong>Poder não descoberto</strong><small>Categoria: ataque · Bloqueado</small></span><span class="power-status">???</span></div>'}
  else{intro.textContent='Ino ainda não descobriu seus poderes. Novas habilidades poderão desbloquear ações especiais de ataque ou defesa.';
   list.innerHTML='<div class="power-unknown"><span class="power-lock">?</span><span><strong>Poder não descoberto</strong><small>Categoria: ataque · Bloqueado</small></span><span class="power-status">???</span></div><div class="power-unknown"><span class="power-lock">?</span><span><strong>Poder não descoberto</strong><small>Categoria: defesa · Bloqueado</small></span><span class="power-status">???</span></div>'}}
 function renderSheet(){const c=chapter();
@@ -181,6 +181,16 @@ function openEndings(){const list=$('#endings-list'),note=$('#endings-note');if(
  $('#endings-modal').classList.add('open')}
 const ec=$('#endings-close');if(ec)ec.addEventListener('click',()=>$('#endings-modal').classList.remove('open'));
 const em=$('#endings-modal');if(em)em.addEventListener('click',e=>{if(e.target.id==='endings-modal')e.currentTarget.classList.remove('open')});
+
+document.addEventListener('click',e=>{if(e.target.id!=='use-power')return;
+ if(!engineState)engineState=MR_ENGINE.createState();
+ const r=MR_ENGINE.usePower(engineState,{character:'Ino',power:'Antecipação',chapter:chapter().label,scene:sceneIndex+1,authorized:chapterIndex>=17});
+ if(!r.ok){toast(r.reason==='dead'?'Ino morreu. Comece um novo jogo.':'Poder indisponível.');return}
+ save();renderPowers();
+ entry('D10 · ANTECIPAÇÃO','ROLAGEM '+r.context.roll+' — '+r.context.categoryLabel.toUpperCase(),[r.narration],'✧');
+ toast('D10: '+r.context.roll+' — '+r.context.categoryLabel);
+ if(r.context.dead){choices.innerHTML='<div class="chapter-end"><span class="end-mark">✦</span><h3>Ino morreu.</h3><p>Cinco falhas críticas cobraram o preço final. Os finais desbloqueados continuam salvos.</p><button class="send-btn" id="death-restart">NOVO JOGO ↺</button></div>';
+  $('#death-restart').addEventListener('click',()=>{chapterIndex=0;sceneIndex=0;history=[];flags={};finished=false;engineState=MR_ENGINE.createState();save();startChapter()})}});
 const start=$('#start-canon'),newGame=$('#new-game'),saveNote=$('#save-note');
 function enterGame(){$('#campaign-intro').hidden=true;$('#game-workspace').hidden=false;startChapter()}
 if(start){const hasSave=chapterIndex>0||sceneIndex>0||history.length>0;
