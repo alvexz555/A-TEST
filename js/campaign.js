@@ -1,10 +1,14 @@
 (()=>{const $=s=>document.querySelector(s);
-const SAVE='mythirion-rise-save-v1';
+const SAVE='mythirion-rise-save-v2',OLD_SAVE='mythirion-rise-save-v1';
 let chapterIndex=0,sceneIndex=0,history=[],flags={},unlocked=[],route=null,routeIndex=0;
-try{const s=JSON.parse(localStorage.getItem(SAVE)||'null');if(s){chapterIndex=Math.min(s.chapter||0,CAMPAIGN.length-1);sceneIndex=s.scene||0;history=s.history||[];flags=s.flags||{};unlocked=s.unlocked||[]}}catch(e){}
+try{const s=JSON.parse(localStorage.getItem(SAVE)||'null');
+ if(s&&s.v===2){chapterIndex=Math.min(Math.max(s.chapter||0,0),CAMPAIGN.length-1);sceneIndex=Math.min(Math.max(s.scene||0,0),CAMPAIGN[chapterIndex].scenes.length-1);history=s.history||[];flags=s.flags||{};unlocked=s.unlocked||[]}
+ else{const o=JSON.parse(localStorage.getItem(OLD_SAVE)||'null');
+  if(o){unlocked=o.unlocked||[];history=[];flags={};chapterIndex=0;sceneIndex=0}
+  localStorage.removeItem(OLD_SAVE)}}catch(e){}
 const log=$('#action-log'),choices=$('#choice-list');
 let toastTimer;const toast=m=>{const el=$('#toast');el.textContent=m;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2800)};
-function save(){try{localStorage.setItem(SAVE,JSON.stringify({chapter:chapterIndex,scene:sceneIndex,history,flags,unlocked}))}catch(e){}}
+function save(){try{localStorage.setItem(SAVE,JSON.stringify({v:2,chapter:chapterIndex,scene:sceneIndex,history,flags,unlocked}))}catch(e){}}
 function entry(title,sub,paras,kind='M'){const a=document.createElement('article');a.className='panel narrative narrative-entry';
  const top=document.createElement('div');top.className='narrative-top';
  const ic=document.createElement('div');ic.className='narrator-icon';ic.textContent=kind;
@@ -160,8 +164,13 @@ $('#new-session').addEventListener('click',()=>{if(confirm('Recomeçar a jornada
 document.addEventListener('click',e=>{const b=e.target.closest('#powers-toggle');if(!b)return;
  const c=$('#powers-content');const open=b.getAttribute('aria-expanded')==='true';
  b.setAttribute('aria-expanded',String(!open));c.hidden=open});
-const start=$('#start-canon');
-if(start){if(chapterIndex>0||sceneIndex>0)start.querySelector('span').textContent='CONTINUAR A JORNADA DE INO';
- start.addEventListener('click',()=>{$('#campaign-intro').hidden=true;$('#game-workspace').hidden=false;
-  startChapter();toast('Rota prólogo ao capítulo 21, último postado no Wattpad.')})}
+const start=$('#start-canon'),newGame=$('#new-game'),saveNote=$('#save-note');
+function enterGame(){$('#campaign-intro').hidden=true;$('#game-workspace').hidden=false;startChapter()}
+if(start){const hasSave=chapterIndex>0||sceneIndex>0||history.length>0;
+ if(hasSave){start.querySelector('span').textContent='CONTINUAR JOGO SALVO';
+  if(newGame)newGame.hidden=false;
+  if(saveNote){saveNote.hidden=false;saveNote.textContent='Jogo salvo: '+CAMPAIGN[chapterIndex].label+' — '+CAMPAIGN[chapterIndex].title+', cena '+(sceneIndex+1)+'. Novo jogo apaga o progresso da história (os finais desbloqueados ficam).'}}
+ start.addEventListener('click',()=>{enterGame();toast(hasSave?'Jogo salvo carregado.':'Rota prólogo ao capítulo 21, último postado no Wattpad.')});
+ if(newGame)newGame.addEventListener('click',()=>{if(!confirm('Começar um novo jogo desde o prólogo? O progresso salvo da história será apagado. Os finais desbloqueados ficam.'))return;
+  chapterIndex=0;sceneIndex=0;history=[];flags={};route=null;routeIndex=0;save();enterGame();toast('Novo jogo: a jornada de Ino recomeça no prólogo.')})}
 })();
