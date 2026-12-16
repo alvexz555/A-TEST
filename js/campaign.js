@@ -1,14 +1,14 @@
 (()=>{const $=s=>document.querySelector(s);
 const SAVE='mythirion-rise-save-v2',OLD_SAVE='mythirion-rise-save-v1';
-let chapterIndex=0,sceneIndex=0,history=[],flags={},unlocked=[],route=null,routeIndex=0,finished=false,routeFull=false,engineState=null;
+let chapterIndex=0,sceneIndex=0,history=[],flags={},unlocked=[],route=null,routeIndex=0,finished=false,routeFull=false,engineState=null,d100State=null;
 try{const s=JSON.parse(localStorage.getItem(SAVE)||'null');
- if(s&&s.v===2){chapterIndex=Math.min(Math.max(s.chapter||0,0),CAMPAIGN.length-1);sceneIndex=Math.min(Math.max(s.scene||0,0),CAMPAIGN[chapterIndex].scenes.length-1);history=s.history||[];flags=s.flags||{};unlocked=s.unlocked||[];finished=!!s.finished;engineState=MR_ENGINE.createState(s.engine)}
+ if(s&&s.v===2){chapterIndex=Math.min(Math.max(s.chapter||0,0),CAMPAIGN.length-1);sceneIndex=Math.min(Math.max(s.scene||0,0),CAMPAIGN[chapterIndex].scenes.length-1);history=s.history||[];flags=s.flags||{};unlocked=s.unlocked||[];finished=!!s.finished;engineState=MR_ENGINE.createState(s.engine);d100State=MR_ENGINE_D100.createState(s.d100)}
  else{const o=JSON.parse(localStorage.getItem(OLD_SAVE)||'null');
   if(o){unlocked=o.unlocked||[];history=[];flags={};chapterIndex=0;sceneIndex=0;finished=false}
   localStorage.removeItem(OLD_SAVE)}}catch(e){}
 const log=$('#action-log'),choices=$('#choice-list');
 let toastTimer;const toast=m=>{const el=$('#toast');el.textContent=m;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2800)};
-function save(){if(!engineState)engineState=MR_ENGINE.createState();try{localStorage.setItem(SAVE,JSON.stringify({v:2,chapter:chapterIndex,scene:sceneIndex,history,flags,unlocked,finished,engine:engineState}))}catch(e){}}
+function save(){if(!engineState)engineState=MR_ENGINE.createState();if(!d100State)d100State=MR_ENGINE_D100.createState();try{localStorage.setItem(SAVE,JSON.stringify({v:2,chapter:chapterIndex,scene:sceneIndex,history,flags,unlocked,finished,engine:engineState,d100:d100State}))}catch(e){}}
 function entry(title,sub,paras,kind='M'){const a=document.createElement('article');a.className='panel narrative narrative-entry';
  const top=document.createElement('div');top.className='narrative-top';
  const ic=document.createElement('div');ic.className='narrator-icon';ic.textContent=kind;
@@ -148,9 +148,15 @@ function finishChapter(){const c=chapter();const last=chapterIndex>=CAMPAIGN.len
  toast(last?'Último capítulo publicado concluído.':'Capítulo concluído.')}
 $('#send-action').addEventListener('click',()=>{const f=$('#player-action'),v=f.value.trim();
  if(!v){f.focus();toast('Escreva uma ação ou pensamento de Ino.');return}
- history.push({chapter:chapter().label,scene:sceneIndex+1,choice:'Ação livre: '+v});save();
- entry('AÇÃO LIVRE DE INO','REGISTRO NO DIÁRIO',[v],'I');f.value='';
- toast('Ação registrada no diário. O história segue preservada.')});
+ if(!d100State)d100State=MR_ENGINE_D100.createState();
+ const r=MR_ENGINE_D100.freeAction(d100State,{character:'Ino',action:v,chapter:chapter().label,scene:sceneIndex+1,power:chapterIndex>=17?'Antecipação':null});
+ if(!r.ok){toast('Ino morreu. Comece um novo jogo.');return}
+ history.push({chapter:chapter().label,scene:sceneIndex+1,choice:'Ação livre: '+v+' (D100 '+r.context.roll+' — '+r.context.categoryLabel+')'});save();
+ entry('AÇÃO LIVRE DE INO','D100 '+r.context.roll+' — '+r.context.categoryLabel.toUpperCase(),[v,r.narration],'I');f.value='';
+ toast('D100: '+r.context.roll+' — '+r.context.categoryLabel);
+ if(r.context.dead){if(engineState)engineState.dead=true;save();
+  choices.innerHTML='<div class="chapter-end"><span class="end-mark">✦</span><h3>Ino morreu.</h3><p>A ação livre cobrou o preço final. Os finais e conquistas desbloqueados continuam salvos.</p><button class="send-btn" id="death-restart2">NOVO JOGO ↺</button></div>';
+  $('#death-restart2').addEventListener('click',()=>{chapterIndex=0;sceneIndex=0;history=[];flags={};finished=false;engineState=MR_ENGINE.createState();d100State=MR_ENGINE_D100.createState();save();startChapter()})}});
 $('#sheet-open').addEventListener('click',()=>$('#sheet-modal').classList.add('open'));
 $('#sheet-close').addEventListener('click',()=>$('#sheet-modal').classList.remove('open'));
 $('#sheet-modal').addEventListener('click',e=>{if(e.target.id==='sheet-modal')e.currentTarget.classList.remove('open')});
@@ -190,7 +196,7 @@ document.addEventListener('click',e=>{if(e.target.id!=='use-power')return;
  entry('D10 · ANTECIPAÇÃO','ROLAGEM '+r.context.roll+' — '+r.context.categoryLabel.toUpperCase(),[r.narration],'✧');
  toast('D10: '+r.context.roll+' — '+r.context.categoryLabel);
  if(r.context.dead){choices.innerHTML='<div class="chapter-end"><span class="end-mark">✦</span><h3>Ino morreu.</h3><p>Cinco falhas críticas cobraram o preço final. Os finais desbloqueados continuam salvos.</p><button class="send-btn" id="death-restart">NOVO JOGO ↺</button></div>';
-  $('#death-restart').addEventListener('click',()=>{chapterIndex=0;sceneIndex=0;history=[];flags={};finished=false;engineState=MR_ENGINE.createState();save();startChapter()})}});
+  $('#death-restart').addEventListener('click',()=>{chapterIndex=0;sceneIndex=0;history=[];flags={};finished=false;engineState=MR_ENGINE.createState();d100State=MR_ENGINE_D100.createState();save();startChapter()})}});
 const start=$('#start-canon'),newGame=$('#new-game'),saveNote=$('#save-note');
 function enterGame(){$('#campaign-intro').hidden=true;$('#game-workspace').hidden=false;startChapter()}
 if(start){const hasSave=chapterIndex>0||sceneIndex>0||history.length>0;
