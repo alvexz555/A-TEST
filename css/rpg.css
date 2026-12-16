@@ -164,3 +164,17 @@ body{background:radial-gradient(ellipse at 50% -20%,rgba(24,111,116,.22),transpa
 /* Retrato de Ino enviado pelo criador em 14/12/2026 */
 .profile-art{background-image:linear-gradient(180deg,rgba(8,10,12,.02),rgba(8,10,12,.38)),url('../assets/ino-profile-20261214.svg');background-size:cover;background-position:center 10%;background-repeat:no-repeat}
 .intro-new{background:transparent;border-color:#5a6b6d;color:#d8e6e4}
+
+/* Dado visual animado */
+#dice-overlay{position:fixed;inset:0;background:rgba(0,0,0,.82);display:none;align-items:center;justify-content:center;z-index:999}
+#dice-overlay.open{display:flex}
+.dice-stage{text-align:center;color:#fff}
+.dice-label{font-size:14px;letter-spacing:4px;opacity:.7;margin-bottom:18px}
+.dice-cube{width:150px;height:150px;margin:0 auto;display:flex;align-items:center;justify-content:center;background:linear-gradient(145deg,#1b1b22,#0c0c10);border:2px solid #58bfff;border-radius:24px;box-shadow:0 0 44px rgba(88,191,255,.45),inset 0 0 30px rgba(88,191,255,.15)}
+.dice-cube span{font-size:64px;font-weight:800;color:#fff;text-shadow:0 0 18px rgba(88,191,255,.8)}
+.dice-cube.sides-100 span{font-size:52px}
+.dice-cube.rolling{animation:dice-spin .45s linear infinite}
+.dice-cube.landed{animation:dice-land .35s ease-out;border-color:#ffd34d;box-shadow:0 0 54px rgba(255,211,77,.55)}
+.dice-result{margin-top:20px;font-size:20px;font-weight:700;letter-spacing:1px;min-height:28px}
+@keyframes dice-spin{0%{transform:rotate(0deg) scale(1)}25%{transform:rotate(14deg) scale(1.06)}50%{transform:rotate(0deg) scale(.96)}75%{transform:rotate(-14deg) scale(1.06)}100%{transform:rotate(0deg) scale(1)}}
+@keyframes dice-land{0%{transform:scale(1.25)}60%{transform:scale(.94)}100%{transform:scale(1)}}

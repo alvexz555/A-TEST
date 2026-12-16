@@ -152,8 +152,9 @@ $('#send-action').addEventListener('click',()=>{const f=$('#player-action'),v=f.
  const r=MR_ENGINE_D100.freeAction(d100State,{character:'Ino',action:v,chapter:chapter().label,scene:sceneIndex+1,power:chapterIndex>=17?'Antecipação':null});
  if(!r.ok){toast('Ino morreu. Comece um novo jogo.');return}
  history.push({chapter:chapter().label,scene:sceneIndex+1,choice:'Ação livre: '+v+' (D100 '+r.context.roll+' — '+r.context.categoryLabel+')'});save();
+ MR_DICE.roll(100,r.context.roll,r.context.categoryLabel).then(()=>r.context.extraordinaryPower?MR_DICE.roll(4,r.context.extraordinaryPower.roll,r.context.extraordinaryPower.success?'Sucesso no D4':'Falha no D4'):null).then(()=>{
  entry('AÇÃO LIVRE DE INO','D100 '+r.context.roll+' — '+r.context.categoryLabel.toUpperCase(),[v,r.narration],'I');f.value='';
- toast('D100: '+r.context.roll+' — '+r.context.categoryLabel);
+ toast('D100: '+r.context.roll+' — '+r.context.categoryLabel);});
  if(r.context.dead){if(engineState)engineState.dead=true;save();
   choices.innerHTML='<div class="chapter-end"><span class="end-mark">✦</span><h3>Ino morreu.</h3><p>A ação livre cobrou o preço final. Os finais e conquistas desbloqueados continuam salvos.</p><button class="send-btn" id="death-restart2">NOVO JOGO ↺</button></div>';
   $('#death-restart2').addEventListener('click',()=>{chapterIndex=0;sceneIndex=0;history=[];flags={};finished=false;engineState=MR_ENGINE.createState();d100State=MR_ENGINE_D100.createState();save();startChapter()})}});
@@ -193,8 +194,9 @@ document.addEventListener('click',e=>{if(e.target.id!=='use-power')return;
  const r=MR_ENGINE.usePower(engineState,{character:'Ino',power:'Antecipação',chapter:chapter().label,scene:sceneIndex+1,authorized:chapterIndex>=17});
  if(!r.ok){toast(r.reason==='dead'?'Ino morreu. Comece um novo jogo.':'Poder indisponível.');return}
  save();renderPowers();
+ MR_DICE.roll(10,r.context.roll,r.context.categoryLabel).then(()=>{
  entry('D10 · ANTECIPAÇÃO','ROLAGEM '+r.context.roll+' — '+r.context.categoryLabel.toUpperCase(),[r.narration],'✧');
- toast('D10: '+r.context.roll+' — '+r.context.categoryLabel);
+ toast('D10: '+r.context.roll+' — '+r.context.categoryLabel);});
  if(r.context.dead){choices.innerHTML='<div class="chapter-end"><span class="end-mark">✦</span><h3>Ino morreu.</h3><p>Cinco falhas críticas cobraram o preço final. Os finais desbloqueados continuam salvos.</p><button class="send-btn" id="death-restart">NOVO JOGO ↺</button></div>';
   $('#death-restart').addEventListener('click',()=>{chapterIndex=0;sceneIndex=0;history=[];flags={};finished=false;engineState=MR_ENGINE.createState();d100State=MR_ENGINE_D100.createState();save();startChapter()})}});
 const start=$('#start-canon'),newGame=$('#new-game'),saveNote=$('#save-note');
