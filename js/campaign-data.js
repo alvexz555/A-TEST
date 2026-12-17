@@ -4185,9 +4185,9 @@ window.CAMPAIGN = [
     "scenes": [
       {
         "tag": "CAPÍTULO 19 · VAZIO",
-        "kicker": "DOIS JAVALIS SOB A PONTE",
-        "heading": "Dois javalis sob a ponte",
-        "objective": "Dois javalis sob a ponte",
+        "kicker": "DOIS JAVALIS SOBRE A PONTE",
+        "heading": "Dois javalis sobre a ponte",
+        "objective": "Dois javalis sobre a ponte",
         "objectiveCopy": "Lucky se aproximou: — Você não tem mais escolha. Segurou Ino e os dois levitaram, subindo lentamente com o vento passando pelos corpos. — Olhe para baixo, Ino.",
         "home": "Vazio",
         "group": "Jornada de Ino",
