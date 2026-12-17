@@ -23,7 +23,7 @@ function applyChapterImage(c){const art=$('#scene-art');if(!art)return;
  else{art.classList.remove('has-chapter-image');art.style.backgroundImage='';
   art.setAttribute('aria-label','Ponte de madeira sobre um rio escuro coberto por neblina')}}
 /* Retrato do Ino por cânone: prólogo = focinho (pré-cirurgia); cap. 1 em diante = nariz humano. */
-const INO_PORTRAITS={focinho:'assets/ino-profile-focinho.svg?v=20261217-6',humano:'assets/ino-profile-20261214.svg?v=20261217-6'};
+const INO_PORTRAITS={focinho:'assets/ino-profile-focinho.svg?v=20261217-7',humano:'assets/ino-profile-20261214.svg?v=20261217-7'};
 Object.values(INO_PORTRAITS).forEach(u=>{const i=new Image();i.src=u});
 function applyInoPortrait(preSurgery){const el=$('.profile-art');if(!el)return;
  const kind=preSurgery?'focinho':'humano';
