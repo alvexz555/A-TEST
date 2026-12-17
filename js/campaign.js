@@ -22,6 +22,15 @@ function applyChapterImage(c){const art=$('#scene-art');if(!art)return;
   art.setAttribute('aria-label','Arte do capítulo: '+c.label+' — '+c.title)}
  else{art.classList.remove('has-chapter-image');art.style.backgroundImage='';
   art.setAttribute('aria-label','Ponte de madeira sobre um rio escuro coberto por neblina')}}
+/* Retrato do Ino por cânone: prólogo = focinho (pré-cirurgia); cap. 1 em diante = nariz humano. */
+const INO_PORTRAITS={focinho:'assets/ino-profile-focinho.svg?v=20261217-5',humano:'assets/ino-profile-20261214.svg?v=20261217-5'};
+Object.values(INO_PORTRAITS).forEach(u=>{const i=new Image();i.src=u});
+function applyInoPortrait(preSurgery){const el=$('.profile-art');if(!el)return;
+ const kind=preSurgery?'focinho':'humano';
+ if(el.dataset.portrait===kind)return;
+ el.dataset.portrait=kind;
+ el.style.backgroundImage='linear-gradient(180deg,rgba(8,10,12,.02),rgba(8,10,12,.38)),url("'+INO_PORTRAITS[kind]+'")';
+ el.setAttribute('aria-label',preSurgery?'Retrato de Ino antes da cirurgia, com focinho suíno':'Retrato de Ino depois da cirurgia, com nariz humano')}
 function renderChapterList(){const list=$('.session-list');if(!list)return;list.innerHTML='';
  CAMPAIGN.forEach((c,i)=>{const d=document.createElement('button');d.className='session chapter-item'+(i===chapterIndex?' active':'');
   d.innerHTML='<strong></strong><small></small>';d.querySelector('strong').textContent=c.label+' — '+c.title;
@@ -29,7 +38,7 @@ function renderChapterList(){const list=$('.session-list');if(!list)return;list.
 function render(){const c=chapter(),s=c.scenes[sceneIndex];
  $('#chapter-title').textContent=c.title;$('#scene-meta').textContent=(c.label+' · '+c.age+' · '+c.place).toUpperCase();
  $('#scene-tag').textContent=s.tag;$('#scene-kicker').textContent=s.kicker;$('#scene-heading').textContent=s.heading;
- $('#scene-art').className='scene-art '+s.art;applyChapterImage(c);$('#choice-prompt').textContent=s.prompt;
+ $('#scene-art').className='scene-art '+s.art;applyChapterImage(c);applyInoPortrait(c.id==='prologo');$('#choice-prompt').textContent=s.prompt;
  $('#choice-count').textContent='CENA '+(sceneIndex+1)+' DE '+c.scenes.length;
  $('#objective-title').textContent=s.objective;$('#objective-copy').textContent=s.objectiveCopy;
  const hs=$('#home-status');if(hs)hs.textContent=s.home;const gs=$('#group-status');if(gs)gs.textContent=s.group;
@@ -96,6 +105,8 @@ function renderRoute(){const e=ENDINGS[route],scenes=routeScenes(),s=scenes[rout
  $('#chapter-title').textContent=e.title;$('#scene-meta').textContent='FINAL ALTERNATIVO · '+e.theme.toUpperCase();
  $('#scene-tag').textContent=s.tag;$('#scene-kicker').textContent=s.kicker;$('#scene-heading').textContent=s.heading;
  $('#scene-art').className='scene-art '+s.art;applyChapterImage(null);
+ const originChapter=Math.min(...Object.keys(TRIGGERS).filter(k=>TRIGGERS[k].ending===route).map(k=>+k.split(':')[0]),99);
+ applyInoPortrait(originChapter===0);
  $('#choice-prompt').textContent='Final alternativo — um caminho que não aconteceu';
  $('#choice-count').textContent='CENA '+(routeIndex+1)+' DE '+scenes.length;
  const en=entry('FINAL ALTERNATIVO · '+e.title.toUpperCase(),'CENA '+(routeIndex+1),s.text);
