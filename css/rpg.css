@@ -178,3 +178,12 @@ body{background:radial-gradient(ellipse at 50% -20%,rgba(24,111,116,.22),transpa
 .dice-result{margin-top:20px;font-size:20px;font-weight:700;letter-spacing:1px;min-height:28px}
 @keyframes dice-spin{0%{transform:rotate(0deg) scale(1)}25%{transform:rotate(14deg) scale(1.06)}50%{transform:rotate(0deg) scale(.96)}75%{transform:rotate(-14deg) scale(1.06)}100%{transform:rotate(0deg) scale(1)}}
 @keyframes dice-land{0%{transform:scale(1.25)}60%{transform:scale(.94)}100%{transform:scale(1)}}
+
+/* Imagem de capítulo (artes de Escudo Quebrado) no espaço da cena.
+   Selo (.scene-tag) e legenda (.scene-caption) ficam por cima, como no placeholder.
+   Capítulos sem imagem mantêm o placeholder gráfico (lua + ponte). */
+.scene-art.has-chapter-image{background-size:cover;background-position:center 42%;background-repeat:no-repeat}
+.scene-art.has-chapter-image:before{background:linear-gradient(180deg,rgba(5,8,10,.30) 0%,rgba(5,8,10,0) 34%,rgba(5,8,10,.18) 62%,rgba(5,8,10,.78) 100%);mask-image:none;z-index:1}
+.scene-art.has-chapter-image .moon,.scene-art.has-chapter-image .bridge-rail,.scene-art.has-chapter-image .bridge-pillar{display:none}
+.scene-art .scene-tag{z-index:2}
+.scene-art.has-chapter-image .scene-caption span{text-shadow:0 1px 10px rgba(0,0,0,.9)}

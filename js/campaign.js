@@ -16,6 +16,12 @@ function entry(title,sub,paras,kind='M'){const a=document.createElement('article
  const sm=document.createElement('small');sm.textContent=sub;nm.append(sm);top.append(ic,nm);a.append(top);
  paras.forEach(v=>{const p=document.createElement('p');p.textContent=v;a.append(p)});log.append(a);return a}
 function chapter(){return CAMPAIGN[chapterIndex]}
+function applyChapterImage(c){const art=$('#scene-art');if(!art)return;
+ const img=c&&window.CHAPTER_IMAGES?window.CHAPTER_IMAGES[c.id]:null;
+ if(img){art.classList.add('has-chapter-image');art.style.backgroundImage='url("'+img+'")';
+  art.setAttribute('aria-label','Arte do capítulo: '+c.label+' — '+c.title)}
+ else{art.classList.remove('has-chapter-image');art.style.backgroundImage='';
+  art.setAttribute('aria-label','Ponte de madeira sobre um rio escuro coberto por neblina')}}
 function renderChapterList(){const list=$('.session-list');if(!list)return;list.innerHTML='';
  CAMPAIGN.forEach((c,i)=>{const d=document.createElement('button');d.className='session chapter-item'+(i===chapterIndex?' active':'');
   d.innerHTML='<strong></strong><small></small>';d.querySelector('strong').textContent=c.label+' — '+c.title;
@@ -23,7 +29,7 @@ function renderChapterList(){const list=$('.session-list');if(!list)return;list.
 function render(){const c=chapter(),s=c.scenes[sceneIndex];
  $('#chapter-title').textContent=c.title;$('#scene-meta').textContent=(c.label+' · '+c.age+' · '+c.place).toUpperCase();
  $('#scene-tag').textContent=s.tag;$('#scene-kicker').textContent=s.kicker;$('#scene-heading').textContent=s.heading;
- $('#scene-art').className='scene-art '+s.art;$('#choice-prompt').textContent=s.prompt;
+ $('#scene-art').className='scene-art '+s.art;applyChapterImage(c);$('#choice-prompt').textContent=s.prompt;
  $('#choice-count').textContent='CENA '+(sceneIndex+1)+' DE '+c.scenes.length;
  $('#objective-title').textContent=s.objective;$('#objective-copy').textContent=s.objectiveCopy;
  const hs=$('#home-status');if(hs)hs.textContent=s.home;const gs=$('#group-status');if(gs)gs.textContent=s.group;
@@ -89,7 +95,7 @@ function startRoute(id,full){route=id;routeIndex=0;routeFull=!!full;log.innerHTM
 function renderRoute(){const e=ENDINGS[route],scenes=routeScenes(),s=scenes[routeIndex];
  $('#chapter-title').textContent=e.title;$('#scene-meta').textContent='FINAL ALTERNATIVO · '+e.theme.toUpperCase();
  $('#scene-tag').textContent=s.tag;$('#scene-kicker').textContent=s.kicker;$('#scene-heading').textContent=s.heading;
- $('#scene-art').className='scene-art '+s.art;
+ $('#scene-art').className='scene-art '+s.art;applyChapterImage(null);
  $('#choice-prompt').textContent='Final alternativo — um caminho que não aconteceu';
  $('#choice-count').textContent='CENA '+(routeIndex+1)+' DE '+scenes.length;
  const en=entry('FINAL ALTERNATIVO · '+e.title.toUpperCase(),'CENA '+(routeIndex+1),s.text);
